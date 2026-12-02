@@ -1045,6 +1045,7 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
       <li><span aria-hidden="true">📱</span><p data-tv="statRead3"></p></li>
       <li><span aria-hidden="true">📜</span><p data-tv="statRead4"></p></li>
       <li><span aria-hidden="true">🕐</span><p data-tv="statRead5"></p></li>
+      <li><span aria-hidden="true">🌍</span><p data-tv="statRead6"></p></li>
     </ul>
     <h3 data-t="statWhatT"></h3><p data-t="statWhat"></p>
     <h3 data-t="statNoT"></h3><p data-t="statNo"></p>
@@ -1146,6 +1147,7 @@ const IT={
   statRead3:"<b>{mob}% da telefono</b> dice come viene usata: in movimento, mentre si organizza la giornata o si prepara lo zaino.",
   statRead4:"<b>{scr}% della pagina</b> è la profondità di scorrimento, cioè fin dove si arriva prima di chiudere. Intorno al 20% vorrebbe dire aprire e chiudere subito, {scr}% vuol dire che si legge quasi tutto.",
   statRead5:"<b>L'ora di pranzo</b> è il momento in cui la pagina si apre: il picco è alle {h}, e {f} visite su 100 stanno fra le 11 e le 17. Si guarda cosa mangiano i bambini proprio in quel momento, non la sera prima.",
+  statRead6:"<b>Le lingue</b> – dal {ld} contiamo anche in che lingua viene letta la pagina: {ln} visite in una lingua diversa dall'italiano ({ll}). Sono poche, ma a qualcuno servono.",
   statWhatT:"Cosa viene contato",
   statWhat:"Quante volte la pagina viene aperta, se da telefono o da computer, in quale lingua viene letta, quanto si scorre e quanto ci si resta. Nient'altro.",
   statNoT:"Cosa non viene raccolto",
@@ -2149,15 +2151,28 @@ const STAT_OFF="mensa-stat-off";
 
 /* ===== STATISTICHE — numeri presi da Clarity (11-19 novembre 2026) ===== */
 const STAT={
-  visite:341,giorni:14,media:21,mobile:88,scroll:77,punta:13,fascia:61,
-  fine:"2026-11-24",parziale:"",
-  gg:{"2026-11":{11:1,12:92,13:22,14:8,15:8,16:23,17:21,18:83,19:18,20:10,21:9,22:6,23:19,24:21}}
+  visite:455,giorni:21,media:19,mobile:91,scroll:76,punta:13,fascia:56,
+  fine:"2026-12-01",parziale:"",
+  /* da quando contiamo anche la lingua di lettura, e le visite non in italiano */
+  linguaDa:"2026-11-19",lingue:[["en",6],["ru",1]],
+  gg:{"2026-11":{11:1,12:92,13:22,14:8,15:8,16:23,17:21,18:83,19:18,20:10,21:9,22:6,23:19,24:21,25:21,26:16,27:22,28:5,29:8,30:17},
+      "2026-12":{1:25}}
 };
 const STAT_MESI=Object.keys(STAT.gg).sort();
-let stMese=STAT_MESI.length-1;
+/* si apre sull'ultimo mese, ma se è appena cominciato si resta su quello prima */
+let stMese=(()=>{let i=STAT_MESI.length-1;
+  while(i>0&&Object.keys(STAT.gg[STAT_MESI[i]]).length<5)i--;
+  return i;})();
 const statVal=k=>(k==="mobile"||k==="scroll"||k==="fascia")?STAT[k]+"%":String(STAT[k]);
+function statLingue(){
+  let dn=null;try{dn=new Intl.DisplayNames([LOCALE[LANG]||LANG],{type:"language"});}catch(e){}
+  const voci=(STAT.lingue||[]).map(([c,n])=>{let nome=c;try{nome=(dn&&dn.of(c))||c;}catch(e){}return nome+" "+n;});
+  try{return new Intl.ListFormat(LOCALE[LANG]||LANG,{style:"short",type:"unit"}).format(voci);}catch(e){return voci.join(", ");}
+}
 const statTxt=k=>t(k).replace(/\{v\}/g,STAT.visite).replace(/\{g\}/g,STAT.giorni).replace(/\{m\}/g,STAT.media)
-  .replace(/\{mob\}/g,STAT.mobile).replace(/\{scr\}/g,STAT.scroll).replace(/\{h\}/g,STAT.punta).replace(/\{f\}/g,STAT.fascia);
+  .replace(/\{mob\}/g,STAT.mobile).replace(/\{scr\}/g,STAT.scroll).replace(/\{h\}/g,STAT.punta).replace(/\{f\}/g,STAT.fascia)
+  .replace(/\{ln\}/g,(STAT.lingue||[]).reduce((a,x)=>a+x[1],0)).replace(/\{ll\}/g,statLingue())
+  .replace(/\{ld\}/g,new Intl.DateTimeFormat(LOCALE[LANG]||LANG,{day:"numeric",month:"long"}).format(new Date(STAT.linguaDa+"T12:00:00")));
 function renderStat(){
   const ch=document.getElementById("stChart");if(!ch)return;
   document.querySelectorAll("[data-sv]").forEach(e=>e.textContent=statVal(e.dataset.sv));
