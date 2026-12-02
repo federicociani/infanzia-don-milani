@@ -737,6 +737,8 @@ html.v-info #period{display:none}
 .st-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:1.25rem}
 .st{padding:.75rem .875rem;border-radius:1rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}
 .st b{display:block;font-family:var(--font-display);font-size:1.5rem;line-height:1.1;color:var(--accent)}
+.st-wide{grid-column:1/-1}
+.st-wide b{letter-spacing:.0625rem}
 .st span{display:block;margin-top:.25rem;font-size:.75rem;line-height:1.35;color:var(--muted-fg)}
 /* traffico giorno per giorno: mese in testa, giorni sotto, scorrimento orizzontale */
 .st-cal{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.875rem;padding:.25rem;border-radius:.875rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}
@@ -1024,11 +1026,12 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
     <p data-t="statIntro"></p>
     <div class="st-tiles">
       <div class="st"><b data-sv="visite"></b><span data-tv="statT1"></span></div>
-      <div class="st"><b data-sv="media"></b><span data-t="statT2"></span></div>
+      <div class="st"><b data-sv="media"></b><span data-tv="statT2"></span></div>
       <div class="st"><b data-sv="mobile"></b><span data-t="statT3"></span></div>
       <div class="st"><b data-sv="scroll"></b><span data-t="statT4"></span></div>
       <div class="st"><b data-sv="punta"></b><span data-t="statT5"></span></div>
       <div class="st"><b data-sv="fascia"></b><span data-t="statT6"></span></div>
+      <div class="st st-wide"><b data-sv="lingue"></b><span data-tv="statT7"></span></div>
     </div>
     <h3 data-t="statChart"></h3>
     <div class="st-cal">
@@ -1134,16 +1137,17 @@ const IT={
   statTitle:"Statistiche di utilizzo",
   statIntro:"Questa pagina è un'iniziativa dei genitori. Per capire se è davvero utile contiamo quante volte viene aperta, in modo anonimo e solo per chi ha accettato i cookie di misurazione. Ecco tutto quello che sappiamo.",
   statT1:"visite in {g} giorni",
-  statT2:"visite al giorno in media, dopo il primo",
+  statT2:"visite al giorno in media",
   statT3:"delle visite arriva dal telefono",
   statT4:"della pagina scorsa in media",
   statT5:"l'ora in cui si guarda di più",
   statT6:"delle visite fra le 11 e le 17",
+  statT7:"visite non in italiano, dal {ld}",
   statChart:"Visite giorno per giorno",
   statChartAlt:"Grafico delle visite giorno per giorno di {mese}: il massimo è {max} visite il giorno {gmax}.",
   statReadT:"Come si leggono questi numeri",
   statRead1:"<b>{v} visite</b> sono le volte in cui la pagina è stata aperta in {g} giorni, non {v} persone diverse: chi torna viene contato ogni volta.",
-  statRead2:"<b>{m} visite al giorno</b> dopo il primo giorno vogliono dire che non è stata solo la curiosità dell'inizio: la pagina si apre anche a distanza di giorni, weekend compresi.",
+  statRead2:"<b>{m} visite al giorno</b> è la media sui {g} giorni. Non è stata solo la curiosità dell'inizio: la pagina si apre anche a settimane di distanza, weekend compresi.",
   statRead3:"<b>{mob}% da telefono</b> dice come viene usata: in movimento, mentre si organizza la giornata o si prepara lo zaino.",
   statRead4:"<b>{scr}% della pagina</b> è la profondità di scorrimento, cioè fin dove si arriva prima di chiudere. Intorno al 20% vorrebbe dire aprire e chiudere subito, {scr}% vuol dire che si legge quasi tutto.",
   statRead5:"<b>L'ora di pranzo</b> è il momento in cui la pagina si apre: il picco è alle {h}, e {f} visite su 100 stanno fra le 11 e le 17. Si guarda cosa mangiano i bambini proprio in quel momento, non la sera prima.",
@@ -2151,7 +2155,7 @@ const STAT_OFF="mensa-stat-off";
 
 /* ===== STATISTICHE — numeri presi da Clarity (11-19 novembre 2026) ===== */
 const STAT={
-  visite:455,giorni:21,media:19,mobile:91,scroll:76,punta:13,fascia:56,
+  visite:455,giorni:21,media:22,mobile:91,scroll:76,punta:"13:00",fascia:56,
   fine:"2026-12-01",parziale:"",
   /* da quando contiamo anche la lingua di lettura, e le visite non in italiano */
   linguaDa:"2026-11-19",lingue:[["en",6],["ru",1]],
@@ -2163,7 +2167,9 @@ const STAT_MESI=Object.keys(STAT.gg).sort();
 let stMese=(()=>{let i=STAT_MESI.length-1;
   while(i>0&&Object.keys(STAT.gg[STAT_MESI[i]]).length<5)i--;
   return i;})();
-const statVal=k=>(k==="mobile"||k==="scroll"||k==="fascia")?STAT[k]+"%":String(STAT[k]);
+const bandiera=c=>{const e=LANGS.filter(x=>x[0]===c)[0];return e?e[2]:"";};
+const statVal=k=>k==="lingue"?(STAT.lingue||[]).map(([c,n])=>bandiera(c)+"\u2009"+n).join("  ")
+  :(k==="mobile"||k==="scroll"||k==="fascia")?STAT[k]+"%":String(STAT[k]);
 function statLingue(){
   let dn=null;try{dn=new Intl.DisplayNames([LOCALE[LANG]||LANG],{type:"language"});}catch(e){}
   const voci=(STAT.lingue||[]).map(([c,n])=>{let nome=c;try{nome=(dn&&dn.of(c))||c;}catch(e){}return nome+" "+n;});
