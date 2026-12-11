@@ -2155,12 +2155,12 @@ const STAT_OFF="mensa-stat-off";
 
 /* ===== STATISTICHE — numeri presi da Clarity (11-19 novembre 2026) ===== */
 const STAT={
-  visite:455,giorni:21,media:22,mobile:91,scroll:76,punta:"13:00",fascia:56,
-  fine:"2026-12-01",parziale:"",
+  visite:541,giorni:30,media:18,mobile:92,scroll:77,punta:"13:00",fascia:53,
+  fine:"2026-12-10",parziale:"",
   /* da quando contiamo anche la lingua di lettura, e le visite non in italiano */
-  linguaDa:"2026-11-19",lingue:[["en",6],["ru",1]],
+  linguaDa:"2026-11-19",lingue:[["en",8],["ru",1]],
   gg:{"2026-11":{11:1,12:92,13:22,14:8,15:8,16:23,17:21,18:83,19:18,20:10,21:9,22:6,23:19,24:21,25:21,26:16,27:22,28:5,29:8,30:17},
-      "2026-12":{1:25}}
+      "2026-12":{1:25,2:19,3:10,4:21,5:1,6:6,7:2,8:9,9:6,10:12}}
 };
 const STAT_MESI=Object.keys(STAT.gg).sort();
 /* si apre sull'ultimo mese, ma se è appena cominciato si resta su quello prima */
@@ -2202,7 +2202,7 @@ function renderStat(){
   document.getElementById("stNote").textContent=t("statNote")+(STAT.parziale?" "+t("statNotePart"):"");
   ch.setAttribute("aria-label",statTxt("statChartAlt").replace("{mese}",nomeMese).replace("{max}",max).replace("{gmax}",gg.filter(d=>dati[d]===max)[0]));
   if(document.getElementById("statDlg").open){
-    const o=ch.querySelector(".part")||ch.lastElementChild;
+    const o=ch.querySelector(".oggi")||ch.querySelector(".part")||ch.lastElementChild;
     if(o&&o.scrollIntoView)try{o.scrollIntoView({inline:"end",block:"nearest"});}catch(e){}
   }
 }
