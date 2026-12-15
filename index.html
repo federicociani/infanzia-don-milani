@@ -738,7 +738,9 @@ html.v-info #period{display:none}
 .st{padding:.75rem .875rem;border-radius:1rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}
 .st b{display:block;font-family:var(--font-display);font-size:1.5rem;line-height:1.1;color:var(--accent)}
 .st-wide{grid-column:1/-1}
-.st-wide b{letter-spacing:.0625rem}
+.st-wide b{letter-spacing:0;font-size:1.25rem}
+.st-wide b span{display:block}
+.st-wide b span + span{margin-top:.125rem}
 .st span{display:block;margin-top:.25rem;font-size:.75rem;line-height:1.35;color:var(--muted-fg)}
 /* traffico giorno per giorno: mese in testa, giorni sotto, scorrimento orizzontale */
 .st-cal{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.875rem;padding:.25rem;border-radius:.875rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}
@@ -2155,12 +2157,12 @@ const STAT_OFF="mensa-stat-off";
 
 /* ===== STATISTICHE — numeri presi da Clarity (11-19 novembre 2026) ===== */
 const STAT={
-  visite:541,giorni:30,media:18,mobile:92,scroll:77,punta:"13:00",fascia:53,
-  fine:"2026-12-10",parziale:"",
+  visite:577,giorni:34,media:17,mobile:93,scroll:77,punta:"13:00",fascia:51,
+  fine:"2026-12-14",parziale:"",
   /* da quando contiamo anche la lingua di lettura, e le visite non in italiano */
   linguaDa:"2026-11-19",lingue:[["en",8],["ru",1]],
   gg:{"2026-11":{11:1,12:92,13:22,14:8,15:8,16:23,17:21,18:83,19:18,20:10,21:9,22:6,23:19,24:21,25:21,26:16,27:22,28:5,29:8,30:17},
-      "2026-12":{1:25,2:19,3:10,4:21,5:1,6:6,7:2,8:9,9:6,10:12}}
+      "2026-12":{1:25,2:19,3:10,4:21,5:1,6:6,7:2,8:9,9:6,10:12,11:6,12:3,13:10,14:17}}
 };
 const STAT_MESI=Object.keys(STAT.gg).sort();
 /* si apre sull'ultimo mese, ma se è appena cominciato si resta su quello prima */
@@ -2170,6 +2172,12 @@ let stMese=(()=>{let i=STAT_MESI.length-1;
 const bandiera=c=>{const e=LANGS.filter(x=>x[0]===c)[0];return e?e[2]:"";};
 const statVal=k=>k==="lingue"?(STAT.lingue||[]).map(([c,n])=>bandiera(c)+"\u2009"+n).join("  ")
   :(k==="mobile"||k==="scroll"||k==="fascia")?STAT[k]+"%":String(STAT[k]);
+function nomeLingua(c){
+  let dn=null;try{dn=new Intl.DisplayNames([LOCALE[LANG]||LANG],{type:"language"});}catch(e){}
+  let n=c;try{n=(dn&&dn.of(c))||c;}catch(e){}
+  return n.charAt(0).toLocaleUpperCase(LOCALE[LANG]||LANG)+n.slice(1);
+}
+const statLingueHTML=()=>(STAT.lingue||[]).map(([c,n])=>'<span>'+bandiera(c)+" "+esc(nomeLingua(c))+"\u2009"+n+'</span>').join("");
 function statLingue(){
   let dn=null;try{dn=new Intl.DisplayNames([LOCALE[LANG]||LANG],{type:"language"});}catch(e){}
   const voci=(STAT.lingue||[]).map(([c,n])=>{let nome=c;try{nome=(dn&&dn.of(c))||c;}catch(e){}return nome+" "+n;});
@@ -2181,7 +2189,7 @@ const statTxt=k=>t(k).replace(/\{v\}/g,STAT.visite).replace(/\{g\}/g,STAT.giorni
   .replace(/\{ld\}/g,new Intl.DateTimeFormat(LOCALE[LANG]||LANG,{day:"numeric",month:"long"}).format(new Date(STAT.linguaDa+"T12:00:00")));
 function renderStat(){
   const ch=document.getElementById("stChart");if(!ch)return;
-  document.querySelectorAll("[data-sv]").forEach(e=>e.textContent=statVal(e.dataset.sv));
+  document.querySelectorAll("[data-sv]").forEach(e=>{if(e.dataset.sv==="lingue")e.innerHTML=statLingueHTML();else e.textContent=statVal(e.dataset.sv);});
   document.querySelectorAll("[data-tv]").forEach(e=>e.innerHTML=statTxt(e.dataset.tv));
   const k=STAT_MESI[stMese],y=+k.split("-")[0],m=+k.split("-")[1],dati=STAT.gg[k];
   const nomeMese=new Intl.DateTimeFormat(LOCALE[LANG]||LANG,{month:"long",year:"numeric"}).format(new Date(y,m-1,1));
