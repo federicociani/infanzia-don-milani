@@ -831,8 +831,8 @@ html.v-att .aller-btn,html.v-info .aller-btn{display:none}
 .day,.foot{position:relative}
 html.neve .day::before,html.neve .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:1.375rem;z-index:4;pointer-events:none;opacity:1;mix-blend-mode:normal;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20160%2028%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2013.0%20C7.1%2013.0%2C7.1%208.1%2C14.2%208.1%20C23.8%208.1%2C23.8%207.9%2C33.5%207.9%20C39.1%207.9%2C39.1%209.2%2C44.8%209.2%20C53.1%209.2%2C53.1%207.7%2C61.3%207.7%20C70.0%207.7%2C70.0%2016.5%2C78.6%2016.5%20C84.4%2016.5%2C84.4%208.4%2C90.1%208.4%20C97.1%208.4%2C97.1%2016.9%2C104.0%2016.9%20C112.3%2016.9%2C112.3%2010.2%2C120.6%2010.2%20C128.0%2010.2%2C128.0%209.7%2C135.4%209.7%20C142.7%209.7%2C142.7%2020.3%2C150.0%2020.3%20C155.0%2020.3%2C155.0%2013.0%2C160.0%2013.0%20L160%200%20L0%200%20Z%27%20fill%3D%27%23fff%27%2F%3E%3C%2Fsvg%3E") repeat-x 0 0/10rem 100%;filter:drop-shadow(0 1px 1px rgba(90,110,150,.35))}
 .pupa-row{display:none}
-html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;margin-bottom:-.3125rem;position:relative;z-index:2}
-.pupazzo{width:3.75rem;height:auto;transform-origin:50% 100%;animation:pupaz 6s ease-in-out infinite}
+html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.125rem;position:relative;z-index:2}
+.pupazzo{width:clamp(2.5rem,6.5vw,3.25rem);height:auto;transform-origin:50% 100%;animation:pupaz 6s ease-in-out infinite}
 .pupazzo.ehi{animation:pupazEhi .7s var(--ease)}
 @keyframes pupaz{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-.1875rem) rotate(1.2deg)}}
 @keyframes pupazEhi{0%,100%{transform:none}20%{transform:rotate(-9deg) translateY(-.25rem)}55%{transform:rotate(7deg)}80%{transform:rotate(-3deg)}}
@@ -880,6 +880,19 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
   <section class="view wrap active" id="view-tutto" aria-labelledby="calTitle">
     <div class="hero">
       <h1 id="calTitle" data-th="heroTitle">Menu<br>Mensa</h1>
+      <div class="pupa-row" aria-hidden="true"><svg class="pupazzo" id="pupazzo" viewBox="0 0 64 84" fill="none">
+    <ellipse cx="32" cy="79" rx="19" ry="3.5" fill="#fff" opacity=".7"/>
+    <path d="M14 46c-5 1-8 4-9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M50 46c5 1 8 4 9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="32" cy="62" r="17" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="41" r="13" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="23" r="10" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="57" r="1.9" fill="#3a3a3a"/><circle cx="32" cy="65" r="1.9" fill="#3a3a3a"/>
+    <path d="M22 30h20v4.5H22z" fill="var(--accent)"/><path d="M39.5 33h4.5l2.5 11-5.5-1.5z" fill="var(--accent)"/>
+    <circle cx="28.4" cy="21" r="1.6" fill="#3a3a3a"/><circle cx="35.6" cy="21" r="1.6" fill="#3a3a3a"/>
+    <path d="M32 24.4 44.5 27 32 28.8z" fill="#f0882b"/>
+    <path d="M22.5 13h19v3.2h-19z" fill="#3a3a3a"/><path d="M26 3.5h12V13H26z" fill="#3a3a3a"/>
+  </svg></div>
       <div class="hero-meta"><p data-th="school">Scuola dell'Infanzia<br>“Don Milani” a Cervia</p><small id="period">15 set – 23 dic 2026</small><button type="button" class="aller-btn" id="allerBtn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17.5h.01"/></svg><span data-t="allBtn"></span></button></div>
     </div>
     <div class="pane" id="pane-menu">
@@ -911,19 +924,6 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
 </main>
 
 <footer>
-  <div class="pupa-row" aria-hidden="true"><svg class="pupazzo" id="pupazzo" viewBox="0 0 64 84" fill="none">
-    <ellipse cx="32" cy="79" rx="19" ry="3.5" fill="#fff" opacity=".7"/>
-    <path d="M14 46c-5 1-8 4-9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M50 46c5 1 8 4 9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="32" cy="62" r="17" fill="#fff" stroke="var(--border)"/>
-    <circle cx="32" cy="41" r="13" fill="#fff" stroke="var(--border)"/>
-    <circle cx="32" cy="23" r="10" fill="#fff" stroke="var(--border)"/>
-    <circle cx="32" cy="57" r="1.9" fill="#3a3a3a"/><circle cx="32" cy="65" r="1.9" fill="#3a3a3a"/>
-    <path d="M22 30h20v4.5H22z" fill="var(--accent)"/><path d="M39.5 33h4.5l2.5 11-5.5-1.5z" fill="var(--accent)"/>
-    <circle cx="28.4" cy="21" r="1.6" fill="#3a3a3a"/><circle cx="35.6" cy="21" r="1.6" fill="#3a3a3a"/>
-    <path d="M32 24.4 44.5 27 32 28.8z" fill="#f0882b"/>
-    <path d="M22.5 13h19v3.2h-19z" fill="#3a3a3a"/><path d="M26 3.5h12V13H26z" fill="#3a3a3a"/>
-  </svg></div>
   <div class="foot glass">
     <div><!-- feedback nascosto per ora --><div class="fb" hidden><span data-t="fbQ">Un problema, un’idea o un parere?</span><a class="opinion-btn" href="https://surveys.hotjar.com/d14f3328-33a0-4ef2-aa57-7c8750f0fe92" target="_blank" rel="noopener"><span data-t="fbBtn">Invia un feedback</span><span class="sr-only" data-t="newTab"> (si apre in una nuova scheda)</span></a></div></div>
     <div class="prefs">
