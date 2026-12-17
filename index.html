@@ -823,19 +823,20 @@ html.v-att .aller-btn,html.v-info .aller-btn{display:none}
 .aller{list-style:none;display:grid;grid-template-columns:1fr;gap:.375rem;margin:0}
 .aller li{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .625rem;border-radius:.75rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line);font-size:.8125rem;line-height:1.35}
 .aller li span{flex:none;font-size:1rem;line-height:1.2}
-.dlg-bar a.dlg-share{text-decoration:none}
+.aller-pdf{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:1.25rem;padding:.75rem 1rem;border-radius:.875rem;border:1.5px solid var(--line);background:var(--surface-2);color:var(--fg);font-size:.8125rem;font-weight:700;text-decoration:none;transition:background .2s}
+.aller-pdf:hover{background:var(--tile)}
+.aller-pdf svg{width:.875rem;height:.875rem;flex:none}
 /* ===== Neve di dicembre: fiocchi, neve posata sulle card, pupazzo ===== */
 .neve-c{position:fixed;inset:0;z-index:5;pointer-events:none}
 .day,.foot{position:relative}
-html.neve .day::before,html.neve .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:.75rem;z-index:4;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 12' preserveAspectRatio='none'%3E%3Cpath d='M0 0h40v6c-4 0-4 4-8 4s-4-4-8-4-4 3-8 3-4-3-8-3-4 2-8 0z' fill='%23ffffff'/%3E%3C/svg%3E") repeat-x 0 0/2.5rem 100%;filter:drop-shadow(0 1px 0 rgba(110,130,165,.4));transition:transform .7s var(--ease),opacity .7s var(--ease)}
-html.neve .day.sneve::before{transform:translateY(1.75rem) rotate(.6deg);opacity:0;transition-duration:.5s}
+html.neve .day::before,html.neve .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:1.375rem;z-index:4;pointer-events:none;opacity:1;mix-blend-mode:normal;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20160%2028%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2013.0%20C7.1%2013.0%2C7.1%208.1%2C14.2%208.1%20C23.8%208.1%2C23.8%207.9%2C33.5%207.9%20C39.1%207.9%2C39.1%209.2%2C44.8%209.2%20C53.1%209.2%2C53.1%207.7%2C61.3%207.7%20C70.0%207.7%2C70.0%2016.5%2C78.6%2016.5%20C84.4%2016.5%2C84.4%208.4%2C90.1%208.4%20C97.1%208.4%2C97.1%2016.9%2C104.0%2016.9%20C112.3%2016.9%2C112.3%2010.2%2C120.6%2010.2%20C128.0%2010.2%2C128.0%209.7%2C135.4%209.7%20C142.7%209.7%2C142.7%2020.3%2C150.0%2020.3%20C155.0%2020.3%2C155.0%2013.0%2C160.0%2013.0%20L160%200%20L0%200%20Z%27%20fill%3D%27%23fff%27%2F%3E%3C%2Fsvg%3E") repeat-x 0 0/10rem 100%;filter:drop-shadow(0 1px 1px rgba(90,110,150,.35))}
 .pupa-row{display:none}
 html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;margin-bottom:-.3125rem;position:relative;z-index:2}
 .pupazzo{width:3.75rem;height:auto;transform-origin:50% 100%;animation:pupaz 6s ease-in-out infinite}
 .pupazzo.ehi{animation:pupazEhi .7s var(--ease)}
 @keyframes pupaz{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-.1875rem) rotate(1.2deg)}}
 @keyframes pupazEhi{0%,100%{transform:none}20%{transform:rotate(-9deg) translateY(-.25rem)}55%{transform:rotate(7deg)}80%{transform:rotate(-3deg)}}
-@media (prefers-reduced-motion:reduce){.pupazzo{animation:none}html.neve .day::before,html.neve .foot::before{transition:none}}
+@media (prefers-reduced-motion:reduce){.pupazzo{animation:none}}
 </style>
 <!-- Hotjar (Site ID 6844086): parte solo dopo il consenso ai cookie di misurazione (iubenda) -->
 <script type="text/plain" class="_iub_cs_activate-inline" data-iub-purposes="4">
@@ -879,7 +880,7 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
   <section class="view wrap active" id="view-tutto" aria-labelledby="calTitle">
     <div class="hero">
       <h1 id="calTitle" data-th="heroTitle">Menu<br>Mensa</h1>
-      <div class="hero-meta"><p data-th="school">Scuola dell'Infanzia<br>“Don Milani” a Cervia</p><small id="period">15 set – 23 dic 2026</small><a class="aller-btn" href="#allergeni"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17.5h.01"/></svg><span data-t="allBtn"></span></a></div>
+      <div class="hero-meta"><p data-th="school">Scuola dell'Infanzia<br>“Don Milani” a Cervia</p><small id="period">15 set – 23 dic 2026</small><button type="button" class="aller-btn" id="allerBtn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17.5h.01"/></svg><span data-t="allBtn"></span></button></div>
     </div>
     <div class="pane" id="pane-menu">
     <div class="search-row">
@@ -1070,8 +1071,9 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
     <p class="new-note" data-th="allReg"></p>
     <p class="new-note" data-t="allDiete"></p>
     <p class="new-note" data-t="allSrc"></p>
+    <a class="aller-pdf" href="https://network.cresciamoinsieme.gemos.it/cervia/wp-content/uploads/sites/4/2026/09/Informativa-segnalazione-allergeni.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 6h8.6a1 1 0 0 1 1 1V15.6a1 1 0 1 1-2 0V9.4l-7.9 7.9a1 1 0 0 1-1.4-1.4L14.2 8H8a1 1 0 0 1 0-2Z"/></svg><span data-t="allPdf"></span><span class="sr-only" data-t="newTab"></span></a>
     <div class="dlg-bar">
-      <a class="dlg-share" href="https://network.cresciamoinsieme.gemos.it/cervia/wp-content/uploads/sites/4/2026/09/Informativa-segnalazione-allergeni.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 6h8.6a1 1 0 0 1 1 1V15.6a1 1 0 1 1-2 0V9.4l-7.9 7.9a1 1 0 0 1-1.4-1.4L14.2 8H8a1 1 0 0 1 0-2Z"/></svg><span data-t="allPdf"></span><span class="sr-only" data-t="newTab"></span></a>
+      <button type="button" class="dlg-share" data-share-dlg="all"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span data-t="statShare"></span></button>
       <button type="button" class="dlg-ok" data-close-dlg data-t="newOk"></button>
     </div>
   </div>
@@ -1947,9 +1949,10 @@ statDlg.addEventListener("close",()=>{if(location.hash==="#statistiche")history.
 function testoModale(dlg,url){
   const righe=[];
   const pulito=el=>{const c=el.cloneNode(true);c.querySelectorAll(".sr-only").forEach(x=>x.remove());return c.textContent.replace(/\s+/g," ").trim();};
-  dlg.querySelectorAll(".dlg-b h2,.dlg-b h3,.dlg-b > p,.st,.info-r,.st-read li p,.info-cta a:not([href^='#']):not([href^='tel:']):not([href^='mailto:'])").forEach(el=>{
+  dlg.querySelectorAll(".dlg-b h2,.dlg-b h3,.dlg-b > p,.st,.info-r,.st-read li p,.aller li,.aller-pdf,.info-cta a:not([href^='#']):not([href^='tel:']):not([href^='mailto:'])").forEach(el=>{
     if(el.classList.contains("st")){righe.push(el.querySelector("b").textContent.trim()+" "+el.querySelector("span").textContent.trim());return;}
     if(el.classList.contains("info-r")){righe.push(el.querySelector("dt").textContent.trim()+": "+el.querySelector("dd").textContent.trim());return;}
+    if(el.matches(".aller li")){righe.push("• "+pulito(el.querySelector("div")||el));return;}
     if(el.tagName==="A"){righe.push(pulito(el)+": "+el.href);return;}
     const txt=pulito(el);if(!txt)return;
     righe.push(el.tagName==="H2"||el.tagName==="H3"?"\n"+txt:txt);
@@ -1960,8 +1963,8 @@ document.addEventListener("click",async e=>{
   const b=e.target.closest("[data-share-dlg]");if(!b)return;
   e.preventDefault();
   const quale=b.dataset.shareDlg;
-  const dlg=quale==="info"?infoDlg:statDlg;
-  const url=location.origin+location.pathname+"#"+(quale==="info"?"dati-utili":"statistiche");
+  const dlg=quale==="info"?infoDlg:quale==="all"?allDlg:statDlg;
+  const url=location.origin+location.pathname+"#"+(quale==="info"?"dati-utili":quale==="all"?"allergeni":"statistiche");
   const testo=testoModale(dlg,url);
   try{if(navigator.share){await navigator.share({text:testo});return;}}catch(err){if(err&&err.name==="AbortError")return;}
   try{await navigator.clipboard.writeText(testo);toast(t("copied"));}catch(err){
@@ -2236,16 +2239,14 @@ function openAller(){
   if(!allDlg.open){typeof allDlg.showModal==="function"?allDlg.showModal():allDlg.setAttribute("open","");}
   try{if(window.clarity)clarity("event","allergeni");}catch(e){}
 }
+document.getElementById("allerBtn").addEventListener("click",openAller);
+allDlg.addEventListener("close",()=>{if(location.hash==="#allergeni")history.replaceState(null,"",location.pathname+location.search);});
 
 /* ===== Neve: solo da dicembre all'Epifania, e leggera ===== */
 (function(){
   const oggi=oraRoma().iso,mese=+oggi.slice(5,7),gio=+oggi.slice(8,10);
   if(!((mese===12&&gio>=1)||(mese===1&&gio<=6)))return;
   document.documentElement.classList.add("neve");
-  /* la neve posata si stacca al tocco e dopo un po' torna */
-  const scrolla=d=>{if(d.classList.contains("sneve"))return;d.classList.add("sneve");setTimeout(()=>d.classList.remove("sneve"),7000);};
-  document.addEventListener("pointerdown",e=>{const d=e.target.closest(".day");if(d)scrolla(d);},{passive:true});
-  document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const d=e.target.closest(".day");if(d)scrolla(d);},{passive:true});
   const pupa=document.getElementById("pupazzo");
   if(pupa)pupa.addEventListener("pointerdown",()=>{pupa.classList.remove("ehi");void pupa.offsetWidth;pupa.classList.add("ehi");},{passive:true});
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
@@ -2368,14 +2369,16 @@ function newsTab(k){
   document.querySelectorAll("#newSw .tab").forEach(b=>{const on=b.dataset.news===k;b.classList.toggle("active",on);b.setAttribute("aria-pressed",on);});
 }
 document.getElementById("newSw").addEventListener("click",e=>{const b=e.target.closest("[data-news]");if(b)newsTab(b.dataset.news);});
+let newsTimer=0;
 window.showNewsOnce=function(kind,forza){
   let seen=false;try{seen=localStorage.getItem(NEWS_KEY)===NEWS_V;}catch(e){}
   if(seen&&!forza)return;
   const d=document.getElementById("newDlg");if(!d||d.open)return;
+  if(newsTimer){if(!forza)return;clearTimeout(newsTimer);newsTimer=0;}
   newsTab(kind==="attivita"?"attivita":"menu");
   const mark=()=>{try{localStorage.setItem(NEWS_KEY,NEWS_V);}catch(e){}};
   d.addEventListener("close",mark,{once:true});
-  setTimeout(()=>{if(typeof d.showModal==="function"){if(!d.open)d.showModal();}else d.setAttribute("open","");},forza?0:900);
+  newsTimer=setTimeout(()=>{newsTimer=0;if(typeof d.showModal==="function"){if(!d.open)d.showModal();}else d.setAttribute("open","");},forza?0:900);
 };
 /* tema chiaro/scuro (selettore nel footer) */
 const root=document.documentElement;
