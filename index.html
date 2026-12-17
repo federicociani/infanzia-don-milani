@@ -726,6 +726,9 @@ html.v-info #period{display:none}
 .info-cta a:hover{background:var(--tile)}
 .info-cta svg{width:1rem;height:1rem;flex:none}
 @media (min-width:40.0625rem){.dlg-stat,.dlg-info{width:min(34rem,calc(100% - 2rem))}}
+.dlg-all .new-note{display:block;margin-top:.875rem;font-size:.8125rem;line-height:1.5;color:var(--muted-fg)}
+.dlg-all .new-note:first-of-type{margin-top:1.25rem}
+.dlg-all b{color:var(--fg)}
 .dlg-stat .new-note,.dlg-info .new-note{display:block;margin-top:1.25rem;font-size:.8125rem;line-height:1.5;color:var(--muted-fg)}
 #infoBody .new-note{margin-top:2.25rem;font-size:.75rem;line-height:1.55}
 .st-read{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.625rem}
@@ -811,6 +814,16 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
 .att.past{opacity:.55}
 .att-sec .day{animation:cardIn 1s var(--ease) backwards;animation-delay:calc(.2s + var(--i,0) * .06s)}
 @media (prefers-reduced-motion:reduce){.att-sec .day,.att-h{animation:fadeOnly .3s ease backwards}}
+/* ===== Allergeni: pulsante solo in vista menu, elenco nella modale ===== */
+.aller-btn{display:inline-flex;align-items:center;gap:.375rem;margin-top:.5rem;padding:.3125rem .625rem .3125rem .5rem;border-radius:999rem;background:var(--tile);color:var(--fg-2);font-size:.625rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:color .2s,background .2s}
+.aller-btn:hover{color:var(--fg);background:var(--surface-2)}
+.aller-btn svg{width:.875rem;height:.875rem;flex:none}
+html.v-att .aller-btn,html.v-info .aller-btn{display:none}
+.dlg-all h3{margin:1.25rem 0 .625rem;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-fg)}
+.aller{list-style:none;display:grid;grid-template-columns:1fr;gap:.375rem;margin:0}
+.aller li{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .625rem;border-radius:.75rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line);font-size:.8125rem;line-height:1.35}
+.aller li span{flex:none;font-size:1rem;line-height:1.2}
+.dlg-bar a.dlg-share{text-decoration:none}
 /* ===== Neve di dicembre: fiocchi, neve posata sulle card, pupazzo ===== */
 .neve-c{position:fixed;inset:0;z-index:5;pointer-events:none}
 .day,.foot{position:relative}
@@ -866,7 +879,7 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
   <section class="view wrap active" id="view-tutto" aria-labelledby="calTitle">
     <div class="hero">
       <h1 id="calTitle" data-th="heroTitle">Menu<br>Mensa</h1>
-      <div class="hero-meta"><p data-th="school">Scuola dell'Infanzia<br>“Don Milani” a Cervia</p><small id="period">15 set – 23 dic 2026</small></div>
+      <div class="hero-meta"><p data-th="school">Scuola dell'Infanzia<br>“Don Milani” a Cervia</p><small id="period">15 set – 23 dic 2026</small><a class="aller-btn" href="#allergeni"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17.5h.01"/></svg><span data-t="allBtn"></span></a></div>
     </div>
     <div class="pane" id="pane-menu">
     <div class="search-row">
@@ -969,6 +982,7 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
       <li><span aria-hidden="true">📸</span><p data-th="newPic"></p></li>
       <li><span aria-hidden="true">🥦</span><p data-th="newType"></p></li>
       <li><span aria-hidden="true">⚖️</span><p data-th="newMood"></p></li>
+      <li><span aria-hidden="true">⚠️</span><p data-th="newAller"></p></li>
     </ul>
     <ul class="new-list" id="newListAtt" hidden>
       <li><span aria-hidden="true">📅</span><p data-th="newAttCal"></p></li>
@@ -1046,6 +1060,22 @@ html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;
   </div>
 </dialog>
 <!-- modale delle statistiche di utilizzo -->
+<dialog class="dlg dlg-all" id="allDlg" aria-labelledby="allTitle">
+  <button class="dlg-x" data-close-dlg aria-label="Chiudi" data-ta="close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <div class="dlg-b">
+    <h2 id="allTitle" data-t="allTitle"></h2>
+    <p data-t="allIntro"></p>
+    <h3 data-t="allListT"></h3>
+    <ul class="aller" id="allerList"></ul>
+    <p class="new-note" data-th="allReg"></p>
+    <p class="new-note" data-t="allDiete"></p>
+    <p class="new-note" data-t="allSrc"></p>
+    <div class="dlg-bar">
+      <a class="dlg-share" href="https://network.cresciamoinsieme.gemos.it/cervia/wp-content/uploads/sites/4/2026/09/Informativa-segnalazione-allergeni.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 6h8.6a1 1 0 0 1 1 1V15.6a1 1 0 1 1-2 0V9.4l-7.9 7.9a1 1 0 0 1-1.4-1.4L14.2 8H8a1 1 0 0 1 0-2Z"/></svg><span data-t="allPdf"></span><span class="sr-only" data-t="newTab"></span></a>
+      <button type="button" class="dlg-ok" data-close-dlg data-t="newOk"></button>
+    </div>
+  </div>
+</dialog>
 <dialog class="dlg dlg-stat" id="statDlg" aria-labelledby="statTitle">
   <button class="dlg-x" data-close-dlg aria-label="Chiudi" data-ta="close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   <div class="dlg-b">
@@ -1186,6 +1216,15 @@ const IT={
   statWhyT:"Perché lo facciamo",
   statWhy:"Per capire se questa pagina serve davvero alle famiglie. Se i numeri lo confermano, l'idea è proporla alla scuola perché un domani diventi un canale ufficiale, invece di restare un'iniziativa di qualche genitore.",
   statNote:"Dati raccolti con Microsoft Clarity.",
+  allBtn:"Allergeni",
+  allTitle:"Segnalazione allergeni",
+  allIntro:"Pur applicando tutte le procedure per ridurre i rischi di contaminazione crociata, gli alimenti serviti in questo refettorio possono contenere uno o più dei seguenti allergeni, come ingredienti o in tracce, e i prodotti che li contengono.",
+  allListT:"Elenco degli allergeni alimentari",
+  allReg:"Nel refettorio e in cucina c'è il <b>registro di segnalazione allergeni</b>, dove sono riportati gli allergeni presenti come ingredienti nei singoli piatti.",
+  allDiete:"Per le diete speciali o etico-religiose si fa riferimento alla sezione dedicata sul sito del Comune.",
+  allSrc:"Informativa di Gemos per questo refettorio, aggiornata al 3 settembre 2026.",
+  allPdf:"PDF originale",
+  newAller:"<b>Allergeni</b> – dalla pagina del menu si apre l'elenco degli allergeni segnalati dalla mensa, con il PDF originale del gestore.",
   statNotePart:"L'ultimo giorno del grafico è parziale.",
   statOff:"Questo dispositivo non viene più contato nelle statistiche",
   statOn:"Questo dispositivo viene contato di nuovo nelle statistiche",
@@ -1251,6 +1290,7 @@ function applyStatic(){
   const L=LANGS.find(l=>l[0]===LANG);document.getElementById("lngFlag").textContent=L[2];document.getElementById("lngCode").textContent=LANG.toUpperCase();
   document.querySelectorAll(".lng-opt").forEach(o=>o.setAttribute("aria-selected",o.dataset.l===LANG));
   if(typeof renderStat==="function")renderStat();
+  if(typeof renderAller==="function")renderAller();
 }
 async function setLang(code,store){
   let tr=null;
@@ -1948,6 +1988,7 @@ function route(h){
   if(h==="novita"){showNewsOnce(VIEW==="info"?"menu":VIEW,true);return;}
   if(h==="dati-utili"){openInfo();return;}
   if(h==="statistiche"){openStat();return;}
+  if(h==="allergeni"){openAller();return;}
   if(statDlg.open)statDlg.close();
   show(h);
 }
@@ -2164,7 +2205,7 @@ document.addEventListener("click",async e=>{
 /* due novità distinte: una per il menu, una per attività ed eventi; ognuna si mostra una volta sola */
 /* Versione del changelog: basta cambiarla per rimostrare le novità a tutti,
    anche a chi aveva già chiuso la finestra la volta prima. */
-const NEWS_V="2026-11-18c";
+const NEWS_V="2026-12-17";
 /* interruttore privato: aprire la pagina con ?stat=off esclude per sempre questo
    dispositivo dal conteggio (vale anche in rete dati), ?stat=on lo rimette dentro */
 const STAT_OFF="mensa-stat-off";
@@ -2179,6 +2220,22 @@ const STAT_OFF="mensa-stat-off";
   try{history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}catch(e){}
   setTimeout(()=>toast(t(v==="off"?"statOff":"statOn")),600);
 })();
+
+/* ===== Allergeni: la modale vive solo dentro il menu ===== */
+const allDlg=document.getElementById("allDlg");
+const IT_ALLERG=["Cereali con glutine (grano, farro, segale, orzo, avena e derivati)","Frutta a guscio (mandorle, nocciole, noci, anacardi, pistacchi e simili)","Crostacei","Sedano","Uova","Senape","Pesce","Semi di sesamo","Arachidi","Anidride solforosa e solfiti (oltre 10 mg/kg)","Soia","Lupini","Latte (incluso il lattosio)","Molluschi"];
+const ALL_ICONE=["🌾","🌰","🦐","🥬","🥚","🫙","🐟","🫓","🥜","🍷","🫘","🌼","🥛","🦪"];
+function renderAller(){
+  const ul=document.getElementById("allerList");if(!ul)return;
+  const v=(TR&&TR.allerg&&TR.allerg.length===IT_ALLERG.length)?TR.allerg:IT_ALLERG;
+  ul.innerHTML=v.map((x,i)=>'<li><span aria-hidden="true">'+(ALL_ICONE[i]||"•")+'</span><div>'+esc(x)+'</div></li>').join("");
+}
+function openAller(){
+  if(VIEW!=="menu")show("menu");
+  renderAller();
+  if(!allDlg.open){typeof allDlg.showModal==="function"?allDlg.showModal():allDlg.setAttribute("open","");}
+  try{if(window.clarity)clarity("event","allergeni");}catch(e){}
+}
 
 /* ===== Neve: solo da dicembre all'Epifania, e leggera ===== */
 (function(){
