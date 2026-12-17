@@ -811,6 +811,18 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
 .att.past{opacity:.55}
 .att-sec .day{animation:cardIn 1s var(--ease) backwards;animation-delay:calc(.2s + var(--i,0) * .06s)}
 @media (prefers-reduced-motion:reduce){.att-sec .day,.att-h{animation:fadeOnly .3s ease backwards}}
+/* ===== Neve di dicembre: fiocchi, neve posata sulle card, pupazzo ===== */
+.neve-c{position:fixed;inset:0;z-index:5;pointer-events:none}
+.day,.foot{position:relative}
+html.neve .day::before,html.neve .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:.75rem;z-index:4;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 12' preserveAspectRatio='none'%3E%3Cpath d='M0 0h40v6c-4 0-4 4-8 4s-4-4-8-4-4 3-8 3-4-3-8-3-4 2-8 0z' fill='%23ffffff'/%3E%3C/svg%3E") repeat-x 0 0/2.5rem 100%;filter:drop-shadow(0 1px 0 rgba(110,130,165,.4));transition:transform .7s var(--ease),opacity .7s var(--ease)}
+html.neve .day.sneve::before{transform:translateY(1.75rem) rotate(.6deg);opacity:0;transition-duration:.5s}
+.pupa-row{display:none}
+html.neve .pupa-row{display:flex;justify-content:flex-start;padding-left:.75rem;margin-bottom:-.3125rem;position:relative;z-index:2}
+.pupazzo{width:3.75rem;height:auto;transform-origin:50% 100%;animation:pupaz 6s ease-in-out infinite}
+.pupazzo.ehi{animation:pupazEhi .7s var(--ease)}
+@keyframes pupaz{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-.1875rem) rotate(1.2deg)}}
+@keyframes pupazEhi{0%,100%{transform:none}20%{transform:rotate(-9deg) translateY(-.25rem)}55%{transform:rotate(7deg)}80%{transform:rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.pupazzo{animation:none}html.neve .day::before,html.neve .foot::before{transition:none}}
 </style>
 <!-- Hotjar (Site ID 6844086): parte solo dopo il consenso ai cookie di misurazione (iubenda) -->
 <script type="text/plain" class="_iub_cs_activate-inline" data-iub-purposes="4">
@@ -885,6 +897,19 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
 </main>
 
 <footer>
+  <div class="pupa-row" aria-hidden="true"><svg class="pupazzo" id="pupazzo" viewBox="0 0 64 84" fill="none">
+    <ellipse cx="32" cy="79" rx="19" ry="3.5" fill="#fff" opacity=".7"/>
+    <path d="M14 46c-5 1-8 4-9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M50 46c5 1 8 4 9.5 8.5" stroke="#a9754a" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="32" cy="62" r="17" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="41" r="13" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="23" r="10" fill="#fff" stroke="var(--border)"/>
+    <circle cx="32" cy="57" r="1.9" fill="#3a3a3a"/><circle cx="32" cy="65" r="1.9" fill="#3a3a3a"/>
+    <path d="M22 30h20v4.5H22z" fill="var(--accent)"/><path d="M39.5 33h4.5l2.5 11-5.5-1.5z" fill="var(--accent)"/>
+    <circle cx="28.4" cy="21" r="1.6" fill="#3a3a3a"/><circle cx="35.6" cy="21" r="1.6" fill="#3a3a3a"/>
+    <path d="M32 24.4 44.5 27 32 28.8z" fill="#f0882b"/>
+    <path d="M22.5 13h19v3.2h-19z" fill="#3a3a3a"/><path d="M26 3.5h12V13H26z" fill="#3a3a3a"/>
+  </svg></div>
   <div class="foot glass">
     <div><!-- feedback nascosto per ora --><div class="fb" hidden><span data-t="fbQ">Un problema, un’idea o un parere?</span><a class="opinion-btn" href="https://surveys.hotjar.com/d14f3328-33a0-4ef2-aa57-7c8750f0fe92" target="_blank" rel="noopener"><span data-t="fbBtn">Invia un feedback</span><span class="sr-only" data-t="newTab"> (si apre in una nuova scheda)</span></a></div></div>
     <div class="prefs">
@@ -2153,6 +2178,43 @@ const STAT_OFF="mensa-stat-off";
   u.delete("stat");const q=u.toString();
   try{history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}catch(e){}
   setTimeout(()=>toast(t(v==="off"?"statOff":"statOn")),600);
+})();
+
+/* ===== Neve: solo da dicembre all'Epifania, e leggera ===== */
+(function(){
+  const oggi=oraRoma().iso,mese=+oggi.slice(5,7),gio=+oggi.slice(8,10);
+  if(!((mese===12&&gio>=1)||(mese===1&&gio<=6)))return;
+  document.documentElement.classList.add("neve");
+  /* la neve posata si stacca al tocco e dopo un po' torna */
+  const scrolla=d=>{if(d.classList.contains("sneve"))return;d.classList.add("sneve");setTimeout(()=>d.classList.remove("sneve"),7000);};
+  document.addEventListener("pointerdown",e=>{const d=e.target.closest(".day");if(d)scrolla(d);},{passive:true});
+  document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const d=e.target.closest(".day");if(d)scrolla(d);},{passive:true});
+  const pupa=document.getElementById("pupazzo");
+  if(pupa)pupa.addEventListener("pointerdown",()=>{pupa.classList.remove("ehi");void pupa.offsetWidth;pupa.classList.add("ehi");},{passive:true});
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const c=document.createElement("canvas");c.className="neve-c";c.setAttribute("aria-hidden","true");document.body.appendChild(c);
+  const cx=c.getContext("2d");let w=0,h=0,ff=[],anim=0;
+  const nuovo=y=>({x:Math.random()*w,y:y,r:.8+Math.random()*2.1,v:.22+Math.random()*.6,a:.3+Math.random()*.45,o:Math.random()*6.3,s:.2+Math.random()*.5});
+  function misura(){
+    const dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;
+    c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);c.style.width=w+"px";c.style.height=h+"px";
+    cx.setTransform(dpr,0,0,dpr,0,0);cx.fillStyle="#fff";
+    const n=Math.round(Math.min(55,Math.max(16,w/16)));
+    ff=[];for(let i=0;i<n;i++)ff.push(nuovo(Math.random()*h));
+  }
+  function passo(){
+    cx.clearRect(0,0,w,h);
+    for(const f of ff){
+      f.y+=f.v;f.o+=.012;f.x+=Math.sin(f.o)*f.s*.35;
+      if(f.y-f.r>h)Object.assign(f,nuovo(-6));
+      else if(f.x<-6)f.x=w+6;else if(f.x>w+6)f.x=-6;
+      cx.globalAlpha=f.a;cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.3);cx.fill();
+    }
+    anim=requestAnimationFrame(passo);
+  }
+  misura();passo();
+  let t=0;addEventListener("resize",()=>{clearTimeout(t);t=setTimeout(()=>{cancelAnimationFrame(anim);misura();passo();},200);},{passive:true});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnimationFrame(anim);anim=0;}else if(!anim)passo();});
 })();
 
 /* ===== STATISTICHE — numeri presi da Clarity (11-19 novembre 2026) ===== */
