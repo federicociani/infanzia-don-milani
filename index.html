@@ -820,6 +820,16 @@ nav.vsw.sw-sm{flex:none;border-radius:1rem}
 .att.past{opacity:.55}
 .att-sec .day{animation:cardIn 1s var(--ease) backwards;animation-delay:calc(.2s + var(--i,0) * .06s)}
 @media (prefers-reduced-motion:reduce){.att-sec .day,.att-h{animation:fadeOnly .3s ease backwards}}
+/* ===== Giorno speciale: card rossa scura ===== */
+.day.glass.d-spec,.dark .day.glass.d-spec{
+  --fg:#fff3f1;--fg-2:#f2d7d4;--muted-fg:#dfb2ae;--accent:#ffd9a8;--line:rgba(255,255,255,.2);--surface-2:rgba(255,255,255,.1);--tile:rgba(255,255,255,.08);--hi:rgba(255,255,255,.2);
+  background:linear-gradient(160deg,#8e1f24 0%,#3b0c10 100%);color:var(--fg);border-color:transparent;
+  box-shadow:var(--card-shadow),0 0 0 .125rem #2a090c,inset 0 1px 0 rgba(255,255,255,.18)}
+.day.d-spec .badge,.dark .day.d-spec .badge,.day.d-spec .b-prot,.dark .day.d-spec .b-prot,.day.d-spec .shr,.dark .day.d-spec .shr{background:rgba(255,255,255,.16);color:#fff3f1;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.day.d-spec .oggi{background:transparent;color:#ffd9a8}
+.day.d-spec .ico{background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.1)),var(--c)!important}
+.day.d-spec .ico.pic{background:rgba(255,255,255,.14)!important}
+.day.d-spec .mood[aria-expanded="true"],.dark .day.d-spec .mood[aria-expanded="true"]{background:#3b0c10;color:#fff3f1}
 /* ===== Allergeni: pulsante solo in vista menu, elenco nella modale ===== */
 .aller-btn{display:inline-flex;align-items:center;gap:.375rem;margin-top:.5rem;padding:.3125rem .625rem .3125rem .5rem;border-radius:999rem;background:var(--tile);color:var(--fg-2);font-size:.625rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:color .2s,background .2s}
 .aller-btn:hover{color:var(--fg);background:var(--surface-2)}
@@ -1697,7 +1707,7 @@ function dayCard(d,q=""){
     <li class="it c-${k}" data-dish="${esc(n)}" data-k="${k}" data-cat="${lab[k]||t(k)}">${FOTO.has(n)?`<span class="ico pic" aria-hidden="true"><img src="${fotoSrc(n,1)}" alt="" width="56" height="56" loading="lazy" decoding="async"></span>`:`<span class="ico" aria-hidden="true">${e}</span>`}<div><div class="lbl">${lab[k]||t(k)}</div><div class="dish">${hl(nm,q)}</div></div>${info?`<button type="button" class="go" aria-label="${esc(t("discover"))}: ${esc(nm)}" aria-haspopup="dialog">${CHEV}</button>`:""}</li>`;}).join("");
   const isFocus=d.date===focusISO, rel=relLabel(d.date);
   const relT=rel?t(rel):"";
-  return `<article class="day glass${isFocus?" today":""}" id="d-${d.date}" aria-label="${relT?relT+", ":""}${dayName(dt)} ${dayMon(dt)}">
+  return `<article class="day glass${isFocus?" today":""}${SPECIALI[d.date]?" d-spec":""}" id="d-${d.date}" aria-label="${relT?relT+", ":""}${dayName(dt)} ${dayMon(dt)}">
     <div class="day-h">
       <div class="date" aria-hidden="true"><b>${dt.getDate()}</b><i>${monShort(dt).toLocaleUpperCase(LANG)}</i></div>
       <div class="dmeta">
