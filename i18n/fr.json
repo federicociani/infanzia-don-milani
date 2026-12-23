@@ -198,7 +198,8 @@
   "allDiete": "Pour les régimes spéciaux ou éthiques/religieux, voir la section dédiée sur le site de la Commune.",
   "allSrc": "Information de Gemos pour ce réfectoire, mise à jour le 3 septembre 2026.",
   "allPdf": "PDF original",
-  "newAller": "<b>Allergènes</b> : depuis la page du menu s'ouvre la liste des allergènes signalés par le réfectoire, avec le PDF original."
+  "newAller": "<b>Allergènes</b> : depuis la page du menu s'ouvre la liste des allergènes signalés par le réfectoire, avec le PDF original.",
+  "specNatale": "Repas de Noël"
  },
  "vals": [
   "Des glucides pour avoir de l'énergie jusqu'au soir",

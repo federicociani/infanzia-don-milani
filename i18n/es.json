@@ -198,7 +198,8 @@
   "allDiete": "Para las dietas especiales o éticas/religiosas, consulta la sección correspondiente en la web del Ayuntamiento.",
   "allSrc": "Aviso de Gemos para este comedor, actualizado el 3 de septiembre de 2026.",
   "allPdf": "PDF original",
-  "newAller": "<b>Alérgenos</b>: desde la página del menú se abre la lista de alérgenos señalados por el comedor, con el PDF original."
+  "newAller": "<b>Alérgenos</b>: desde la página del menú se abre la lista de alérgenos señalados por el comedor, con el PDF original.",
+  "specNatale": "Comida de Navidad"
  },
  "vals": [
   "Hidratos de carbono para tener energía hasta la noche",

@@ -198,7 +198,8 @@
   "allDiete": "W sprawie diet specjalnych lub etyczno-religijnych należy sprawdzić odpowiednią sekcję na stronie Gminy.",
   "allSrc": "Informacja Gemos dla tej stołówki, zaktualizowana 3 września 2026 r.",
   "allPdf": "Oryginalny PDF",
-  "newAller": "<b>Alergeny</b> – ze strony menu otwiera się lista alergenów zgłoszonych przez stołówkę, wraz z oryginalnym PDF-em."
+  "newAller": "<b>Alergeny</b> – ze strony menu otwiera się lista alergenów zgłoszonych przez stołówkę, wraz z oryginalnym PDF-em.",
+  "specNatale": "Obiad świąteczny"
  },
  "vals": [
   "Węglowodany: energia aż do wieczora",

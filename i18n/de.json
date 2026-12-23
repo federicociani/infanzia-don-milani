@@ -198,7 +198,8 @@
   "allDiete": "Für besondere oder ethisch-religiöse Ernährungsformen gilt der entsprechende Bereich auf der Website der Gemeinde.",
   "allSrc": "Hinweis von Gemos für diese Mensa, Stand 3. September 2026.",
   "allPdf": "Original-PDF",
-  "newAller": "<b>Allergene</b> – auf der Menüseite lässt sich die Liste der von der Mensa gemeldeten Allergene öffnen, mit dem Original-PDF."
+  "newAller": "<b>Allergene</b> – auf der Menüseite lässt sich die Liste der von der Mensa gemeldeten Allergene öffnen, mit dem Original-PDF.",
+  "specNatale": "Weihnachtsessen"
  },
  "vals": [
   "Kohlenhydrate für Energie bis zum Abend",

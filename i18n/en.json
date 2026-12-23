@@ -198,7 +198,8 @@
   "allDiete": "For special or ethical/religious diets, see the dedicated section on the Comune's website.",
   "allSrc": "Notice from Gemos for this canteen, updated 3 September 2026.",
   "allPdf": "Original PDF",
-  "newAller": "<b>Allergens</b> – from the menu page you can open the list of allergens reported by the canteen, with the caterer's original PDF."
+  "newAller": "<b>Allergens</b> – from the menu page you can open the list of allergens reported by the canteen, with the caterer's original PDF.",
+  "specNatale": "Christmas lunch"
  },
  "vals": [
   "Carbohydrates for energy until evening",

@@ -200,6 +200,8 @@ main{position:relative;z-index:1;flex:1;padding:1.75rem 0 4rem}
 /* ombra unica e leggera per tutte le card: resta dentro lo spazio della griglia (che ha overflow nascosto) */
 .day.glass{box-shadow:var(--card-shadow),inset 0 1px 0 var(--hi),inset 0 -1px 0 var(--glass-edge)}
 .day:hover{transform:translateY(-.1875rem)}
+.dspec{display:flex;align-items:center;gap:.5rem;padding:.5rem .875rem;font-size:.6875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:inherit;background:linear-gradient(90deg,rgba(226,168,60,.34),rgba(226,168,60,.12));box-shadow:inset 0 -1px 0 var(--line)}
+.dspec span{font-size:.875rem;line-height:1}
 .day-h{display:flex;align-items:center;gap:.5rem;padding:.875rem;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--tile),transparent);position:relative}
 .date{width:4.125rem;height:4.125rem;border-radius:1.5rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none}
 .date b{font-family:var(--font-display);font-size:1.1875rem;line-height:1}
@@ -1219,6 +1221,7 @@ const IT={
   statWhy:"Per capire se questa pagina serve davvero alle famiglie. Se i numeri lo confermano, l'idea è proporla alla scuola perché un domani diventi un canale ufficiale, invece di restare un'iniziativa di qualche genitore.",
   statNote:"Dati raccolti con Microsoft Clarity.",
   allBtn:"Allergeni",
+  specNatale:"Pranzo di Natale",
   allTitle:"Segnalazione allergeni",
   allIntro:"Pur applicando tutte le procedure per ridurre i rischi di contaminazione crociata, gli alimenti serviti in questo refettorio possono contenere uno o più dei seguenti allergeni, come ingredienti o in tracce, e i prodotti che li contengono.",
   allListT:"Elenco degli allergeni alimentari",
@@ -1303,6 +1306,7 @@ async function setLang(code,store){
 }
 /* ===== DATI MENU — Menù Scuola dell'infanzia e primaria, Comune di Cervia, A.S. 2026-2027 (15/09 – 23/12/2026)
    Formato: [data, primo, secondo, contorno, pane, frutta, merenda]. Dove il PDF distingue primaria/infanzia è riportata la versione infanzia. */
+const SPECIALI={"2026-12-23":["🎄","specNatale"]};
 const DAYS = [
   ["2026-09-15", "Pastina in passato di legumi misti", "Crocchette di verdura", "Verdura cruda", "Pane Comune", "Frutta", "Yogurt"],
   ["2026-09-16", "Pasta olio e parmigiano", "Pesce gratinato al forno", "Verdura cruda", "Pane Integrale", "Frutta", "Frutta fresca e cracker"],
@@ -1664,6 +1668,7 @@ function dayCard(d,q=""){
       </div>
       <div class="tags">${SHR(`day:${d.date}`)}</div>
     </div>
+    ${SPECIALI[d.date]?`<div class="dspec"><span aria-hidden="true">${SPECIALI[d.date][0]}</span>${esc(t(SPECIALI[d.date][1]))}</div>`:""}
     ${items?`<ul class="items">${items}</ul><div class="day-f">${d.mood?`<button type="button" class="mood" data-mood="${d.mood}" aria-expanded="false" aria-label="${esc(t("m_"+d.mood))}: ${esc(t("whatMeans"))}">${MOODS[d.mood].i}</button><span class="mood-l">${esc(t("m_"+d.mood))}</span>`:"<span></span>"}<button type="button" class="ai-info" data-ai-info aria-haspopup="dialog" aria-label="${esc(t("aiTitle"))}: ${esc(t("whatMeans"))}"><span>${esc(t("aiInfo"))}</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M11 2.5 13 7.5l5 2-5 2-2 5-2-5-5-2 5-2Z"/><path d="M18.5 14l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9Z"/></svg></button></div>`:`<p class="noday">${esc(t("noday"))}</p>`}
   </article>`;
 }
