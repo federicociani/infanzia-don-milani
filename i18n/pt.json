@@ -199,7 +199,18 @@
   "allSrc": "Aviso da Gemos para este refeitório, atualizado em 3 de setembro de 2026.",
   "allPdf": "PDF original",
   "newAller": "<b>Alérgenos</b>: na página do menu abre-se a lista dos alérgenos indicados pelo refeitório, com o PDF original.",
-  "specNatale": "Almoço de Natal"
+  "specNatale": "Almoço de Natal",
+  "camBtn": "Qualidade da comida",
+  "camTitle": "Qualidade da comida e ambiente",
+  "camIntro": "Os Critérios Ambientais Mínimos (CAM) são os requisitos definidos pelo Ministério do Ambiente italiano no decreto de 10 de março de 2020 para os refeitórios públicos. Servem para apoiar uma agricultura e uma pecuária mais respeitosas, proteger a biodiversidade do mar, favorecer os produtos do território e de cadeia curta e reduzir os resíduos.",
+  "camBioT": "Quanto é orgânico",
+  "camPesceT": "O peixe",
+  "camDopT": "Produtos DOP e IGP",
+  "camDopNote": "DOP e IGP são selos europeus que ligam um produto ao seu território de origem e a um regulamento de produção.",
+  "camSrc": "Documento da Gemos sobre os Critérios Ambientais Mínimos para os refeitórios escolares.",
+  "camSt1": "Cura de 14-16 meses",
+  "camSt2": "Cura mínima de 24 meses",
+  "newCam": "<b>Qualidade da comida</b>: na página do menu abrem-se os Critérios Ambientais Mínimos: quanto da comida é orgânica, de onde vem o peixe e quais produtos são DOP ou IGP."
  },
  "vals": [
   "Hidratos de carbono para ter energia até à noite",
@@ -1035,6 +1046,19 @@
      "Em caso de atraso, avisar a escola"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Almoço de Natal",
+   "it": [
+    [
+     "Onde",
+     "Na escola, como todos os anos, o tradicional almoço de Natal"
+    ],
+    [
+     "Roupa",
+     "À escolha das famílias"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Tremoço",
   "Leite (incluindo lactose)",
   "Moluscos"
+ ],
+ "camBio": [
+  "Frutas, verduras, leguminosas, cereais e derivados: pelo menos 50% orgânico",
+  "Ovos, leite, iogurte, sucos e néctares de fruta, geleias e compotas: 100% orgânico",
+  "Azeite extra virgem: 40% orgânico",
+  "Tomate pelado, polpa e passata: 33% orgânico",
+  "Embutidos e queijos: 30% orgânico quando disponível, ou com selo DOP ou IGP",
+  "Carne bovina: 50% orgânico, mais outros 10% orgânico ou certificado (Qualidade Nacional Zootécnica, qualidades regionais, Antibiotic Free ou IGP)",
+  "Carne suína: 10% orgânico ou Antibiotic Free. Carne de aves: 20% orgânico e 80% orgânico ou Antibiotic Free",
+  "Bananas: orgânicas ou de comércio justo"
+ ],
+ "camPesce": [
+  "Pescado nas zonas FAO 27 (oceano Atlântico) e FAO 37 (mar Mediterrâneo)",
+  "Peixe fresco de produtores locais: filés de sardinha, anchovas, filés de tainha",
+  "Solha com certificação MSC de pesca sustentável"
  ]
 }

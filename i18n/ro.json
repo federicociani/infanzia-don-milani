@@ -199,7 +199,18 @@
   "allSrc": "Informare Gemos pentru această cantină, actualizată la 3 septembrie 2026.",
   "allPdf": "PDF original",
   "newAller": "<b>Alergeni</b> – din pagina meniului se deschide lista alergenilor semnalați de cantină, cu PDF-ul original.",
-  "specNatale": "Prânz de Crăciun"
+  "specNatale": "Prânz de Crăciun",
+  "camBtn": "Calitatea mâncării",
+  "camTitle": "Calitatea mâncării și mediul",
+  "camIntro": "Criteriile Ambientale Minime (CAM) sunt cerințele stabilite de Ministerul Mediului din Italia prin decretul din 10 martie 2020 pentru cantinele publice. Ele sprijină o agricultură și o creștere a animalelor mai respectuoase, protejează biodiversitatea mării, favorizează produsele locale și lanțul scurt și reduc deșeurile.",
+  "camBioT": "Cât este bio",
+  "camPesceT": "Peștele",
+  "camDopT": "Produse DOP și IGP",
+  "camDopNote": "DOP și IGP sunt mărci europene care leagă un produs de zona sa de origine și de un caiet de sarcini.",
+  "camSrc": "Document Gemos privind Criteriile Ambientale Minime pentru cantinele școlare.",
+  "camSt1": "Maturare 14-16 luni",
+  "camSt2": "Maturare minimă 24 de luni",
+  "newCam": "<b>Calitatea mâncării</b> – din pagina meniului se deschid Criteriile Ambientale Minime: cât din mâncare este bio, de unde vine peștele și care produse sunt DOP sau IGP."
  },
  "vals": [
   "Carbohidrați pentru energie până seara",
@@ -1035,6 +1046,19 @@
      "În caz de întârziere, anunțați școala"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Prânz de Crăciun",
+   "it": [
+    [
+     "Unde",
+     "La școală, ca în fiecare an, tradiționalul prânz de Crăciun"
+    ],
+    [
+     "Îmbrăcăminte",
+     "La alegerea familiilor"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Lupin",
   "Lapte (inclusiv lactoză)",
   "Moluște"
+ ],
+ "camBio": [
+  "Fructe, legume, leguminoase, cereale și derivate: cel puțin 50% bio",
+  "Ouă, lapte, iaurt, sucuri și nectaruri de fructe, gemuri și dulcețuri: 100% bio",
+  "Ulei de măsline extravirgin: 40% bio",
+  "Roșii decojite, pulpă și pastă de roșii: 33% bio",
+  "Mezeluri și brânzeturi: 30% bio când sunt disponibile, sau cu marcă DOP ori IGP",
+  "Carne de vită: 50% bio, plus încă 10% bio sau certificat (Calitate Națională Zootehnică, calități regionale, Antibiotic Free sau IGP)",
+  "Carne de porc: 10% bio sau Antibiotic Free. Carne de pasăre: 20% bio și 80% bio sau Antibiotic Free",
+  "Banane: bio sau din comerț echitabil"
+ ],
+ "camPesce": [
+  "Pescuit în zonele FAO 27 (Oceanul Atlantic) și FAO 37 (Marea Mediterană)",
+  "Pește proaspăt de la producători locali: file de sardine, hamsii, file de chefal",
+  "Cambulă cu certificare MSC de pescuit durabil"
  ]
 }

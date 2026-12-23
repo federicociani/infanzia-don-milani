@@ -199,7 +199,18 @@
   "allSrc": "Aviso de Gemos para este comedor, actualizado el 3 de septiembre de 2026.",
   "allPdf": "PDF original",
   "newAller": "<b>Alérgenos</b>: desde la página del menú se abre la lista de alérgenos señalados por el comedor, con el PDF original.",
-  "specNatale": "Comida de Navidad"
+  "specNatale": "Comida de Navidad",
+  "camBtn": "Calidad de la comida",
+  "camTitle": "Calidad de la comida y medio ambiente",
+  "camIntro": "Los Criterios Ambientales Mínimos (CAM) son los requisitos fijados por el Ministerio del Medio Ambiente italiano con el decreto del 10 de marzo de 2020 para los comedores públicos. Sirven para apoyar una agricultura y una ganadería más respetuosas, proteger la biodiversidad del mar, favorecer los productos del territorio y de cadena corta y reducir los residuos.",
+  "camBioT": "Cuánto es ecológico",
+  "camPesceT": "El pescado",
+  "camDopT": "Productos DOP e IGP",
+  "camDopNote": "DOP e IGP son sellos europeos que vinculan un producto con su territorio de origen y con un pliego de producción.",
+  "camSrc": "Documento de Gemos sobre los Criterios Ambientales Mínimos para los comedores escolares.",
+  "camSt1": "Curación de 14-16 meses",
+  "camSt2": "Curación mínima de 24 meses",
+  "newCam": "<b>Calidad de la comida</b>: desde la página del menú se abren los Criterios Ambientales Mínimos: cuánta comida es ecológica, de dónde viene el pescado y qué productos son DOP o IGP."
  },
  "vals": [
   "Hidratos de carbono para tener energía hasta la noche",
@@ -1035,6 +1046,19 @@
      "En caso de retraso, avisar al colegio"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Comida de Navidad",
+   "it": [
+    [
+     "Dónde",
+     "En la escuela, como cada año, la tradicional comida de Navidad"
+    ],
+    [
+     "Ropa",
+     "A elección de las familias"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Altramuces",
   "Leche (incluida la lactosa)",
   "Moluscos"
+ ],
+ "camBio": [
+  "Fruta, verdura, legumbres, cereales y derivados: al menos 50% ecológico",
+  "Huevos, leche, yogur, zumos y néctares de fruta, mermeladas y confituras: 100% ecológico",
+  "Aceite de oliva virgen extra: 40% ecológico",
+  "Tomate pelado, troceado y triturado: 33% ecológico",
+  "Embutidos y quesos: 30% ecológico cuando esté disponible, o con sello DOP o IGP",
+  "Carne de vacuno: 50% ecológico, más otro 10% ecológico o certificado (Calidad Nacional Ganadera, calidades regionales, Antibiotic Free o IGP)",
+  "Carne de cerdo: 10% ecológico o Antibiotic Free. Carne de ave: 20% ecológico y 80% ecológico o Antibiotic Free",
+  "Plátanos: ecológicos o de comercio justo"
+ ],
+ "camPesce": [
+  "Pescado en las zonas FAO 27 (océano Atlántico) y FAO 37 (mar Mediterráneo)",
+  "Pescado fresco de productores locales: filetes de sardina, anchoas, filetes de mújol",
+  "Platija con certificación MSC de pesca sostenible"
  ]
 }

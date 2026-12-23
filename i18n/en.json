@@ -199,7 +199,18 @@
   "allSrc": "Notice from Gemos for this canteen, updated 3 September 2026.",
   "allPdf": "Original PDF",
   "newAller": "<b>Allergens</b> – from the menu page you can open the list of allergens reported by the canteen, with the caterer's original PDF.",
-  "specNatale": "Christmas lunch"
+  "specNatale": "Christmas lunch",
+  "camBtn": "Food quality",
+  "camTitle": "Food quality and the environment",
+  "camIntro": "The Minimum Environmental Criteria (CAM) are the requirements set by the Italian Ministry of the Environment in the decree of 10 March 2020 for public canteens. They support more respectful farming and livestock, protect marine biodiversity, favour local and short-chain products and reduce waste.",
+  "camBioT": "How much is organic",
+  "camPesceT": "The fish",
+  "camDopT": "PDO and PGI products",
+  "camDopNote": "PDO and PGI are European marks that tie a product to its area of origin and to a production standard.",
+  "camSrc": "Gemos document on the Minimum Environmental Criteria for school catering.",
+  "camSt1": "Aged 14-16 months",
+  "camSt2": "Aged at least 24 months",
+  "newCam": "<b>Food quality</b> – from the menu page you can open the Minimum Environmental Criteria: how much of the food is organic, where the fish comes from and which products are PDO or PGI."
  },
  "vals": [
   "Carbohydrates for energy until evening",
@@ -1035,6 +1046,19 @@
      "If you are running late, let the school know"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Christmas lunch",
+   "it": [
+    [
+     "Where",
+     "At school, as every year, the traditional Christmas lunch"
+    ],
+    [
+     "Clothes",
+     "Up to each family"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Lupin",
   "Milk (including lactose)",
   "Molluscs"
+ ],
+ "camBio": [
+  "Fruit, vegetables, pulses, cereals and cereal products: at least 50% organic",
+  "Eggs, milk, yogurt, fruit juices and nectars, jams and preserves: 100% organic",
+  "Extra virgin olive oil: 40% organic",
+  "Peeled, chopped and puréed tomatoes: 33% organic",
+  "Cured meats and cheeses: 30% organic where available, or PDO or PGI",
+  "Beef: 50% organic, plus another 10% organic or certified (National Livestock Quality scheme, regional quality schemes, Antibiotic Free or PGI)",
+  "Pork: 10% organic or Antibiotic Free. Poultry: 20% organic and 80% organic or Antibiotic Free",
+  "Bananas: organic or fair trade"
+ ],
+ "camPesce": [
+  "Caught in FAO zones 27 (Atlantic Ocean) and 37 (Mediterranean Sea)",
+  "Fresh fish from local producers: sardine fillets, anchovies, mullet fillets",
+  "Plaice with MSC sustainable fishing certification"
  ]
 }

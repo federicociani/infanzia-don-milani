@@ -199,7 +199,18 @@
   "allSrc": "Hinweis von Gemos für diese Mensa, Stand 3. September 2026.",
   "allPdf": "Original-PDF",
   "newAller": "<b>Allergene</b> – auf der Menüseite lässt sich die Liste der von der Mensa gemeldeten Allergene öffnen, mit dem Original-PDF.",
-  "specNatale": "Weihnachtsessen"
+  "specNatale": "Weihnachtsessen",
+  "camBtn": "Qualität des Essens",
+  "camTitle": "Qualität des Essens und Umwelt",
+  "camIntro": "Die Mindestumweltkriterien (CAM) sind die Anforderungen, die das italienische Umweltministerium mit dem Dekret vom 10. März 2020 für öffentliche Mensen festgelegt hat. Sie fördern eine schonendere Landwirtschaft und Tierhaltung, schützen die Artenvielfalt im Meer, bevorzugen regionale Erzeugnisse und kurze Lieferketten und verringern Abfall.",
+  "camBioT": "Wie viel ist bio",
+  "camPesceT": "Der Fisch",
+  "camDopT": "Erzeugnisse mit g.U. und g.g.A.",
+  "camDopNote": "g.U. und g.g.A. sind EU-Siegel, die ein Erzeugnis an sein Ursprungsgebiet und an eine Produktspezifikation binden.",
+  "camSrc": "Unterlage von Gemos zu den Mindestumweltkriterien für die Schulverpflegung.",
+  "camSt1": "Reifung 14-16 Monate",
+  "camSt2": "Reifung mindestens 24 Monate",
+  "newCam": "<b>Qualität des Essens</b> – auf der Menüseite lassen sich die Mindestumweltkriterien öffnen: wie viel bio ist, woher der Fisch kommt und welche Erzeugnisse g.U. oder g.g.A. sind."
  },
  "vals": [
   "Kohlenhydrate für Energie bis zum Abend",
@@ -1035,6 +1046,19 @@
      "Bei Verspätung bitte in der Schule Bescheid geben"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Weihnachtsessen",
+   "it": [
+    [
+     "Wo",
+     "In der Schule, wie jedes Jahr, das traditionelle Weihnachtsessen"
+    ],
+    [
+     "Kleidung",
+     "Nach Wahl der Familien"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Lupinen",
   "Milch (einschließlich Laktose)",
   "Weichtiere"
+ ],
+ "camBio": [
+  "Obst, Gemüse, Hülsenfrüchte, Getreide und Getreideerzeugnisse: mindestens 50% bio",
+  "Eier, Milch, Joghurt, Fruchtsäfte und -nektare, Marmeladen und Konfitüren: 100% bio",
+  "Natives Olivenöl extra: 40% bio",
+  "Geschälte Tomaten, Tomatenstücke und passierte Tomaten: 33% bio",
+  "Wurstwaren und Käse: 30% bio, soweit verfügbar, oder mit g.U. bzw. g.g.A.",
+  "Rindfleisch: 50% bio, dazu weitere 10% bio oder zertifiziert (Nationales Qualitätssystem Tierhaltung, regionale Qualitätssysteme, Antibiotic Free oder g.g.A.)",
+  "Schweinefleisch: 10% bio oder Antibiotic Free. Geflügel: 20% bio und 80% bio oder Antibiotic Free",
+  "Bananen: bio oder aus fairem Handel"
+ ],
+ "camPesce": [
+  "Gefangen in den FAO-Gebieten 27 (Atlantik) und 37 (Mittelmeer)",
+  "Frischer Fisch von örtlichen Erzeugern: Sardinenfilets, Sardellen, Meeräschenfilets",
+  "Scholle mit MSC-Zertifizierung für nachhaltige Fischerei"
  ]
 }

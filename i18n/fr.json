@@ -199,7 +199,18 @@
   "allSrc": "Information de Gemos pour ce réfectoire, mise à jour le 3 septembre 2026.",
   "allPdf": "PDF original",
   "newAller": "<b>Allergènes</b> : depuis la page du menu s'ouvre la liste des allergènes signalés par le réfectoire, avec le PDF original.",
-  "specNatale": "Repas de Noël"
+  "specNatale": "Repas de Noël",
+  "camBtn": "Qualité des repas",
+  "camTitle": "Qualité des repas et environnement",
+  "camIntro": "Les Critères environnementaux minimaux (CAM) sont les exigences fixées par le ministère italien de l'Environnement par le décret du 10 mars 2020 pour les cantines publiques. Ils soutiennent une agriculture et un élevage plus respectueux, protègent la biodiversité marine, favorisent les produits du territoire et les circuits courts et réduisent les déchets.",
+  "camBioT": "La part de bio",
+  "camPesceT": "Le poisson",
+  "camDopT": "Produits AOP et IGP",
+  "camDopNote": "AOP et IGP sont des labels européens qui lient un produit à son territoire d'origine et à un cahier des charges.",
+  "camSrc": "Document de Gemos sur les Critères environnementaux minimaux pour la restauration scolaire.",
+  "camSt1": "Affinage de 14-16 mois",
+  "camSt2": "Affinage minimum de 24 mois",
+  "newCam": "<b>Qualité des repas</b> : depuis la page du menu s'ouvrent les Critères environnementaux minimaux : la part de bio, la provenance du poisson et les produits AOP ou IGP."
  },
  "vals": [
   "Des glucides pour avoir de l'énergie jusqu'au soir",
@@ -1035,6 +1046,19 @@
      "En cas de retard, prévenir l'école"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Repas de Noël",
+   "it": [
+    [
+     "Où",
+     "À l'école, comme chaque année, le traditionnel repas de Noël"
+    ],
+    [
+     "Tenue",
+     "Au choix des familles"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Lupin",
   "Lait (y compris le lactose)",
   "Mollusques"
+ ],
+ "camBio": [
+  "Fruits, légumes, légumineuses, céréales et dérivés : au moins 50% bio",
+  "Œufs, lait, yaourt, jus et nectars de fruits, confitures : 100% bio",
+  "Huile d'olive vierge extra : 40% bio",
+  "Tomates pelées, pulpe et purée de tomate : 33% bio",
+  "Charcuteries et fromages : 30% bio si disponible, ou label AOP ou IGP",
+  "Viande bovine : 50% bio, plus 10% bio ou certifié (Qualité nationale zootechnique, qualités régionales, Antibiotic Free ou IGP)",
+  "Viande porcine : 10% bio ou Antibiotic Free. Volaille : 20% bio et 80% bio ou Antibiotic Free",
+  "Bananes : bio ou issues du commerce équitable"
+ ],
+ "camPesce": [
+  "Pêché dans les zones FAO 27 (océan Atlantique) et FAO 37 (mer Méditerranée)",
+  "Poisson frais de producteurs locaux : filets de sardine, anchois, filets de mulet",
+  "Plie avec certification MSC de pêche durable"
  ]
 }

@@ -199,7 +199,18 @@
   "allSrc": "Njoftim i Gemos për këtë mensë, përditësuar më 3 shtator 2026.",
   "allPdf": "PDF-ja origjinale",
   "newAller": "<b>Alergjenët</b> – nga faqja e menusë hapet lista e alergjenëve të njoftuar nga mensa, me PDF-në origjinale.",
-  "specNatale": "Dreka e Krishtlindjeve"
+  "specNatale": "Dreka e Krishtlindjeve",
+  "camBtn": "Cilësia e ushqimit",
+  "camTitle": "Cilësia e ushqimit dhe mjedisi",
+  "camIntro": "Kriteret Minimale Mjedisore (CAM) janë kërkesat e vendosura nga Ministria e Mjedisit e Italisë me dekretin e 10 marsit 2020 për mensat publike. Ato mbështesin një bujqësi dhe blegtori më të kujdesshme, mbrojnë biodiversitetin e detit, favorizojnë produktet vendore me zinxhir të shkurtër dhe pakësojnë mbetjet.",
+  "camBioT": "Sa është bio",
+  "camPesceT": "Peshku",
+  "camDopT": "Produkte DOP dhe IGP",
+  "camDopNote": "DOP dhe IGP janë marka evropiane që lidhin një produkt me territorin e origjinës dhe me një rregullore prodhimi.",
+  "camSrc": "Dokument i Gemos për Kriteret Minimale Mjedisore në mensat shkollore.",
+  "camSt1": "Pjekuri 14-16 muaj",
+  "camSt2": "Pjekuri të paktën 24 muaj",
+  "newCam": "<b>Cilësia e ushqimit</b> – nga faqja e menusë hapen Kriteret Minimale Mjedisore: sa nga ushqimi është bio, nga vjen peshku dhe cilat produkte janë DOP ose IGP."
  },
  "vals": [
   "Karbohidrate për energji deri në mbrëmje",
@@ -1035,6 +1046,19 @@
      "Në rast vonese, njoftoni shkollën"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Dreka e Krishtlindjeve",
+   "it": [
+    [
+     "Ku",
+     "Në shkollë, si çdo vit, dreka tradicionale e Krishtlindjeve"
+    ],
+    [
+     "Veshja",
+     "Sipas dëshirës së familjeve"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Lupina",
   "Qumësht (përfshirë laktozën)",
   "Molusqe"
+ ],
+ "camBio": [
+  "Fruta, perime, bishtajore, drithëra dhe derivate: të paktën 50% bio",
+  "Vezë, qumësht, kos, lëngje dhe nektar frutash, reçel dhe marmelatë: 100% bio",
+  "Vaj ulliri ekstra i virgjër: 40% bio",
+  "Domate të qëruara, pulpë dhe salcë domatesh: 33% bio",
+  "Sallam dhe djathëra: 30% bio kur gjenden, ose me markë DOP a IGP",
+  "Mish lope: 50% bio, plus edhe 10% bio ose i certifikuar (Cilësi Kombëtare Zooteknike, cilësi rajonale, Antibiotic Free ose IGP)",
+  "Mish derri: 10% bio ose Antibiotic Free. Mish pule: 20% bio dhe 80% bio ose Antibiotic Free",
+  "Banane: bio ose nga tregtia e drejtë"
+ ],
+ "camPesce": [
+  "Peshkuar në zonat FAO 27 (Oqeani Atlantik) dhe FAO 37 (Deti Mesdhe)",
+  "Peshk i freskët nga prodhues vendorë: file sardelesh, açuga, file qefulli",
+  "Shojzë me certifikim MSC për peshkim të qëndrueshëm"
  ]
 }

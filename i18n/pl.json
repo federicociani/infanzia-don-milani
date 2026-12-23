@@ -199,7 +199,18 @@
   "allSrc": "Informacja Gemos dla tej stołówki, zaktualizowana 3 września 2026 r.",
   "allPdf": "Oryginalny PDF",
   "newAller": "<b>Alergeny</b> – ze strony menu otwiera się lista alergenów zgłoszonych przez stołówkę, wraz z oryginalnym PDF-em.",
-  "specNatale": "Obiad świąteczny"
+  "specNatale": "Obiad świąteczny",
+  "camBtn": "Jakość jedzenia",
+  "camTitle": "Jakość jedzenia i środowisko",
+  "camIntro": "Minimalne Kryteria Środowiskowe (CAM) to wymogi określone przez włoskie Ministerstwo Środowiska w dekrecie z 10 marca 2020 r. dla stołówek publicznych. Wspierają bardziej przyjazne rolnictwo i hodowlę, chronią różnorodność biologiczną morza, promują produkty lokalne i krótki łańcuch dostaw oraz ograniczają odpady.",
+  "camBioT": "Ile jest ekologiczne",
+  "camPesceT": "Ryby",
+  "camDopT": "Produkty ChNP i ChOG",
+  "camDopNote": "ChNP i ChOG to europejskie oznaczenia, które wiążą produkt z obszarem pochodzenia i ze specyfikacją produkcji.",
+  "camSrc": "Dokument Gemos o Minimalnych Kryteriach Środowiskowych dla stołówek szkolnych.",
+  "camSt1": "Dojrzewanie 14-16 miesięcy",
+  "camSt2": "Dojrzewanie minimum 24 miesiące",
+  "newCam": "<b>Jakość jedzenia</b> – ze strony menu otwierają się Minimalne Kryteria Środowiskowe: ile jedzenia jest ekologiczne, skąd pochodzi ryba i które produkty mają ChNP lub ChOG."
  },
  "vals": [
   "Węglowodany: energia aż do wieczora",
@@ -1035,6 +1046,19 @@
      "W razie spóźnienia uprzedzić przedszkole"
     ]
    ]
+  },
+  "pranzo-natale": {
+   "t": "Obiad świąteczny",
+   "it": [
+    [
+     "Gdzie",
+     "W szkole, jak co roku, tradycyjny obiad świąteczny"
+    ],
+    [
+     "Ubranie",
+     "Według uznania rodzin"
+    ]
+   ]
   }
  },
  "allerg": [
@@ -1052,5 +1076,20 @@
   "Łubin",
   "Mleko (w tym laktoza)",
   "Mięczaki"
+ ],
+ "camBio": [
+  "Owoce, warzywa, rośliny strączkowe, zboża i przetwory: co najmniej 50% ekologiczne",
+  "Jaja, mleko, jogurt, soki i nektary owocowe, dżemy i konfitury: 100% ekologiczne",
+  "Oliwa z oliwek extra vergine: 40% ekologiczna",
+  "Pomidory w puszce, pulpa i passata: 33% ekologiczne",
+  "Wędliny i sery: 30% ekologiczne, gdy są dostępne, albo z oznaczeniem ChNP lub ChOG",
+  "Wołowina: 50% ekologiczna, plus kolejne 10% ekologiczne lub certyfikowane (Krajowy System Jakości Zootechnicznej, systemy regionalne, Antibiotic Free lub ChOG)",
+  "Wieprzowina: 10% ekologiczna lub Antibiotic Free. Drób: 20% ekologiczny i 80% ekologiczny lub Antibiotic Free",
+  "Banany: ekologiczne lub ze sprawiedliwego handlu"
+ ],
+ "camPesce": [
+  "Poławiane w obszarach FAO 27 (Ocean Atlantycki) i FAO 37 (Morze Śródziemne)",
+  "Świeże ryby od lokalnych producentów: filety z sardynek, sardele, filety z cefala",
+  "Gładzica z certyfikatem MSC zrównoważonego rybołówstwa"
  ]
 }
