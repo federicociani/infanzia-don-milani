@@ -210,7 +210,20 @@
   "camSrc": "Document de Gemos sur les Critères environnementaux minimaux pour la restauration scolaire.",
   "camSt1": "Affinage de 14-16 mois",
   "camSt2": "Affinage minimum de 24 mois",
-  "newCam": "<b>Qualité des repas</b> : depuis la page du menu s'ouvrent les Critères environnementaux minimaux : la part de bio, la provenance du poisson et les produits AOP ou IGP."
+  "newCam": "<b>Qualité des repas</b> : depuis la page du menu s'ouvrent les Critères environnementaux minimaux : la part de bio, la provenance du poisson et les produits AOP ou IGP.",
+  "infoOrariT": "Horaires et sorties",
+  "infoOrario": "Horaires",
+  "infoOrarioV": "8h00 – 16h00, avec la cantine",
+  "infoUscite": "Sorties anticipées",
+  "infoUsciteV": "À 13h15, après le repas : le 23 décembre 2026 (Noël) et le 9 février 2027 (Mardi gras)",
+  "infoGiugno": "Fin juin",
+  "infoGiugnoV": "Du 25 au 30 juin 2027 l'horaire est 8h00 – 14h00, avec la cantine",
+  "infoVacanze": "Vacances",
+  "infoVacanzeV": "Noël du 24 décembre au 6 janvier, Pâques du 25 au 30 mars",
+  "infoAnno": "Année scolaire",
+  "infoAnnoV": "Du 15 septembre 2026 au 30 juin 2027",
+  "infoOrariNote": "Horaires de l'école Don Milani. Les autres écoles de l'Istituto Comprensivo Cervia 2 ont des horaires différents : ils figurent dans le calendrier complet.",
+  "infoCalPdf": "Calendrier scolaire (PDF)"
  },
  "vals": [
   "Des glucides pour avoir de l'énergie jusqu'au soir",
@@ -1057,6 +1070,36 @@
     [
      "Tenue",
      "Au choix des familles"
+    ],
+    [
+     "Sortie",
+     "À 13h15, juste après le repas"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Un cadeau pour les enfants de Bologne",
+   "it": [
+    [
+     "Ce qu'ils ont apporté",
+     "Une grande affiche avec un sapin de Noël réalisé par les enfants et des cadeaux"
+    ],
+    [
+     "Pour qui",
+     "Les enfants du service d'onco-hématologie pédiatrique de Bologne"
+    ],
+    [
+     "Pourquoi",
+     "Pour apporter un sourire à ceux qui passent les fêtes à l'hôpital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Mardi gras",
+   "it": [
+    [
+     "Sortie",
+     "À 13h15, après le repas à la cantine"
     ]
    ]
   }

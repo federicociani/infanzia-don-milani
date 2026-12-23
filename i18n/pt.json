@@ -210,7 +210,20 @@
   "camSrc": "Documento da Gemos sobre os Critérios Ambientais Mínimos para os refeitórios escolares.",
   "camSt1": "Cura de 14-16 meses",
   "camSt2": "Cura mínima de 24 meses",
-  "newCam": "<b>Qualidade da comida</b>: na página do menu abrem-se os Critérios Ambientais Mínimos: quanto da comida é orgânica, de onde vem o peixe e quais produtos são DOP ou IGP."
+  "newCam": "<b>Qualidade da comida</b>: na página do menu abrem-se os Critérios Ambientais Mínimos: quanto da comida é orgânica, de onde vem o peixe e quais produtos são DOP ou IGP.",
+  "infoOrariT": "Horário e saídas",
+  "infoOrario": "Horário",
+  "infoOrarioV": "8:00 – 16:00, com refeitório",
+  "infoUscite": "Saídas antecipadas",
+  "infoUsciteV": "Às 13:15, depois do almoço: em 23 de dezembro de 2026 (Natal) e 9 de fevereiro de 2027 (Terça-feira de Carnaval)",
+  "infoGiugno": "Fim de junho",
+  "infoGiugnoV": "De 25 a 30 de junho de 2027 o horário é 8:00 – 14:00, com refeitório",
+  "infoVacanze": "Férias",
+  "infoVacanzeV": "Natal de 24 de dezembro a 6 de janeiro, Páscoa de 25 a 30 de março",
+  "infoAnno": "Ano letivo",
+  "infoAnnoV": "De 15 de setembro de 2026 a 30 de junho de 2027",
+  "infoOrariNote": "Horário da escola Don Milani. As outras escolas do Istituto Comprensivo Cervia 2 têm horários diferentes: estão no calendário completo.",
+  "infoCalPdf": "Calendário escolar (PDF)"
  },
  "vals": [
   "Hidratos de carbono para ter energia até à noite",
@@ -1057,6 +1070,36 @@
     [
      "Roupa",
      "À escolha das famílias"
+    ],
+    [
+     "Saída",
+     "Às 13:15, logo após o almoço"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Um presente para as crianças de Bolonha",
+   "it": [
+    [
+     "O que levaram",
+     "Um grande cartaz com uma árvore de Natal feita pelas crianças e alguns presentes"
+    ],
+    [
+     "Para quem",
+     "As crianças da ala de onco-hematologia pediátrica de Bolonha"
+    ],
+    [
+     "Porquê",
+     "Para levar um sorriso a quem passa as festas no hospital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Terça-feira de Carnaval",
+   "it": [
+    [
+     "Saída",
+     "Às 13:15, depois do almoço no refeitório"
     ]
    ]
   }

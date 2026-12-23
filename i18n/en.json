@@ -210,7 +210,20 @@
   "camSrc": "Gemos document on the Minimum Environmental Criteria for school catering.",
   "camSt1": "Aged 14-16 months",
   "camSt2": "Aged at least 24 months",
-  "newCam": "<b>Food quality</b> – from the menu page you can open the Minimum Environmental Criteria: how much of the food is organic, where the fish comes from and which products are PDO or PGI."
+  "newCam": "<b>Food quality</b> – from the menu page you can open the Minimum Environmental Criteria: how much of the food is organic, where the fish comes from and which products are PDO or PGI.",
+  "infoOrariT": "Hours and pick-up",
+  "infoOrario": "Hours",
+  "infoOrarioV": "8:00 – 16:00, with lunch in the canteen",
+  "infoUscite": "Early finishes",
+  "infoUsciteV": "At 13:15, after lunch: on 23 December 2026 (Christmas) and 9 February 2027 (Shrove Tuesday)",
+  "infoGiugno": "End of June",
+  "infoGiugnoV": "From 25 to 30 June 2027 the hours are 8:00 – 14:00, with the canteen",
+  "infoVacanze": "Holidays",
+  "infoVacanzeV": "Christmas from 24 December to 6 January, Easter from 25 to 30 March",
+  "infoAnno": "School year",
+  "infoAnnoV": "From 15 September 2026 to 30 June 2027",
+  "infoOrariNote": "Hours for the Don Milani school. The other schools of the Istituto Comprensivo Cervia 2 have different hours: you can find them in the full calendar.",
+  "infoCalPdf": "School calendar (PDF)"
  },
  "vals": [
   "Carbohydrates for energy until evening",
@@ -1057,6 +1070,36 @@
     [
      "Clothes",
      "Up to each family"
+    ],
+    [
+     "Pick-up",
+     "At 13:15, right after lunch"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "A gift for the children in Bologna",
+   "it": [
+    [
+     "What they brought",
+     "A big poster with a Christmas tree made by the children, and presents"
+    ],
+    [
+     "For whom",
+     "The children of the paediatric onco-haematology ward in Bologna"
+    ],
+    [
+     "Why",
+     "To bring a smile to those spending the holidays in hospital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Shrove Tuesday",
+   "it": [
+    [
+     "Pick-up",
+     "At 13:15, after lunch in the canteen"
     ]
    ]
   }

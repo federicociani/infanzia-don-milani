@@ -210,7 +210,20 @@
   "camSrc": "Documento de Gemos sobre los Criterios Ambientales Mínimos para los comedores escolares.",
   "camSt1": "Curación de 14-16 meses",
   "camSt2": "Curación mínima de 24 meses",
-  "newCam": "<b>Calidad de la comida</b>: desde la página del menú se abren los Criterios Ambientales Mínimos: cuánta comida es ecológica, de dónde viene el pescado y qué productos son DOP o IGP."
+  "newCam": "<b>Calidad de la comida</b>: desde la página del menú se abren los Criterios Ambientales Mínimos: cuánta comida es ecológica, de dónde viene el pescado y qué productos son DOP o IGP.",
+  "infoOrariT": "Horario y salidas",
+  "infoOrario": "Horario",
+  "infoOrarioV": "8:00 – 16:00, con comedor",
+  "infoUscite": "Salidas anticipadas",
+  "infoUsciteV": "A las 13:15, después de comer: el 23 de diciembre de 2026 (Navidad) y el 9 de febrero de 2027 (Martes de Carnaval)",
+  "infoGiugno": "Final de junio",
+  "infoGiugnoV": "Del 25 al 30 de junio de 2027 el horario es 8:00 – 14:00, con comedor",
+  "infoVacanze": "Vacaciones",
+  "infoVacanzeV": "Navidad del 24 de diciembre al 6 de enero, Pascua del 25 al 30 de marzo",
+  "infoAnno": "Curso escolar",
+  "infoAnnoV": "Del 15 de septiembre de 2026 al 30 de junio de 2027",
+  "infoOrariNote": "Horario del centro Don Milani. Los demás centros del Istituto Comprensivo Cervia 2 tienen horarios distintos: están en el calendario completo.",
+  "infoCalPdf": "Calendario escolar (PDF)"
  },
  "vals": [
   "Hidratos de carbono para tener energía hasta la noche",
@@ -1057,6 +1070,36 @@
     [
      "Ropa",
      "A elección de las familias"
+    ],
+    [
+     "Salida",
+     "A las 13:15, justo después de comer"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Un regalo para los niños de Bolonia",
+   "it": [
+    [
+     "Qué han llevado",
+     "Un gran cartel con un árbol de Navidad hecho por los niños y unos regalos"
+    ],
+    [
+     "Para quién",
+     "Los niños de la planta de oncohematología pediátrica de Bolonia"
+    ],
+    [
+     "Por qué",
+     "Para llevar una sonrisa a quien pasa las fiestas en el hospital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Martes de Carnaval",
+   "it": [
+    [
+     "Salida",
+     "A las 13:15, después de comer en el comedor"
     ]
    ]
   }

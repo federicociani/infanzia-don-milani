@@ -210,7 +210,20 @@
   "camSrc": "Unterlage von Gemos zu den Mindestumweltkriterien für die Schulverpflegung.",
   "camSt1": "Reifung 14-16 Monate",
   "camSt2": "Reifung mindestens 24 Monate",
-  "newCam": "<b>Qualität des Essens</b> – auf der Menüseite lassen sich die Mindestumweltkriterien öffnen: wie viel bio ist, woher der Fisch kommt und welche Erzeugnisse g.U. oder g.g.A. sind."
+  "newCam": "<b>Qualität des Essens</b> – auf der Menüseite lassen sich die Mindestumweltkriterien öffnen: wie viel bio ist, woher der Fisch kommt und welche Erzeugnisse g.U. oder g.g.A. sind.",
+  "infoOrariT": "Zeiten und Abholung",
+  "infoOrario": "Zeiten",
+  "infoOrarioV": "8:00 – 16:00 Uhr, mit Mittagessen in der Mensa",
+  "infoUscite": "Früheres Ende",
+  "infoUsciteV": "Um 13:15 Uhr, nach dem Mittagessen: am 23. Dezember 2026 (Weihnachten) und am 9. Februar 2027 (Faschingsdienstag)",
+  "infoGiugno": "Ende Juni",
+  "infoGiugnoV": "Vom 25. bis 30. Juni 2027 gilt 8:00 – 14:00 Uhr, mit Mensa",
+  "infoVacanze": "Ferien",
+  "infoVacanzeV": "Weihnachten vom 24. Dezember bis 6. Januar, Ostern vom 25. bis 30. März",
+  "infoAnno": "Schuljahr",
+  "infoAnnoV": "Vom 15. September 2026 bis 30. Juni 2027",
+  "infoOrariNote": "Zeiten der Schule Don Milani. Die anderen Schulen des Istituto Comprensivo Cervia 2 haben andere Zeiten: Sie stehen im vollständigen Kalender.",
+  "infoCalPdf": "Schulkalender (PDF)"
  },
  "vals": [
   "Kohlenhydrate für Energie bis zum Abend",
@@ -1057,6 +1070,36 @@
     [
      "Kleidung",
      "Nach Wahl der Familien"
+    ],
+    [
+     "Abholung",
+     "Um 13:15 Uhr, direkt nach dem Mittagessen"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Ein Geschenk für die Kinder in Bologna",
+   "it": [
+    [
+     "Was sie gebracht haben",
+     "Ein großes Plakat mit einem von den Kindern gestalteten Weihnachtsbaum und Geschenke"
+    ],
+    [
+     "Für wen",
+     "Die Kinder der kinderonkologisch-hämatologischen Station in Bologna"
+    ],
+    [
+     "Warum",
+     "Um denen ein Lächeln zu bringen, die die Feiertage im Krankenhaus verbringen"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Faschingsdienstag",
+   "it": [
+    [
+     "Abholung",
+     "Um 13:15 Uhr, nach dem Mittagessen in der Mensa"
     ]
    ]
   }

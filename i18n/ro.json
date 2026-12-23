@@ -210,7 +210,20 @@
   "camSrc": "Document Gemos privind Criteriile Ambientale Minime pentru cantinele școlare.",
   "camSt1": "Maturare 14-16 luni",
   "camSt2": "Maturare minimă 24 de luni",
-  "newCam": "<b>Calitatea mâncării</b> – din pagina meniului se deschid Criteriile Ambientale Minime: cât din mâncare este bio, de unde vine peștele și care produse sunt DOP sau IGP."
+  "newCam": "<b>Calitatea mâncării</b> – din pagina meniului se deschid Criteriile Ambientale Minime: cât din mâncare este bio, de unde vine peștele și care produse sunt DOP sau IGP.",
+  "infoOrariT": "Program și ieșiri",
+  "infoOrario": "Program",
+  "infoOrarioV": "8:00 – 16:00, cu masa la cantină",
+  "infoUscite": "Ieșiri mai devreme",
+  "infoUsciteV": "La 13:15, după masa de prânz: pe 23 decembrie 2026 (Crăciun) și 9 februarie 2027 (Marțea Grasă)",
+  "infoGiugno": "Sfârșitul lunii iunie",
+  "infoGiugnoV": "Între 25 și 30 iunie 2027 programul este 8:00 – 14:00, cu cantină",
+  "infoVacanze": "Vacanțe",
+  "infoVacanzeV": "Crăciun de la 24 decembrie la 6 ianuarie, Paște de la 25 la 30 martie",
+  "infoAnno": "An școlar",
+  "infoAnnoV": "De la 15 septembrie 2026 la 30 iunie 2027",
+  "infoOrariNote": "Programul grădiniței Don Milani. Celelalte unități ale Istituto Comprensivo Cervia 2 au programe diferite: le găsiți în calendarul complet.",
+  "infoCalPdf": "Calendar școlar (PDF)"
  },
  "vals": [
   "Carbohidrați pentru energie până seara",
@@ -1057,6 +1070,36 @@
     [
      "Îmbrăcăminte",
      "La alegerea familiilor"
+    ],
+    [
+     "Ieșire",
+     "La 13:15, imediat după masă"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Un dar pentru copiii din Bologna",
+   "it": [
+    [
+     "Ce au dus",
+     "Un afiș mare cu un brad de Crăciun făcut de copii și cadouri"
+    ],
+    [
+     "Pentru cine",
+     "Copiii din secția de onco-hematologie pediatrică din Bologna"
+    ],
+    [
+     "De ce",
+     "Ca să aducă un zâmbet celor care petrec sărbătorile în spital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Marțea Grasă",
+   "it": [
+    [
+     "Ieșire",
+     "La 13:15, după masa de la cantină"
     ]
    ]
   }

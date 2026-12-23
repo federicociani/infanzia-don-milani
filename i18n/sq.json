@@ -210,7 +210,20 @@
   "camSrc": "Dokument i Gemos për Kriteret Minimale Mjedisore në mensat shkollore.",
   "camSt1": "Pjekuri 14-16 muaj",
   "camSt2": "Pjekuri të paktën 24 muaj",
-  "newCam": "<b>Cilësia e ushqimit</b> – nga faqja e menusë hapen Kriteret Minimale Mjedisore: sa nga ushqimi është bio, nga vjen peshku dhe cilat produkte janë DOP ose IGP."
+  "newCam": "<b>Cilësia e ushqimit</b> – nga faqja e menusë hapen Kriteret Minimale Mjedisore: sa nga ushqimi është bio, nga vjen peshku dhe cilat produkte janë DOP ose IGP.",
+  "infoOrariT": "Orari dhe daljet",
+  "infoOrario": "Orari",
+  "infoOrarioV": "8:00 – 16:00, me mensën në drekë",
+  "infoUscite": "Dalje më herët",
+  "infoUsciteV": "Në orën 13:15, pas drekës: më 23 dhjetor 2026 (Krishtlindje) dhe më 9 shkurt 2027 (E marta e Karnavaleve)",
+  "infoGiugno": "Fundi i qershorit",
+  "infoGiugnoV": "Nga 25 deri më 30 qershor 2027 orari është 8:00 – 14:00, me mensë",
+  "infoVacanze": "Pushimet",
+  "infoVacanzeV": "Krishtlindje nga 24 dhjetori deri më 6 janar, Pashkë nga 25 deri më 30 mars",
+  "infoAnno": "Viti shkollor",
+  "infoAnnoV": "Nga 15 shtatori 2026 deri më 30 qershor 2027",
+  "infoOrariNote": "Orari i shkollës Don Milani. Shkollat e tjera të Istituto Comprensivo Cervia 2 kanë orare të ndryshme: i gjeni në kalendarin e plotë.",
+  "infoCalPdf": "Kalendari shkollor (PDF)"
  },
  "vals": [
   "Karbohidrate për energji deri në mbrëmje",
@@ -1057,6 +1070,36 @@
     [
      "Veshja",
      "Sipas dëshirës së familjeve"
+    ],
+    [
+     "Dalja",
+     "Në orën 13:15, menjëherë pas drekës"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Një dhuratë për fëmijët e Bolonjës",
+   "it": [
+    [
+     "Çfarë çuan",
+     "Një poster të madh me një pemë Krishtlindjesh të bërë nga fëmijët dhe disa dhurata"
+    ],
+    [
+     "Për kë",
+     "Fëmijët e repartit të onkohematologjisë pediatrike në Bolonjë"
+    ],
+    [
+     "Pse",
+     "Për të sjellë një buzëqeshje atyre që i kalojnë festat në spital"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "E marta e Karnavaleve",
+   "it": [
+    [
+     "Dalja",
+     "Në orën 13:15, pas drekës në mensë"
     ]
    ]
   }

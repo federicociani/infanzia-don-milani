@@ -838,6 +838,7 @@ html.v-att .aller-btn,html.v-info .aller-btn{display:none}
 .dlg-all h3{margin:1.25rem 0 .625rem;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-fg)}
 .aller{list-style:none;display:grid;grid-template-columns:1fr;gap:.375rem;margin:0}
 .aller li{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .625rem;border-radius:.75rem;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line);font-size:.8125rem;line-height:1.35}
+.info-note{margin-top:.75rem;font-size:.8125rem;line-height:1.5;color:var(--muted-fg)}
 .aller li span{flex:none;font-size:1rem;line-height:1.2}
 .cam-dop li i{display:block;font-style:normal;font-size:.75rem;font-weight:600;color:var(--muted-fg)}
 .aller-pdf{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:1.25rem;padding:.75rem 1rem;border-radius:.875rem;border:1.5px solid var(--line);background:var(--surface-2);color:var(--fg);font-size:.8125rem;font-weight:700;text-decoration:none;transition:background .2s}
@@ -1040,6 +1041,21 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
       <div class="info-cta">
         <a href="tel:+39054472427"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7.7 3.2a1.4 1.4 0 0 0-1.9.2L4.3 5.1C3.5 6 3.3 7.3 3.8 8.4a24 24 0 0 0 11.8 11.8c1.1.5 2.4.3 3.3-.5l1.7-1.5a1.4 1.4 0 0 0 .2-1.9l-2.3-3a1.4 1.4 0 0 0-1.8-.4l-2.1 1.2a15 15 0 0 1-4.7-4.7l1.2-2.1a1.4 1.4 0 0 0-.4-1.8Z"/></svg><span data-t="infoCall"></span></a>
         <a href="https://maps.google.com/?q=Scuola+dell%27Infanzia+Don+Milani+Cervia" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.4 7 12 7 12s7-6.6 7-12a7 7 0 0 0-7-7Zm0 4.6a2.6 2.6 0 1 1 0 5.2 2.6 2.6 0 0 1 0-5.2Z"/></svg><span data-t="infoMap"></span><span class="sr-only" data-t="newTab"></span></a>
+      </div>
+    </section>
+
+    <section class="info-g">
+      <h3 data-t="infoOrariT"></h3>
+      <dl>
+        <div class="info-r"><dt data-t="infoOrario"></dt><dd data-t="infoOrarioV"></dd></div>
+        <div class="info-r"><dt data-t="infoUscite"></dt><dd data-t="infoUsciteV"></dd></div>
+        <div class="info-r"><dt data-t="infoGiugno"></dt><dd data-t="infoGiugnoV"></dd></div>
+        <div class="info-r"><dt data-t="infoVacanze"></dt><dd data-t="infoVacanzeV"></dd></div>
+        <div class="info-r"><dt data-t="infoAnno"></dt><dd data-t="infoAnnoV"></dd></div>
+      </dl>
+      <p class="info-note" data-t="infoOrariNote"></p>
+      <div class="info-cta">
+        <a href="doc/calendario-scolastico-2026-2027.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h7l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 1.5V8h4.5L13 3.5ZM8 13h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg><span data-t="infoCalPdf"></span><span class="sr-only" data-t="newTab"></span></a>
       </div>
     </section>
 
@@ -1259,6 +1275,19 @@ const IT={
   allBtn:"Allergeni",
   specNatale:"Pranzo di Natale",
   camBtn:"Qualità del cibo",
+  infoOrariT:"Orari e uscite",
+  infoOrario:"Orario",
+  infoOrarioV:"8:00 – 16:00, con la mensa a pranzo",
+  infoUscite:"Uscite anticipate",
+  infoUsciteV:"Alle 13:15, dopo il pranzo in mensa: il 23 dicembre 2026 (Natale) e il 9 febbraio 2027 (Martedì Grasso)",
+  infoGiugno:"Fine giugno",
+  infoGiugnoV:"Dal 25 al 30 giugno 2027 l'orario è 8:00 – 14:00, con la mensa",
+  infoVacanze:"Vacanze",
+  infoVacanzeV:"Natale dal 24 dicembre al 6 gennaio, Pasqua dal 25 al 30 marzo",
+  infoAnno:"Anno scolastico",
+  infoAnnoV:"Dal 15 settembre 2026 al 30 giugno 2027",
+  infoOrariNote:"Orari del plesso Don Milani. Gli altri plessi dell'Istituto Comprensivo Cervia 2 hanno orari diversi: li trovi nel calendario completo.",
+  infoCalPdf:"Calendario scolastico (PDF)",
   camTitle:"Qualità del cibo e ambiente",
   camIntro:"I Criteri Ambientali Minimi (CAM) sono i requisiti fissati dal Ministero dell'Ambiente con il decreto del 10 marzo 2020 per le mense pubbliche. Servono a sostenere agricoltura e allevamenti più rispettosi, a tutelare la biodiversità del mare, a favorire i prodotti del territorio e a filiera corta e a ridurre i rifiuti.",
   camBioT:"Quanto è biologico",
@@ -1863,8 +1892,10 @@ const ATT=[
   {k:"bancarella",d:"2026-12-12",e:"2026-12-13",loc:"Piazzetta della Parrocchia Madonna della Neve, Cervia (RA)",geo:"44.261962;12.337269",map:{u:"https://maps.google.com/?q=44.261962,12.337269",t:"Parrocchia Madonna della Neve, Cervia"},t:"Mercatino di Natale",it:[["📋","Turni","A scuola sono appesi i tabelloni con i turni e gli orari del weekend: segnate la vostra disponibilità per dare una mano"],["🧁","Cosa preparare","Torte o biscotti da vendere, sempre con l'elenco degli ingredienti allegato"],["🎁","Oggetti","Sono graditi anche oggetti in buono stato che non si usano più"]]},
   {k:"canti",d:"2026-12-15",h:"16:30",dur:60,loc:"Piazzetta della Parrocchia Madonna della Neve, Cervia (RA)",geo:"44.261962;12.337269",map:{u:"https://maps.google.com/?q=44.261962,12.337269",t:"Parrocchia Madonna della Neve, Cervia"},t:"Canti in piazzetta",b:"Ore 16:30",it:[["🎶","Appuntamento","Canti di Natale in piazzetta alle 16:30"]]},
   {k:"festa",d:"2026-12-18",h:"14:30",dur:120,t:"Festa di Natale",b:"Ore 14:30",it:[["🎭","Musical in palestra","Le maestre hanno iniziato le prove del musical, mantenendo i gruppi. A breve comunicheranno le parti da imparare a memoria e le indicazioni sull’abbigliamento"],["🎨","Scenografie","Il tema sarà ispirato a Christmas Carol. Servono genitori disponibili ad aiutare a realizzare e dipingere le scenografie: chi può dare una mano è il benvenuto!"],["🧹","Pulizia palestra","Dopo la recita servirà la collaborazione di alcuni genitori per sistemare e pulire la palestra"],["🎟️","Lotteria","L'estrazione dei cesti natalizi si fa il giorno della recita"]]},
-  {k:"pranzo-natale",d:"2026-12-23",x:"🎄",t:"Pranzo di Natale",it:[["🍽️","Dove","A scuola, come ogni anno, il tradizionale pranzo di Natale"],["👕","Abbigliamento","A scelta delle famiglie"]]},
+  {k:"pranzo-natale",d:"2026-12-23",x:"🎄",t:"Pranzo di Natale",it:[["🍽️","Dove","A scuola, come ogni anno, il tradizionale pranzo di Natale"],["👕","Abbigliamento","A scelta delle famiglie"],["🕔","Uscita","Alle 13:15, subito dopo il pranzo"]]},
+  {k:"dono-bologna",d:"2026-12-23",x:"❤️",t:"Un dono per i bambini di Bologna",it:[["🎁","Cosa hanno portato","Un grande cartellone con l'albero di Natale fatto dai bambini e dei regali"],["🏥","A chi","Ai bambini del reparto di oncoematologia pediatrica di Bologna"],["💛","Perché","Per far arrivare un sorriso a chi passa le feste in ospedale"]]},
   {k:"protezione-civile",d:"2027-02-01",m:1,x:"🚒",t:"Progetto Protezione Civile",b:"Da febbraio",it:[["🤝","Incontri","Da febbraio inizieranno 4/5 incontri con i volontari"],["☀️","Con il caldo","Quando il tempo sarà più caldo verranno anche con i loro mezzi, per farli conoscere ai bambini"]]},
+  {k:"martedi-grasso",d:"2027-02-09",x:"🎭",t:"Martedì Grasso",it:[["🕔","Uscita","Alle 13:15, dopo il pranzo in mensa"]]},
   {k:"progetti",d:"2027-02-01",e:"2027-06-30",m:1,x:"🐟",t:"Progetti Pingelap e Pesciolino Blu",b:"Febbraio – giugno",it:[["🧩","Attività","Proseguiranno le attività previste per i diversi gruppi, a partire da febbraio e fino a giugno"]]},
   {k:"gita",d:"2027-05-24",loc:"Azienda Agricola Clorofilla, via Barbotto 3172, Mercato Saraceno (FC)",t:"Gita di fine anno",web:{u:"https://aziendagricolaclorofilla.it/",t:"aziendagricolaclorofilla.it"},it:[["🌱","Dove","Azienda Agricola Clorofilla, via Barbotto 3172, Mercato Saraceno (FC)"],["🧪","Programma","Laboratorio al mattino, con rotazione dei gruppi, e poi pranzo con menù dedicato (non è previsto il pasto a sacco preparato dalla scuola)"],["💶","Costi","20 € a bambino per il pranzo in agriturismo. Per il trasporto sono stati richiesti alcuni preventivi, indicativamente tra 15 e 17 €"],["💪","Raccolta fondi","Siamo fiduciosi di riuscire a raccogliere i fondi necessari attraverso le varie iniziative!"]]},
   {k:"maestre",x:"❤️",t:"Dalle maestre",it:[["😊","Come stanno i bambini","Molto bene: sono sereni, felici e ben inseriti"],["👧","Piccoli gruppi","Il metodo di lavoro a piccoli gruppi (10/12 bambini) sta funzionando molto bene: le porte delle sezioni sono aperte e i bambini possono conoscere le diverse insegnanti, imparando anche ad autoregolarsi e ad autogestirsi"],["🌰","Esperienze","Sono tutti molto bravi e stanno facendo tante belle esperienze: la gita delle castagne è stata un successo"]]},

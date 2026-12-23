@@ -210,7 +210,20 @@
   "camSrc": "Dokument Gemos o Minimalnych Kryteriach Środowiskowych dla stołówek szkolnych.",
   "camSt1": "Dojrzewanie 14-16 miesięcy",
   "camSt2": "Dojrzewanie minimum 24 miesiące",
-  "newCam": "<b>Jakość jedzenia</b> – ze strony menu otwierają się Minimalne Kryteria Środowiskowe: ile jedzenia jest ekologiczne, skąd pochodzi ryba i które produkty mają ChNP lub ChOG."
+  "newCam": "<b>Jakość jedzenia</b> – ze strony menu otwierają się Minimalne Kryteria Środowiskowe: ile jedzenia jest ekologiczne, skąd pochodzi ryba i które produkty mają ChNP lub ChOG.",
+  "infoOrariT": "Godziny i odbiór",
+  "infoOrario": "Godziny",
+  "infoOrarioV": "8:00 – 16:00, z obiadem w stołówce",
+  "infoUscite": "Wcześniejsze wyjścia",
+  "infoUsciteV": "O 13:15, po obiedzie: 23 grudnia 2026 r. (Boże Narodzenie) i 9 lutego 2027 r. (ostatki)",
+  "infoGiugno": "Koniec czerwca",
+  "infoGiugnoV": "Od 25 do 30 czerwca 2027 r. godziny to 8:00 – 14:00, ze stołówką",
+  "infoVacanze": "Przerwy",
+  "infoVacanzeV": "Boże Narodzenie od 24 grudnia do 6 stycznia, Wielkanoc od 25 do 30 marca",
+  "infoAnno": "Rok szkolny",
+  "infoAnnoV": "Od 15 września 2026 r. do 30 czerwca 2027 r.",
+  "infoOrariNote": "Godziny przedszkola Don Milani. Pozostałe placówki Istituto Comprensivo Cervia 2 mają inne godziny: znajdziesz je w pełnym kalendarzu.",
+  "infoCalPdf": "Kalendarz szkolny (PDF)"
  },
  "vals": [
   "Węglowodany: energia aż do wieczora",
@@ -1057,6 +1070,36 @@
     [
      "Ubranie",
      "Według uznania rodzin"
+    ],
+    [
+     "Odbiór",
+     "O 13:15, zaraz po obiedzie"
+    ]
+   ]
+  },
+  "dono-bologna": {
+   "t": "Prezent dla dzieci w Bolonii",
+   "it": [
+    [
+     "Co zawiozły",
+     "Duży plakat z choinką wykonaną przez dzieci oraz prezenty"
+    ],
+    [
+     "Dla kogo",
+     "Dla dzieci z oddziału onkohematologii dziecięcej w Bolonii"
+    ],
+    [
+     "Dlaczego",
+     "Aby przynieść uśmiech tym, którzy spędzają święta w szpitalu"
+    ]
+   ]
+  },
+  "martedi-grasso": {
+   "t": "Ostatki",
+   "it": [
+    [
+     "Odbiór",
+     "O 13:15, po obiedzie w stołówce"
     ]
    ]
   }
