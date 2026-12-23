@@ -223,7 +223,10 @@
   "infoAnno": "学年",
   "infoAnnoV": "2026年9月15日至2027年6月30日",
   "infoOrariNote": "这是 Don Milani 园区的作息。Istituto Comprensivo Cervia 2 其他园区作息不同，详见完整校历。",
-  "infoCalPdf": "校历（PDF）"
+  "infoCalPdf": "校历（PDF）",
+  "infoTabOrari": "作息",
+  "infoTabContatti": "联系方式",
+  "infoTabDoc": "文件"
  },
  "vals": [
   "碳水化合物，让能量持续到傍晚",

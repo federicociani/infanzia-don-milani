@@ -223,7 +223,10 @@
   "infoAnno": "Учебный год",
   "infoAnnoV": "С 15 сентября 2026 года по 30 июня 2027 года",
   "infoOrariNote": "Часы работы школы Don Milani. В других школах Istituto Comprensivo Cervia 2 расписание другое: оно есть в полном календаре.",
-  "infoCalPdf": "Школьный календарь (PDF)"
+  "infoCalPdf": "Школьный календарь (PDF)",
+  "infoTabOrari": "Часы",
+  "infoTabContatti": "Контакты",
+  "infoTabDoc": "Документы"
  },
  "vals": [
   "Углеводы для энергии до вечера",

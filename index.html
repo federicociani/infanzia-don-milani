@@ -699,7 +699,8 @@ header .vsw-row{margin:0;padding:0 1rem;width:100%;max-width:63rem}
 #pane-info #infoBody > h2,#pane-info .dlg-ok{display:none}
 #pane-info .dlg-bar{position:static;margin:1.25rem 0 0;padding:0;background:none;box-shadow:none}
 #pane-info .dlg-share{width:100%}
-#pane-info .info-g:first-of-type{padding-top:0;border-top:0}
+#infoBody .info-g.first{padding-top:0;border-top:0}
+#infoBody #infoSw{width:fit-content;max-width:100%;flex-wrap:wrap;margin:.25rem 0 .25rem}
 html.v-info header .weeknav,html.v-info header .today-btn{display:none}
 @media (max-width:40rem){html.v-info header > .wrap{display:none}html.v-info footer{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}html.v-info .a2hs{bottom:calc(4.25rem + env(safe-area-inset-bottom))}}
 html.v-info #period{display:none}
@@ -1032,8 +1033,9 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
     <div id="infoBody">
     <h2 id="infoTitle" data-t="infoTitle"></h2>
     <p data-t="infoIntro"></p>
+    <nav class="vsw sw-sm" id="infoSw" aria-label="Info utili"><button type="button" class="tab active" data-itab="orari" data-t="infoTabOrari" aria-pressed="true"></button><button type="button" class="tab" data-itab="contatti" data-t="infoTabContatti" aria-pressed="false"></button><button type="button" class="tab" data-itab="doc" data-t="infoTabDoc" aria-pressed="false"></button></nav>
 
-    <section class="info-g">
+    <section class="info-g" data-itab="contatti">
       <h3 data-t="infoSchoolT"></h3>
       <dl>
         <div class="info-r"><dt data-t="infoPhone"></dt><dd><a href="tel:+39054472427">0544 72427</a></dd></div>
@@ -1044,7 +1046,7 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
       </div>
     </section>
 
-    <section class="info-g">
+    <section class="info-g" data-itab="orari">
       <h3 data-t="infoOrariT"></h3>
       <dl>
         <div class="info-r"><dt data-t="infoOrario"></dt><dd data-t="infoOrarioV"></dd></div>
@@ -1059,7 +1061,7 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
       </div>
     </section>
 
-    <section class="info-g">
+    <section class="info-g" data-itab="contatti">
       <h3 data-t="infoSecT"></h3>
       <dl>
         <div class="info-r"><dt data-t="infoPhone"></dt><dd><a href="tel:+39054471955">0544 71955</a></dd></div>
@@ -1075,7 +1077,7 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
       </div>
     </section>
 
-    <section class="info-g">
+    <section class="info-g" data-itab="doc">
       <h3 data-t="infoDocsT"></h3>
       <div class="info-cta">
         <a href="https://cervia-api.municipiumapp.it/s3/1994/allegati/politiche-educative/men/scuole/2627/menu-cervia-dal-15-9-al-23-12-aggiornato-16-9.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7.5Zm.5 1.9L18 8h-4Z"/></svg><span data-t="infoMenuPdf"></span><span class="sr-only" data-t="newTab"></span></a>
@@ -1086,7 +1088,7 @@ html.neve .pupa-row{display:flex;flex:none;align-self:flex-end;margin-bottom:-.1
     </section>
 
     <p class="unofficial"><span data-t="unofficial">Pagina non ufficiale, nata solo per rendere più comodo consultare il menu pubblicato dal Comune di Cervia. In caso di differenze vale il documento ufficiale:</span> <a href="https://cervia-api.municipiumapp.it/s3/1994/allegati/politiche-educative/men/scuole/2627/menu-cervia-dal-15-9-al-23-12-aggiornato-16-9.pdf" target="_blank" rel="noopener" id="pdfLink"><span data-t="pdf">apri il PDF ufficiale del Comune</span><svg class="ext" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only" data-t="newTab"> (si apre in una nuova scheda)</span></a></p>
-    <p class="new-note" data-t="infoNote"></p>
+    <p class="new-note" data-itab="doc" data-t="infoNote"></p>
     <div class="dlg-bar">
       <button type="button" class="dlg-share" data-share-dlg="info"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span data-t="statShare"></span></button>
       <button type="button" class="dlg-ok" data-close-dlg data-t="newOk"></button>
@@ -1276,6 +1278,9 @@ const IT={
   specNatale:"Pranzo di Natale",
   camBtn:"Qualità del cibo",
   infoOrariT:"Orari e uscite",
+  infoTabOrari:"Orari",
+  infoTabContatti:"Contatti",
+  infoTabDoc:"Documenti",
   infoOrario:"Orario",
   infoOrarioV:"8:00 – 16:00, con la mensa a pranzo",
   infoUscite:"Uscite anticipate",
@@ -2059,6 +2064,7 @@ document.addEventListener("click",async e=>{
 });
 const infoDlg=document.getElementById("infoDlg");
 function openInfo(){
+  if(typeof infoTab==="function")infoTab("orari");
   if(!infoDlg.open){typeof infoDlg.showModal==="function"?infoDlg.showModal():infoDlg.setAttribute("open","");}
   try{if(window.clarity)clarity("event","dati-utili");}catch(e){}
 }
@@ -2478,6 +2484,15 @@ function newsTab(k){
   for(const x in NEWS)document.getElementById(NEWS[x].list).hidden=x!==k;
   document.querySelectorAll("#newSw .tab").forEach(b=>{const on=b.dataset.news===k;b.classList.toggle("active",on);b.setAttribute("aria-pressed",on);});
 }
+function infoTab(k){
+  const sez=[...document.querySelectorAll("#infoBody [data-itab]")].filter(e=>e.tagName!=="BUTTON");
+  let primo=true;
+  sez.forEach(e=>{const on=e.dataset.itab===k;e.hidden=!on;e.classList.toggle("first",on&&primo&&e.classList.contains("info-g"));if(on&&e.classList.contains("info-g"))primo=false;});
+  document.querySelectorAll("#infoSw .tab").forEach(b=>{const on=b.dataset.itab===k;b.classList.toggle("active",on);b.setAttribute("aria-pressed",on);});
+  try{if(window.clarity)clarity("event","info-"+k);}catch(e){}
+}
+document.getElementById("infoSw").addEventListener("click",e=>{const b=e.target.closest("[data-itab]");if(b)infoTab(b.dataset.itab);});
+infoTab("orari");
 document.getElementById("newSw").addEventListener("click",e=>{const b=e.target.closest("[data-news]");if(b)newsTab(b.dataset.news);});
 let newsTimer=0;
 window.showNewsOnce=function(kind,forza){

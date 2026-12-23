@@ -223,7 +223,10 @@
   "infoAnno": "Rok szkolny",
   "infoAnnoV": "Od 15 września 2026 r. do 30 czerwca 2027 r.",
   "infoOrariNote": "Godziny przedszkola Don Milani. Pozostałe placówki Istituto Comprensivo Cervia 2 mają inne godziny: znajdziesz je w pełnym kalendarzu.",
-  "infoCalPdf": "Kalendarz szkolny (PDF)"
+  "infoCalPdf": "Kalendarz szkolny (PDF)",
+  "infoTabOrari": "Godziny",
+  "infoTabContatti": "Kontakt",
+  "infoTabDoc": "Dokumenty"
  },
  "vals": [
   "Węglowodany: energia aż do wieczora",

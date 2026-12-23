@@ -223,7 +223,10 @@
   "infoAnno": "العام الدراسي",
   "infoAnnoV": "من 15 سبتمبر 2026 إلى 30 يونيو 2027",
   "infoOrariNote": "مواعيد مدرسة Don Milani. لبقية مدارس Istituto Comprensivo Cervia 2 مواعيد مختلفة، تجدونها في التقويم الكامل.",
-  "infoCalPdf": "التقويم الدراسي (PDF)"
+  "infoCalPdf": "التقويم الدراسي (PDF)",
+  "infoTabOrari": "المواعيد",
+  "infoTabContatti": "جهات الاتصال",
+  "infoTabDoc": "المستندات"
  },
  "vals": [
   "كربوهيدرات للطاقة حتى المساء",

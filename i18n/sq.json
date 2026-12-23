@@ -223,7 +223,10 @@
   "infoAnno": "Viti shkollor",
   "infoAnnoV": "Nga 15 shtatori 2026 deri më 30 qershor 2027",
   "infoOrariNote": "Orari i shkollës Don Milani. Shkollat e tjera të Istituto Comprensivo Cervia 2 kanë orare të ndryshme: i gjeni në kalendarin e plotë.",
-  "infoCalPdf": "Kalendari shkollor (PDF)"
+  "infoCalPdf": "Kalendari shkollor (PDF)",
+  "infoTabOrari": "Orari",
+  "infoTabContatti": "Kontaktet",
+  "infoTabDoc": "Dokumentet"
  },
  "vals": [
   "Karbohidrate për energji deri në mbrëmje",

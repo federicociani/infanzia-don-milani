@@ -223,7 +223,10 @@
   "infoAnno": "শিক্ষাবর্ষ",
   "infoAnnoV": "15 সেপ্টেম্বর 2026 থেকে 30 জুন 2027",
   "infoOrariNote": "এটি Don Milani স্কুলের সময়সূচি। Istituto Comprensivo Cervia 2-এর অন্য স্কুলগুলোর সময় আলাদা, যা পূর্ণ ক্যালেন্ডারে আছে।",
-  "infoCalPdf": "স্কুল ক্যালেন্ডার (PDF)"
+  "infoCalPdf": "স্কুল ক্যালেন্ডার (PDF)",
+  "infoTabOrari": "সময়",
+  "infoTabContatti": "যোগাযোগ",
+  "infoTabDoc": "নথি"
  },
  "vals": [
   "শর্করা: সন্ধ্যা পর্যন্ত শক্তি",

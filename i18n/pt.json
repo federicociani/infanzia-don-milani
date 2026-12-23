@@ -223,7 +223,10 @@
   "infoAnno": "Ano letivo",
   "infoAnnoV": "De 15 de setembro de 2026 a 30 de junho de 2027",
   "infoOrariNote": "Horário da escola Don Milani. As outras escolas do Istituto Comprensivo Cervia 2 têm horários diferentes: estão no calendário completo.",
-  "infoCalPdf": "Calendário escolar (PDF)"
+  "infoCalPdf": "Calendário escolar (PDF)",
+  "infoTabOrari": "Horário",
+  "infoTabContatti": "Contactos",
+  "infoTabDoc": "Documentos"
  },
  "vals": [
   "Hidratos de carbono para ter energia até à noite",
