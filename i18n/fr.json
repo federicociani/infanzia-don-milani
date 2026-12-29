@@ -226,7 +226,8 @@
   "infoCalPdf": "Calendrier scolaire (PDF)",
   "infoTabOrari": "Horaires",
   "infoTabContatti": "Contacts",
-  "infoTabDoc": "Documents"
+  "infoTabDoc": "Documents",
+  "newMenu27": "<b>Nouveau menu</b> : du 7 janvier au 28 mai 2027, avec les nouveaux plats déjà décrits et traduits."
  },
  "vals": [
   "Des glucides pour avoir de l'énergie jusqu'au soir",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Une part de pandoro, le gâteau de Noël italien."
+  ],
+  [
+   "Pâtes à l'huile d'olive",
+   "Pâtes assaisonnées seulement d'un filet d'huile d'olive vierge extra. Simples et légères, même les difficiles les aiment."
+  ],
+  [
+   "Pâtes à l'huile, olives et câpres",
+   "Pâtes nature avec olives et câpres, qui leur donnent un goût franc et un peu salé."
+  ],
+  [
+   "Pâtes à la tomate et aux olives",
+   "Pâtes à la sauce tomate avec des olives, pour un goût un peu plus relevé."
+  ],
+  [
+   "Pâtes complètes au pesto de légumes",
+   "Pâtes complètes au pesto de légumes mixés : plus de fibres et la même couleur verte."
+  ],
+  [
+   "Pâtes aux courgettes et persil (blanches)",
+   "Pâtes aux dés de courgettes et persil, sans tomate. Délicates et parfumées."
+  ],
+  [
+   "Pâtes à la crème de courge (blanches)",
+   "Pâtes avec une crème orange de courge cuite doucement. Douce et veloutée, sans tomate."
+  ],
+  [
+   "Pâtes aux petits pois et légumes (blanches)",
+   "Pâtes avec une sauce claire de petits pois et légumes, sans tomate."
+  ],
+  [
+   "Pâtes au ragoût de légumes",
+   "Pâtes avec un ragoût de légumes coupés fin et mijotés : comme celui à la viande, mais végétal."
+  ],
+  [
+   "Gnocchis de pommes de terre à la crème de légumes",
+   "Gnocchis moelleux de pommes de terre avec une crème de légumes."
+  ],
+  [
+   "Risotto au safran",
+   "Riz jaune crémeux au safran. Le risotto des grands jours, coloré et onctueux."
+  ],
+  [
+   "Risotto au radicchio",
+   "Risotto au radicchio, de couleur rosée et au goût légèrement amer."
+  ],
+  [
+   "Risotto aux courgettes",
+   "Risotto aux dés de courgettes, délicat et vert."
+  ],
+  [
+   "Risotto aux petits pois",
+   "Risotto aux petits pois sucrés et verts, crémeux en fin de cuisson."
+  ],
+  [
+   "Riz au velouté de légumes",
+   "Riz cuit dans un velouté de légumes, chaud et crémeux."
+  ],
+  [
+   "Riz au velouté de légumineuses",
+   "Riz dans un velouté de légumineuses, un plat chaud qui nourrit."
+  ],
+  [
+   "Riz à la soupe de haricots",
+   "Riz dans une soupe de haricots, de tradition paysanne."
+  ],
+  [
+   "Maltagliati en soupe de légumineuses",
+   "Maltagliati cuits dans une soupe de légumineuses, chaude et épaisse."
+  ],
+  [
+   "Petites pâtes en bouillon",
+   "Petites pâtes cuites dans un bouillon chaud. Le plat qui réconforte quand il fait froid."
+  ],
+  [
+   "Stracchino",
+   "Un fromage frais et crémeux, au goût doux et délicat."
+  ],
+  [
+   "Mozzarella",
+   "Mozzarella blanche et moelleuse, en tranches ou en billes."
+  ],
+  [
+   "Poisson bleu au four",
+   "Poisson bleu cuit au four : sardines, anchois ou maquereau, riches en bonnes graisses."
+  ],
+  [
+   "Escalope de poulet ou dinde à la sauge",
+   "Fines tranches de poulet ou de dinde cuites à la poêle avec de la sauge."
+  ],
+  [
+   "Burger de légumes et fromage",
+   "Un burger moelleux de légumes et fromage, cuit au four."
+  ],
+  [
+   "Boulettes de pois chiches au four",
+   "Boulettes de pois chiches écrasés et d'herbes, cuites au four."
+  ],
+  [
+   "Sauté de viande à la tomate",
+   "Morceaux de viande mijotés dans la sauce tomate jusqu'à devenir tendres."
+  ],
+  [
+   "Tagliatelles au ragoût de lentilles",
+   "Tagliatelles avec un ragoût de lentilles : on dirait celui à la viande, mais il est aux légumineuses."
+  ],
+  [
+   "Crudités au houmous",
+   "Légumes crus à tremper dans une crème de pois chiches, le houmous."
+  ],
+  [
+   "Pommes de terre à l'eau",
+   "Pommes de terre bouillies et assaisonnées d'un filet d'huile."
+  ],
+  [
+   "Pommes de terre panées au four",
+   "Morceaux de pommes de terre passés à la chapelure et cuits au four, croustillants dehors."
+  ],
+  [
+   "Petit pain moelleux",
+   "Un petit pain moelleux, à la place du pain ordinaire."
+  ],
+  [
+   "Polenta",
+   "Polenta jaune de maïs, moelleuse et chaude, à la place du pain."
+  ],
+  [
+   "Galettes de riz",
+   "Galettes légères et croquantes, sans gluten, à la place du pain."
+  ],
+  [
+   "Gressins et confiture",
+   "Gressins croquants avec un peu de confiture."
+  ],
+  [
+   "Couronne briochée",
+   "Une tranche de couronne briochée moelleuse, le goûter des jours de fête."
   ]
  ],
  "att": {

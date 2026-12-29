@@ -226,7 +226,8 @@
   "infoCalPdf": "Calendar școlar (PDF)",
   "infoTabOrari": "Program",
   "infoTabContatti": "Contacte",
-  "infoTabDoc": "Documente"
+  "infoTabDoc": "Documente",
+  "newMenu27": "<b>Meniu nou</b> – de la 7 ianuarie la 28 mai 2027, cu preparatele noi deja descrise și traduse."
  },
  "vals": [
   "Carbohidrați pentru energie până seara",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "O felie de pandoro, cozonacul italian de Crăciun."
+  ],
+  [
+   "Paste cu ulei de măsline",
+   "Paste condimentate doar cu un fir de ulei extravirgin. Simple și ușoare, plac și celor mai mofturoși."
+  ],
+  [
+   "Paste cu ulei, măsline și capere",
+   "Paste albe cu măsline și capere, care le dau un gust puternic și ușor sărat."
+  ],
+  [
+   "Paste cu roșii și măsline",
+   "Paste cu sos de roșii și măsline, pentru un gust ceva mai intens."
+  ],
+  [
+   "Paste integrale cu pesto de legume",
+   "Paste integrale cu pesto din legume mixate: mai multe fibre și aceeași culoare verde."
+  ],
+  [
+   "Paste cu dovlecei și pătrunjel (albe)",
+   "Paste cu dovlecei tăiați cubulețe și pătrunjel, fără roșii. Delicate și aromate."
+  ],
+  [
+   "Paste cu cremă de dovleac (albe)",
+   "Paste cu o cremă portocalie de dovleac gătit încet. Dulce și catifelată, fără roșii."
+  ],
+  [
+   "Paste cu mazăre și legume (albe)",
+   "Paste cu un sos deschis la culoare din mazăre și legume, fără roșii."
+  ],
+  [
+   "Paste cu ragù de legume",
+   "Paste cu un ragù din legume tăiate mărunt și gătite îndelung: ca cel de carne, dar vegetal."
+  ],
+  [
+   "Gnocchi de cartofi cu cremă de legume",
+   "Gnocchi moi de cartofi cu o cremă de legume."
+  ],
+  [
+   "Risotto cu șofran",
+   "Orez galben, cremos, cu șofran. Risotto-ul zilelor speciale."
+  ],
+  [
+   "Risotto cu radicchio",
+   "Risotto cu radicchio, de culoare roz și cu gust ușor amărui."
+  ],
+  [
+   "Risotto cu dovlecei",
+   "Risotto cu dovlecei tăiați cubulețe, delicat și verde."
+  ],
+  [
+   "Risotto cu mazăre",
+   "Risotto cu mazăre dulce și verde, cremos la final."
+  ],
+  [
+   "Orez în supă cremă de legume",
+   "Orez fiert într-o supă cremă de legume, cald și cremos."
+  ],
+  [
+   "Orez în supă cremă de leguminoase",
+   "Orez într-o supă cremă de leguminoase, un fel cald și săturos."
+  ],
+  [
+   "Orez în supă de fasole",
+   "Orez într-o supă de fasole, din tradiția țărănească."
+  ],
+  [
+   "Maltagliati în supă de leguminoase",
+   "Maltagliati fierți într-o supă de leguminoase, caldă și densă."
+  ],
+  [
+   "Paste mici în supă",
+   "Paste mărunte fierte în supă caldă. Felul care alină când e frig."
+  ],
+  [
+   "Stracchino",
+   "Brânză proaspătă și cremoasă, cu gust dulce și delicat."
+  ],
+  [
+   "Mozzarella",
+   "Mozzarella albă și moale, feliată sau în bilute."
+  ],
+  [
+   "Pește albastru la cuptor",
+   "Pește albastru la cuptor: sardine, hamsii sau macrou, bogate în grăsimi bune."
+  ],
+  [
+   "Șnițel de pui sau curcan cu salvie",
+   "Felii subțiri de pui sau curcan gătite la tigaie cu salvie."
+  ],
+  [
+   "Burger de legume și brânză",
+   "Un burger moale din legume și brânză, copt la cuptor."
+  ],
+  [
+   "Chiftele de năut la cuptor",
+   "Chiftele din năut zdrobit și ierburi, coapte la cuptor."
+  ],
+  [
+   "Tocăniță de carne cu roșii",
+   "Bucăți de carne gătite încet în sos de roșii, până devin fragede."
+  ],
+  [
+   "Tagliatelle cu ragù de linte",
+   "Tagliatelle cu un ragù de linte: seamănă cu cel de carne, dar e din leguminoase."
+  ],
+  [
+   "Legume crude cu hummus",
+   "Legume crude de înmuiat într-o cremă de năut, hummus."
+  ],
+  [
+   "Cartofi fierți",
+   "Cartofi fierți, condimentați cu un fir de ulei."
+  ],
+  [
+   "Cartofi pane la cuptor",
+   "Bucăți de cartofi trecute prin pesmet și coapte la cuptor, crocante pe dinafară."
+  ],
+  [
+   "Chiflă moale",
+   "O chiflă moale și pufoasă, în locul pâinii obișnuite."
+  ],
+  [
+   "Mămăligă",
+   "Mămăligă galbenă de porumb, moale și caldă, în locul pâinii."
+  ],
+  [
+   "Rondele de orez",
+   "Rondele ușoare și crocante, fără gluten, în locul pâinii."
+  ],
+  [
+   "Grisine cu gem",
+   "Grisine crocante cu puțin gem."
+  ],
+  [
+   "Cozonac rotund",
+   "O felie de cozonac rotund și pufos, gustarea de sărbătoare."
   ]
  ],
  "att": {

@@ -226,7 +226,8 @@
   "infoCalPdf": "Calendario escolar (PDF)",
   "infoTabOrari": "Horario",
   "infoTabContatti": "Contactos",
-  "infoTabDoc": "Documentos"
+  "infoTabDoc": "Documentos",
+  "newMenu27": "<b>Nuevo menú</b>: del 7 de enero al 28 de mayo de 2027, con los platos nuevos ya descritos y traducidos."
  },
  "vals": [
   "Hidratos de carbono para tener energía hasta la noche",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Un trozo de pandoro, el dulce italiano de Navidad."
+  ],
+  [
+   "Pasta al aceite de oliva",
+   "Pasta aliñada solo con un hilo de aceite de oliva virgen extra. Sencilla y ligera, gusta hasta a los más exigentes."
+  ],
+  [
+   "Pasta al aceite con aceitunas y alcaparras",
+   "Pasta en blanco con aceitunas y alcaparras, que le dan un sabor intenso y un poco salado."
+  ],
+  [
+   "Pasta con tomate y aceitunas",
+   "Pasta con salsa de tomate y aceitunas, para un sabor un poco más intenso."
+  ],
+  [
+   "Pasta integral al pesto de verduras",
+   "Pasta integral con pesto de verduras trituradas: más fibra y el mismo color verde."
+  ],
+  [
+   "Pasta con calabacín y perejil (en blanco)",
+   "Pasta con calabacín en daditos y perejil, sin tomate. Delicada y aromática."
+  ],
+  [
+   "Pasta con crema de calabaza (en blanco)",
+   "Pasta con una crema naranja de calabaza cocida despacio. Dulce y aterciopelada, sin tomate."
+  ],
+  [
+   "Pasta con guisantes y verduras (en blanco)",
+   "Pasta con una salsa clara de guisantes y verduras, sin tomate."
+  ],
+  [
+   "Pasta con ragú de verduras",
+   "Pasta con un ragú de verduras picadas y cocidas despacio: como el de carne, pero vegetal."
+  ],
+  [
+   "Ñoquis de patata con crema de verduras",
+   "Ñoquis blandos de patata con una crema de verduras."
+  ],
+  [
+   "Risotto al azafrán",
+   "Arroz amarillo mantecado con azafrán. El risotto de las ocasiones, colorido y cremoso."
+  ],
+  [
+   "Risotto de achicoria roja",
+   "Risotto con radicchio, de color rosado y sabor ligeramente amargo."
+  ],
+  [
+   "Risotto de calabacín",
+   "Risotto con calabacín en daditos, delicado y verde."
+  ],
+  [
+   "Risotto de guisantes",
+   "Risotto con guisantes dulces y verdes, mantecado al final."
+  ],
+  [
+   "Arroz en crema de verduras",
+   "Arroz cocido en un puré de verduras, caliente y cremoso."
+  ],
+  [
+   "Arroz en crema de legumbres",
+   "Arroz en un puré de legumbres, un plato caliente que llena."
+  ],
+  [
+   "Arroz con sopa de alubias",
+   "Arroz en una sopa de alubias, de la tradición campesina."
+  ],
+  [
+   "Maltagliati en sopa de legumbres",
+   "Maltagliati cocidos en una sopa de legumbres, caliente y espesa."
+  ],
+  [
+   "Pastina en caldo",
+   "Pasta menuda cocida en caldo caliente. El plato que reconforta cuando hace frío."
+  ],
+  [
+   "Stracchino",
+   "Queso fresco y cremoso, de sabor dulce y delicado."
+  ],
+  [
+   "Mozzarella",
+   "Mozzarella blanca y tierna, en lonchas o bolitas."
+  ],
+  [
+   "Pescado azul al horno",
+   "Pescado azul al horno: sardinas, boquerones o caballa, ricos en grasas buenas."
+  ],
+  [
+   "Escalope de pollo o pavo a la salvia",
+   "Filetes finos de pollo o pavo cocinados en la sartén con salvia."
+  ],
+  [
+   "Hamburguesa de verduras y queso",
+   "Una hamburguesa tierna de verduras y queso, hecha al horno."
+  ],
+  [
+   "Albóndigas de garbanzos al horno",
+   "Albóndigas de garbanzos machacados y hierbas, hechas al horno."
+  ],
+  [
+   "Estofado de carne con tomate",
+   "Trozos de carne cocidos despacio en salsa de tomate hasta quedar tiernos."
+  ],
+  [
+   "Tallarines con ragú de lentejas",
+   "Tallarines con un ragú de lentejas: parece el de carne, pero es de legumbres."
+  ],
+  [
+   "Verduras crudas con hummus",
+   "Verduras crudas para mojar en una crema de garbanzos, el hummus."
+  ],
+  [
+   "Patatas cocidas",
+   "Patatas hervidas y aliñadas con un hilo de aceite."
+  ],
+  [
+   "Patatas al horno empanadas",
+   "Trozos de patata pasados por pan rallado y horneados, crujientes por fuera."
+  ],
+  [
+   "Panecillo blando",
+   "Un panecillo blando y esponjoso, en lugar del pan común."
+  ],
+  [
+   "Polenta",
+   "Polenta amarilla de maíz, blanda y caliente, en lugar del pan."
+  ],
+  [
+   "Tortitas de arroz",
+   "Tortitas ligeras y crujientes, sin gluten, en lugar del pan."
+  ],
+  [
+   "Picos y mermelada",
+   "Picos crujientes con un poco de mermelada."
+  ],
+  [
+   "Rosquilla",
+   "Una porción de rosquilla esponjosa, la merienda de fiesta."
   ]
  ],
  "att": {

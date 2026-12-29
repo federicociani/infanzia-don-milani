@@ -226,7 +226,8 @@
   "infoCalPdf": "School calendar (PDF)",
   "infoTabOrari": "Hours",
   "infoTabContatti": "Contacts",
-  "infoTabDoc": "Documents"
+  "infoTabDoc": "Documents",
+  "newMenu27": "<b>New menu</b> – from 7 January to 28 May 2027, with the new dishes already described and translated."
  },
  "vals": [
   "Carbohydrates for energy until evening",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "A slice of pandoro, the Italian Christmas cake."
+  ],
+  [
+   "Pasta with olive oil",
+   "Pasta dressed only with a drizzle of extra virgin olive oil. Simple and light, even fussy eaters like it."
+  ],
+  [
+   "Pasta with olive oil, olives and capers",
+   "Plain pasta with olives and capers, which give it a bold, slightly salty taste."
+  ],
+  [
+   "Pasta with tomato and olives",
+   "Pasta in tomato sauce with olives, for a slightly stronger flavour."
+  ],
+  [
+   "Wholewheat pasta with vegetable pesto",
+   "Wholewheat pasta with blended vegetable pesto: more fibre, same green colour."
+  ],
+  [
+   "Pasta with courgettes and parsley (white)",
+   "Pasta with diced courgettes and parsley, no tomato. Delicate and fragrant."
+  ],
+  [
+   "Pasta with pumpkin sauce (white)",
+   "Pasta with an orange cream of slowly cooked pumpkin. Sweet and velvety, no tomato."
+  ],
+  [
+   "Pasta with peas and vegetables (white)",
+   "Pasta with a pale sauce of peas and vegetables, no tomato."
+  ],
+  [
+   "Pasta with vegetable ragù",
+   "Pasta with a ragù of finely chopped vegetables cooked slowly: like the meat one, but vegetable."
+  ],
+  [
+   "Potato gnocchi with vegetable cream",
+   "Soft potato gnocchi dressed with a cream of vegetables."
+  ],
+  [
+   "Saffron risotto",
+   "Yellow rice stirred with saffron. The risotto for special days, colourful and creamy."
+  ],
+  [
+   "Radicchio risotto",
+   "Risotto with radicchio, pink in colour and slightly bitter in taste."
+  ],
+  [
+   "Courgette risotto",
+   "Risotto with diced courgettes, delicate and green."
+  ],
+  [
+   "Pea risotto",
+   "Risotto with sweet green peas, stirred creamy at the end."
+  ],
+  [
+   "Rice in vegetable soup",
+   "Rice cooked in a vegetable soup, warm and creamy."
+  ],
+  [
+   "Rice in pulse soup",
+   "Rice in a soup of pulses, a warm and filling dish."
+  ],
+  [
+   "Rice in bean soup",
+   "Rice in a bean soup, from country tradition."
+  ],
+  [
+   "Maltagliati in pulse soup",
+   "Maltagliati pasta cooked in a warm, thick pulse soup."
+  ],
+  [
+   "Pastina in broth",
+   "Tiny pasta cooked in hot broth. The dish that comforts when it is cold."
+  ],
+  [
+   "Stracchino cheese",
+   "A fresh, creamy cheese with a sweet and delicate taste."
+  ],
+  [
+   "Mozzarella",
+   "White, soft mozzarella, eaten in slices or small balls."
+  ],
+  [
+   "Baked oily fish",
+   "Oily fish baked in the oven: sardines, anchovies or mackerel, rich in good fats."
+  ],
+  [
+   "Chicken or turkey escalope with sage",
+   "Thin slices of chicken or turkey cooked in the pan with sage."
+  ],
+  [
+   "Vegetable and cheese burger",
+   "A soft burger of vegetables and cheese, baked in the oven."
+  ],
+  [
+   "Baked chickpea balls",
+   "Balls of mashed chickpeas and herbs, baked in the oven."
+  ],
+  [
+   "Meat stew in tomato sauce",
+   "Pieces of meat cooked slowly in tomato sauce until tender."
+  ],
+  [
+   "Tagliatelle with lentil ragù",
+   "Tagliatelle with a lentil ragù: it looks like the meat one, but it is made of pulses."
+  ],
+  [
+   "Raw vegetables with hummus",
+   "Raw vegetables to dip in a chickpea cream, hummus."
+  ],
+  [
+   "Boiled potatoes",
+   "Potatoes boiled and dressed with a drizzle of oil."
+  ],
+  [
+   "Breadcrumbed baked potatoes",
+   "Potato chunks rolled in breadcrumbs and baked, crisp on the outside."
+  ],
+  [
+   "Soft bread roll",
+   "A soft, fluffy roll instead of the usual bread."
+  ],
+  [
+   "Polenta",
+   "Yellow maize polenta, soft and warm, instead of bread."
+  ],
+  [
+   "Rice cakes",
+   "Light, crunchy gluten-free rice cakes instead of bread."
+  ],
+  [
+   "Breadsticks and jam",
+   "Crunchy breadsticks with a little jam."
+  ],
+  [
+   "Ring cake",
+   "A slice of soft ring cake, the snack for special days."
   ]
  ],
  "att": {

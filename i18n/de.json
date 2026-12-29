@@ -226,7 +226,8 @@
   "infoCalPdf": "Schulkalender (PDF)",
   "infoTabOrari": "Zeiten",
   "infoTabContatti": "Kontakte",
-  "infoTabDoc": "Dokumente"
+  "infoTabDoc": "Dokumente",
+  "newMenu27": "<b>Neues Menü</b> – vom 7. Januar bis 28. Mai 2027, mit den neuen Gerichten, schon beschrieben und übersetzt."
  },
  "vals": [
   "Kohlenhydrate für Energie bis zum Abend",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Ein Stück Pandoro, der italienische Weihnachtskuchen."
+  ],
+  [
+   "Nudeln mit Olivenöl",
+   "Nudeln nur mit einem Schuss nativem Olivenöl extra. Einfach und leicht, mögen auch wählerische Kinder."
+  ],
+  [
+   "Nudeln mit Olivenöl, Oliven und Kapern",
+   "Helle Nudeln mit Oliven und Kapern, die ihnen einen kräftigen, leicht salzigen Geschmack geben."
+  ],
+  [
+   "Nudeln mit Tomaten und Oliven",
+   "Nudeln in Tomatensauce mit Oliven, für einen etwas kräftigeren Geschmack."
+  ],
+  [
+   "Vollkornnudeln mit Gemüsepesto",
+   "Vollkornnudeln mit püriertem Gemüsepesto: mehr Ballaststoffe, gleiche grüne Farbe."
+  ],
+  [
+   "Nudeln mit Zucchini und Petersilie (hell)",
+   "Nudeln mit Zucchiniwürfeln und Petersilie, ohne Tomate. Fein und duftend."
+  ],
+  [
+   "Nudeln mit Kürbissauce (hell)",
+   "Nudeln mit einer orangen Creme aus langsam gegartem Kürbis. Süß und samtig, ohne Tomate."
+  ],
+  [
+   "Nudeln mit Erbsen und Gemüse (hell)",
+   "Nudeln mit einer hellen Sauce aus Erbsen und Gemüse, ohne Tomate."
+  ],
+  [
+   "Nudeln mit Gemüseragout",
+   "Nudeln mit einem Ragout aus fein geschnittenem, lange gegartem Gemüse: wie das mit Fleisch, nur pflanzlich."
+  ],
+  [
+   "Kartoffelgnocchi mit Gemüsecreme",
+   "Weiche Kartoffelgnocchi mit einer Gemüsecreme."
+  ],
+  [
+   "Safranrisotto",
+   "Gelber Reis mit Safran, cremig gerührt. Das Risotto für besondere Tage."
+  ],
+  [
+   "Radicchio-Risotto",
+   "Risotto mit Radicchio, rosa gefärbt und leicht bitter im Geschmack."
+  ],
+  [
+   "Zucchini-Risotto",
+   "Risotto mit Zucchiniwürfeln, fein und grün."
+  ],
+  [
+   "Erbsenrisotto",
+   "Risotto mit süßen grünen Erbsen, am Ende cremig gerührt."
+  ],
+  [
+   "Reis in Gemüsesuppe",
+   "Reis in einer Gemüsecremesuppe gegart, warm und cremig."
+  ],
+  [
+   "Reis in Hülsenfruchtsuppe",
+   "Reis in einer Suppe aus Hülsenfrüchten, warm und sättigend."
+  ],
+  [
+   "Reis in Bohnensuppe",
+   "Reis in einer Bohnensuppe, aus der bäuerlichen Tradition."
+  ],
+  [
+   "Maltagliati in Hülsenfruchtsuppe",
+   "Maltagliati-Nudeln in einer warmen, dicken Hülsenfruchtsuppe."
+  ],
+  [
+   "Suppennudeln in Brühe",
+   "Kleine Nudeln in heißer Brühe. Das Gericht, das an kalten Tagen tröstet."
+  ],
+  [
+   "Stracchino",
+   "Ein frischer, cremiger Käse mit mildem, süßlichem Geschmack."
+  ],
+  [
+   "Mozzarella",
+   "Weißer, weicher Mozzarella, in Scheiben oder als Kugeln."
+  ],
+  [
+   "Blaufisch aus dem Ofen",
+   "Blaufisch im Ofen gegart: Sardinen, Sardellen oder Makrele, reich an guten Fetten."
+  ],
+  [
+   "Hähnchen- oder Putenschnitzel mit Salbei",
+   "Dünne Scheiben Hähnchen oder Pute, in der Pfanne mit Salbei gebraten."
+  ],
+  [
+   "Gemüse-Käse-Burger",
+   "Ein weicher Burger aus Gemüse und Käse, im Ofen gebacken."
+  ],
+  [
+   "Kichererbsenbällchen aus dem Ofen",
+   "Bällchen aus zerdrückten Kichererbsen und Kräutern, im Ofen gebacken."
+  ],
+  [
+   "Fleischragout in Tomatensauce",
+   "Fleischstücke, langsam in Tomatensauce gegart, bis sie weich sind."
+  ],
+  [
+   "Tagliatelle mit Linsenragout",
+   "Tagliatelle mit einem Linsenragout: sieht aus wie das mit Fleisch, ist aber aus Hülsenfrüchten."
+  ],
+  [
+   "Rohkost mit Hummus",
+   "Rohes Gemüse zum Dippen in eine Kichererbsencreme, den Hummus."
+  ],
+  [
+   "Salzkartoffeln",
+   "Gekochte Kartoffeln mit einem Schuss Olivenöl."
+  ],
+  [
+   "Panierte Ofenkartoffeln",
+   "Kartoffelstücke in Semmelbröseln, im Ofen gebacken, außen knusprig."
+  ],
+  [
+   "Weiches Brötchen",
+   "Ein weiches, luftiges Brötchen statt des üblichen Brotes."
+  ],
+  [
+   "Polenta",
+   "Gelbe Maispolenta, weich und warm, statt Brot."
+  ],
+  [
+   "Reiswaffeln",
+   "Leichte, knusprige Reiswaffeln ohne Gluten, statt Brot."
+  ],
+  [
+   "Grissini mit Marmelade",
+   "Knusprige Grissini mit etwas Marmelade."
+  ],
+  [
+   "Kranzkuchen",
+   "Ein Stück weicher Kranzkuchen, der Snack für Festtage."
   ]
  ],
  "att": {

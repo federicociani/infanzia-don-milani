@@ -226,7 +226,8 @@
   "infoCalPdf": "Calendário escolar (PDF)",
   "infoTabOrari": "Horário",
   "infoTabContatti": "Contactos",
-  "infoTabDoc": "Documentos"
+  "infoTabDoc": "Documentos",
+  "newMenu27": "<b>Novo menu</b>: de 7 de janeiro a 28 de maio de 2027, com os pratos novos já descritos e traduzidos."
  },
  "vals": [
   "Hidratos de carbono para ter energia até à noite",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Uma fatia de pandoro, o bolo italiano de Natal."
+  ],
+  [
+   "Massa com azeite",
+   "Massa temperada só com um fio de azeite extra virgem. Simples e leve, agrada até aos mais exigentes."
+  ],
+  [
+   "Massa com azeite, azeitonas e alcaparras",
+   "Massa branca com azeitonas e alcaparras, que lhe dão um sabor marcante e um pouco salgado."
+  ],
+  [
+   "Massa com tomate e azeitonas",
+   "Massa com molho de tomate e azeitonas, para um sabor um pouco mais intenso."
+  ],
+  [
+   "Massa integral com pesto de legumes",
+   "Massa integral com pesto de legumes triturados: mais fibra e a mesma cor verde."
+  ],
+  [
+   "Massa com abobrinha e salsa (branca)",
+   "Massa com abobrinha em cubinhos e salsa, sem tomate. Delicada e perfumada."
+  ],
+  [
+   "Massa com creme de abóbora (branca)",
+   "Massa com um creme alaranjado de abóbora cozida devagar. Doce e aveludada, sem tomate."
+  ],
+  [
+   "Massa com ervilhas e legumes (branca)",
+   "Massa com um molho claro de ervilhas e legumes, sem tomate."
+  ],
+  [
+   "Massa com ragu de legumes",
+   "Massa com um ragu de legumes picados e cozidos devagar: como o de carne, mas vegetal."
+  ],
+  [
+   "Nhoque de batata com creme de legumes",
+   "Nhoque macio de batata com um creme de legumes."
+  ],
+  [
+   "Risoto de açafrão",
+   "Arroz amarelo cremoso com açafrão. O risoto das ocasiões, colorido e cremoso."
+  ],
+  [
+   "Risoto de radicchio",
+   "Risoto com radicchio, de cor rosada e sabor levemente amargo."
+  ],
+  [
+   "Risoto de abobrinha",
+   "Risoto com abobrinha em cubinhos, delicado e verde."
+  ],
+  [
+   "Risoto de ervilhas",
+   "Risoto com ervilhas doces e verdes, cremoso no final."
+  ],
+  [
+   "Arroz em creme de legumes",
+   "Arroz cozido num creme de legumes, quente e cremoso."
+  ],
+  [
+   "Arroz em creme de leguminosas",
+   "Arroz num creme de leguminosas, um prato quente que sustenta."
+  ],
+  [
+   "Arroz com sopa de feijão",
+   "Arroz numa sopa de feijão, da tradição camponesa."
+  ],
+  [
+   "Maltagliati em sopa de leguminosas",
+   "Maltagliati cozidos numa sopa de leguminosas, quente e espessa."
+  ],
+  [
+   "Massinha no caldo",
+   "Massinha cozida no caldo quente. O prato que conforta quando está frio."
+  ],
+  [
+   "Stracchino",
+   "Queijo fresco e cremoso, de sabor doce e delicado."
+  ],
+  [
+   "Mussarela",
+   "Mussarela branca e macia, em fatias ou bolinhas."
+  ],
+  [
+   "Peixe azul assado",
+   "Peixe azul assado no forno: sardinhas, anchovas ou cavala, ricos em gorduras boas."
+  ],
+  [
+   "Escalope de frango ou peru com sálvia",
+   "Fatias finas de frango ou peru feitas na frigideira com sálvia."
+  ],
+  [
+   "Hambúrguer de legumes e queijo",
+   "Um hambúrguer macio de legumes e queijo, assado no forno."
+  ],
+  [
+   "Almôndegas de grão-de-bico assadas",
+   "Almôndegas de grão-de-bico amassado e ervas, assadas no forno."
+  ],
+  [
+   "Carne guisada com tomate",
+   "Pedaços de carne cozidos devagar no molho de tomate até ficarem macios."
+  ],
+  [
+   "Tagliatelle com ragu de lentilhas",
+   "Tagliatelle com um ragu de lentilhas: parece o de carne, mas é de leguminosas."
+  ],
+  [
+   "Legumes crus com homus",
+   "Legumes crus para mergulhar num creme de grão-de-bico, o homus."
+  ],
+  [
+   "Batatas cozidas",
+   "Batatas cozidas e temperadas com um fio de azeite."
+  ],
+  [
+   "Batatas assadas à milanesa",
+   "Pedaços de batata passados na farinha de rosca e assados, crocantes por fora."
+  ],
+  [
+   "Pãozinho macio",
+   "Um pãozinho macio e fofo, no lugar do pão comum."
+  ],
+  [
+   "Polenta",
+   "Polenta amarela de milho, macia e quente, no lugar do pão."
+  ],
+  [
+   "Bolachas de arroz",
+   "Bolachas leves e crocantes, sem glúten, no lugar do pão."
+  ],
+  [
+   "Palitos de pão e geleia",
+   "Palitos de pão crocantes com um pouco de geleia."
+  ],
+  [
+   "Rosca doce",
+   "Uma fatia de rosca fofa, o lanche de festa."
   ]
  ],
  "att": {

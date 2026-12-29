@@ -226,7 +226,8 @@
   "infoCalPdf": "Kalendari shkollor (PDF)",
   "infoTabOrari": "Orari",
   "infoTabContatti": "Kontaktet",
-  "infoTabDoc": "Dokumentet"
+  "infoTabDoc": "Dokumentet",
+  "newMenu27": "<b>Menu e re</b> – nga 7 janari deri më 28 maj 2027, me pjatat e reja të përshkruara dhe të përkthyera."
  },
  "vals": [
   "Karbohidrate për energji deri në mbrëmje",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Një fetë pandoro, keku italian i Krishtlindjeve."
+  ],
+  [
+   "Makarona me vaj ulliri",
+   "Makarona të kondimentuara vetëm me pak vaj ulliri ekstra të virgjër. Të thjeshta dhe të lehta."
+  ],
+  [
+   "Makarona me vaj, ullinj dhe kaperi",
+   "Makarona të bardha me ullinj e kaperi, që u japin një shije të fortë dhe paksa të kripur."
+  ],
+  [
+   "Makarona me domate dhe ullinj",
+   "Makarona me salcë domatesh dhe ullinj, për një shije pak më të fortë."
+  ],
+  [
+   "Makarona integrale me pesto perimesh",
+   "Makarona integrale me pesto perimesh të bluara: më shumë fibra dhe e njëjta ngjyrë e gjelbër."
+  ],
+  [
+   "Makarona me kungulleshka dhe majdanoz (të bardha)",
+   "Makarona me kungulleshka të prera imët dhe majdanoz, pa domate. Delikate dhe aromatike."
+  ],
+  [
+   "Makarona me krem kungulli (të bardha)",
+   "Makarona me një krem portokalli kungulli të gatuar ngadalë. I ëmbël dhe kadifeje, pa domate."
+  ],
+  [
+   "Makarona me bizele dhe perime (të bardha)",
+   "Makarona me një salcë të hapur me bizele dhe perime, pa domate."
+  ],
+  [
+   "Makarona me ragù perimesh",
+   "Makarona me një ragù perimesh të prera imët dhe të ziera gjatë: si ai me mish, por me perime."
+  ],
+  [
+   "Njoki patatesh me krem perimesh",
+   "Njoki të butë patatesh me një krem perimesh."
+  ],
+  [
+   "Rizoto me shafran",
+   "Oriz i verdhë kremoz me shafran. Rizoto e ditëve të veçanta."
+  ],
+  [
+   "Rizoto me radikio",
+   "Rizoto me radikio, me ngjyrë rozë dhe shije paksa të hidhur."
+  ],
+  [
+   "Rizoto me kungulleshka",
+   "Rizoto me kungulleshka të prera imët, delikat dhe i gjelbër."
+  ],
+  [
+   "Rizoto me bizele",
+   "Rizoto me bizele të ëmbla e të gjelbra, kremoz në fund."
+  ],
+  [
+   "Oriz në supë perimesh",
+   "Oriz i zier në një supë perimesh, i ngrohtë dhe kremoz."
+  ],
+  [
+   "Oriz në supë bishtajoresh",
+   "Oriz në një supë bishtajoresh, një pjatë e ngrohtë që ngop."
+  ],
+  [
+   "Oriz në supë fasulesh",
+   "Oriz në një supë fasulesh, nga tradita fshatare."
+  ],
+  [
+   "Maltaljati në supë bishtajoresh",
+   "Maltaljati të zier në një supë bishtajoresh, të ngrohtë dhe të dendur."
+  ],
+  [
+   "Pastina në supë",
+   "Makarona të vogla të ziera në supë të ngrohtë. Pjata që ngroh kur bën ftohtë."
+  ],
+  [
+   "Strakino",
+   "Djathë i freskët dhe kremoz, me shije të ëmbël e delikate."
+  ],
+  [
+   "Mocarela",
+   "Mocarela e bardhë dhe e butë, në feta ose toptha."
+  ],
+  [
+   "Peshk blu në furrë",
+   "Peshk blu i pjekur në furrë: sardele, açuga ose skumbri, të pasur me yndyrna të mira."
+  ],
+  [
+   "Eskalop pule ose gjeli me sherebelë",
+   "Feta të holla pule ose gjeli deti, të gatuara në tigan me sherebelë."
+  ],
+  [
+   "Burger me perime dhe djathë",
+   "Një burger i butë me perime dhe djathë, i pjekur në furrë."
+  ],
+  [
+   "Qofte qiqrash në furrë",
+   "Qofte me qiqra të shtypura dhe erëza, të pjekura në furrë."
+  ],
+  [
+   "Mish i zier me domate",
+   "Copa mishi të ziera ngadalë në salcë domatesh, derisa zbuten."
+  ],
+  [
+   "Taljatele me ragù thjerrëzash",
+   "Taljatele me ragù thjerrëzash: duket si ai me mish, por është me bishtajore."
+  ],
+  [
+   "Perime të freskëta me hummus",
+   "Perime të freskëta për t'u ngjyer në një krem qiqrash, hummus."
+  ],
+  [
+   "Patate të ziera",
+   "Patate të ziera me pak vaj ulliri."
+  ],
+  [
+   "Patate të pjekura me bukë të grirë",
+   "Copa patatesh të kaluara në bukë të grirë dhe të pjekura, krokante nga jashtë."
+  ],
+  [
+   "Simite e butë",
+   "Një simite e butë dhe e shkrifët, në vend të bukës së zakonshme."
+  ],
+  [
+   "Polenta",
+   "Polentë e verdhë misri, e butë dhe e ngrohtë, në vend të bukës."
+  ],
+  [
+   "Gallete orizi",
+   "Gallete të lehta dhe krokante, pa gluten, në vend të bukës."
+  ],
+  [
+   "Grisini dhe reçel",
+   "Grisini krokante me pak reçel."
+  ],
+  [
+   "Kulaç",
+   "Një fetë kulaçi të butë, rostiçeri i ditëve të festës."
   ]
  ],
  "att": {

@@ -226,7 +226,8 @@
   "infoCalPdf": "Kalendarz szkolny (PDF)",
   "infoTabOrari": "Godziny",
   "infoTabContatti": "Kontakt",
-  "infoTabDoc": "Dokumenty"
+  "infoTabDoc": "Dokumenty",
+  "newMenu27": "<b>Nowe menu</b> – od 7 stycznia do 28 maja 2027 r., z nowymi daniami już opisanymi i przetłumaczonymi."
  },
  "vals": [
   "Węglowodany: energia aż do wieczora",
@@ -743,6 +744,142 @@
   [
    "Pandoro",
    "Kawałek pandoro, włoskiego ciasta bożonarodzeniowego."
+  ],
+  [
+   "Makaron z oliwą",
+   "Makaron doprawiony tylko odrobiną oliwy extra vergine. Prosty i lekki, smakuje nawet wybrednym."
+  ],
+  [
+   "Makaron z oliwą, oliwkami i kaparami",
+   "Biały makaron z oliwkami i kaparami, które dają wyrazisty, lekko słony smak."
+  ],
+  [
+   "Makaron z pomidorami i oliwkami",
+   "Makaron w sosie pomidorowym z oliwkami, dla nieco mocniejszego smaku."
+  ],
+  [
+   "Makaron pełnoziarnisty z pesto warzywnym",
+   "Makaron pełnoziarnisty z pesto ze zmiksowanych warzyw: więcej błonnika, ten sam zielony kolor."
+  ],
+  [
+   "Makaron z cukinią i pietruszką (biały)",
+   "Makaron z cukinią w kostkę i pietruszką, bez pomidorów. Delikatny i pachnący."
+  ],
+  [
+   "Makaron z kremem z dyni (biały)",
+   "Makaron z pomarańczowym kremem z wolno duszonej dyni. Słodki i aksamitny, bez pomidorów."
+  ],
+  [
+   "Makaron z groszkiem i warzywami (biały)",
+   "Makaron z jasnym sosem z groszku i warzyw, bez pomidorów."
+  ],
+  [
+   "Makaron z ragù warzywnym",
+   "Makaron z ragù z drobno pokrojonych, długo duszonych warzyw: jak mięsne, tylko roślinne."
+  ],
+  [
+   "Kopytka ziemniaczane w kremie warzywnym",
+   "Miękkie kopytka ziemniaczane w kremie z warzyw."
+  ],
+  [
+   "Risotto szafranowe",
+   "Żółty ryż kremowo wymieszany z szafranem. Risotto na wyjątkowe dni."
+  ],
+  [
+   "Risotto z radicchio",
+   "Risotto z radicchio, różowawe i lekko gorzkawe w smaku."
+  ],
+  [
+   "Risotto z cukinią",
+   "Risotto z cukinią w kostkę, delikatne i zielone."
+  ],
+  [
+   "Risotto z groszkiem",
+   "Risotto ze słodkim zielonym groszkiem, na końcu kremowo wymieszane."
+  ],
+  [
+   "Ryż w kremie warzywnym",
+   "Ryż ugotowany w kremie warzywnym, ciepły i gładki."
+  ],
+  [
+   "Ryż w kremie z roślin strączkowych",
+   "Ryż w kremie ze strączków, ciepłe i sycące danie."
+  ],
+  [
+   "Ryż w zupie fasolowej",
+   "Ryż w zupie fasolowej, z tradycji wiejskiej."
+  ],
+  [
+   "Maltagliati w zupie ze strączków",
+   "Makaron maltagliati ugotowany w ciepłej, gęstej zupie ze strączków."
+  ],
+  [
+   "Drobny makaron w rosole",
+   "Drobny makaron ugotowany w gorącym bulionie. Danie, które pociesza, gdy jest zimno."
+  ],
+  [
+   "Stracchino",
+   "Świeży, kremowy ser o słodkim i delikatnym smaku."
+  ],
+  [
+   "Mozzarella",
+   "Biała, miękka mozzarella, w plastrach lub kuleczkach."
+  ],
+  [
+   "Ryba niebieska z pieca",
+   "Ryba niebieska pieczona w piekarniku: sardynki, sardele lub makrela, bogate w dobre tłuszcze."
+  ],
+  [
+   "Sznycel z kurczaka lub indyka z szałwią",
+   "Cienkie plastry kurczaka lub indyka smażone na patelni z szałwią."
+  ],
+  [
+   "Burger warzywno-serowy",
+   "Miękki burger z warzyw i sera, pieczony w piekarniku."
+  ],
+  [
+   "Pulpeciki z ciecierzycy z pieca",
+   "Pulpeciki z rozgniecionej ciecierzycy i ziół, pieczone w piekarniku."
+  ],
+  [
+   "Gulasz mięsny w pomidorach",
+   "Kawałki mięsa duszone powoli w sosie pomidorowym, aż zmiękną."
+  ],
+  [
+   "Tagliatelle z ragù z soczewicy",
+   "Tagliatelle z ragù z soczewicy: wygląda jak mięsne, ale jest ze strączków."
+  ],
+  [
+   "Surowe warzywa z hummusem",
+   "Surowe warzywa do maczania w kremie z ciecierzycy, czyli hummusie."
+  ],
+  [
+   "Ziemniaki gotowane",
+   "Ziemniaki ugotowane i skropione oliwą."
+  ],
+  [
+   "Ziemniaki panierowane z pieca",
+   "Kawałki ziemniaków obtoczone w bułce tartej i upieczone, chrupiące z wierzchu."
+  ],
+  [
+   "Miękka bułka",
+   "Miękka, puszysta bułka zamiast zwykłego chleba."
+  ],
+  [
+   "Polenta",
+   "Żółta polenta kukurydziana, miękka i ciepła, zamiast chleba."
+  ],
+  [
+   "Wafle ryżowe",
+   "Lekkie, chrupiące wafle bezglutenowe zamiast chleba."
+  ],
+  [
+   "Paluszki i dżem",
+   "Chrupiące paluszki chlebowe z odrobiną dżemu."
+  ],
+  [
+   "Ciasto drożdżowe",
+   "Kawałek miękkiej babki, podwieczorek od święta."
   ]
  ],
  "att": {
