@@ -1711,7 +1711,7 @@ DAYS.forEach(r=>{
 });
 
 /* foto indicative dei piatti (generate con Gemini, in img/piatti/<slug>.webp e <slug>-t.webp per la miniatura) */
-const FOTO=new Set(["Biscotti con gocce di cioccolato e karkadè", "Bocconcini di pollo arrosto", "Bocconcini di pollo/tacchino gratinati", "Cappelletti in brodo", "Cotoletta di tacchino", "Cous cous in passato di legumi", "Crocchette di pesce", "Crocchette di ricotta e verdura", "Crocchette di verdure", "Focaccia", "Formaggio fresco", "Frittata", "Frittata di verdure", "Frutta", "Frutta fresca e cracker", "Frutta fresca e gallette", "Frutta fresca e grissini", "Frutta fresca e pane", "Lasagne al ragù di carne e besciamella", "Latte e biscotti con cornflakes", "Latte e cereali", "Lombo di maiale al latte", "Maltagliati in minestra di ceci", "Orzo/farro o altri cereali in passato di verdura", "Pan Brioche", "Pandoro", "Pane Comune", "Pane Integrale", "Pane e marmellata", "Pane e olio", "Pasta al pesto di verdura e frutta secca", "Pasta al pomodoro", "Pasta al sugo di lenticchie rosse e zucca (bianco)", "Pasta con lenticchie e verdure", "Pasta olio e parmigiano", "Pastina in passato di fagioli", "Pastina in passato di legumi misti", "Pastina in passato di verdura", "Patate al forno", "Patate gratinate", "Patate prezzemolate", "Pesce agli agrumi", "Pesce al forno in crosta di mais", "Pesce gratinato al forno", "Piselli all'olio", "Pizza al pomodoro", "Pizza margherita", "Pollo alla cacciatora", "Pollo/tacchino al forno", "Polpette di carne rossa al pomodoro", "Ravioli burro e salvia", "Riso con sugo di verdure (bianco)", "Risotto al pomodoro", "Risotto al sugo di verdure (rosso)", "Risotto con spinaci", "Sformato di verdure al forno", "Spaghetti al tonno", "Tagliatelle al ragù di carne", "Torta marmorizzata e karkadè", "Verdura cotta", "Verdura cruda", "Verdura cruda con frutta secca", "Verdura gratinata", "Yogurt", "Pasta all'olio evo", "Pasta all'olio evo con olive e capperi", "Pasta al pomodoro e olive", "Pasta integrale al pesto di verdura", "Pasta al sugo di zucca (bianco)", "Risotto alle zucchine", "Riso in passato di verdura", "Riso in passato di legumi", "Riso in minestra di fagioli", "Maltagliati in minestra di legumi", "Pesce azzurro al forno", "Scaloppina di pollo o tacchino alla salvia", "Tagliatelle al ragù di lenticchie", "Patate lessate", "Patate sabbiate", "Fornarina", "Grissini e marmellata", "Ciambella"]);
+const FOTO=new Set(["Biscotti con gocce di cioccolato e karkadè", "Bocconcini di pollo arrosto", "Bocconcini di pollo/tacchino gratinati", "Cappelletti in brodo", "Cotoletta di tacchino", "Cous cous in passato di legumi", "Crocchette di pesce", "Crocchette di ricotta e verdura", "Crocchette di verdure", "Focaccia", "Formaggio fresco", "Frittata", "Frittata di verdure", "Frutta", "Frutta fresca e cracker", "Frutta fresca e gallette", "Frutta fresca e grissini", "Frutta fresca e pane", "Lasagne al ragù di carne e besciamella", "Latte e biscotti con cornflakes", "Latte e cereali", "Lombo di maiale al latte", "Maltagliati in minestra di ceci", "Orzo/farro o altri cereali in passato di verdura", "Pan Brioche", "Pandoro", "Pane Comune", "Pane Integrale", "Pane e marmellata", "Pane e olio", "Pasta al pesto di verdura e frutta secca", "Pasta al pomodoro", "Pasta al sugo di lenticchie rosse e zucca (bianco)", "Pasta con lenticchie e verdure", "Pasta olio e parmigiano", "Pastina in passato di fagioli", "Pastina in passato di legumi misti", "Pastina in passato di verdura", "Patate al forno", "Patate gratinate", "Patate prezzemolate", "Pesce agli agrumi", "Pesce al forno in crosta di mais", "Pesce gratinato al forno", "Piselli all'olio", "Pizza al pomodoro", "Pizza margherita", "Pollo alla cacciatora", "Pollo/tacchino al forno", "Polpette di carne rossa al pomodoro", "Ravioli burro e salvia", "Riso con sugo di verdure (bianco)", "Risotto al pomodoro", "Risotto al sugo di verdure (rosso)", "Risotto con spinaci", "Sformato di verdure al forno", "Spaghetti al tonno", "Tagliatelle al ragù di carne", "Torta marmorizzata e karkadè", "Verdura cotta", "Verdura cruda", "Verdura cruda con frutta secca", "Verdura gratinata", "Yogurt", "Pasta all'olio evo", "Pasta all'olio evo con olive e capperi", "Pasta al pomodoro e olive", "Pasta integrale al pesto di verdura", "Pasta al sugo di zucca (bianco)", "Risotto alle zucchine", "Riso in passato di verdura", "Riso in passato di legumi", "Riso in minestra di fagioli", "Maltagliati in minestra di legumi", "Pesce azzurro al forno", "Scaloppina di pollo o tacchino alla salvia", "Tagliatelle al ragù di lenticchie", "Patate lessate", "Patate sabbiate", "Fornarina", "Grissini e marmellata", "Ciambella", "Frutta fresca e crackers", "Pasta al pesto di verdura", "Pesce in crosta di mais", "Pasta integrale al pomodoro", "Pollo al forno", "Farro/orzo in passato di legumi", "Latte e biscotti", "Verdure gratinate", "Verdura gratinata al forno con parmigiano e pangrattato", "Pollo a cotoletta", "Spaghetti alla pizzaiola", "Polpette di carne al pomodoro", "Frittata con spinaci", "Bocconcini di pollo/tacchino gratinati alle erbe aromatiche", "Caserecce pasticciate con ragù di carne", "Pesce con panatura rossa", "Pastina integrale in minestra di patate", "Risotto allo zafferano", "Verdura cruda con hummus", "Verdura trifolata", "Risotto alla parmigiana", "Stracchino", "Polpette di ceci al forno", "Pane e mousse al cacao", "Burger di verdure e formaggio", "Pollo/tacchino al limone", "Hamburger", "Risotto alle verdure", "Pasta al ragù di verdure", "Polpettine di ricotta", "Pasta alle zucchine e prezzemolo (bianco)", "Risotto ai piselli", "Risotto al radicchio", "Mozzarella", "Risotto alla crema di carote", "Passatelli in brodo vegetale", "Pasta al sugo di piselli e verdure (bianco)", "Pastina in brodo", "Polenta", "Gnocchi di patate alla crema di verdure", "Gallette", "Spezzatino di carne al pomodoro"]);
 const fotoSlug=n=>n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 /* piatti quasi identici (scritti in modo diverso nel PDF) usano la stessa foto */
 const FOTO_ALIAS={
@@ -1730,21 +1730,32 @@ const FOTO_ALIAS={
   "Pasta all'olio evo":"Pasta olio e parmigiano",
   "Pasta all'olio evo con olive e capperi":"Pasta olio e parmigiano",
   "Pasta al pomodoro e olive":"Pasta al pomodoro",
-  "Pasta integrale al pesto di verdura":"Pasta al pesto di verdura",
+  "Pasta integrale al pesto di verdura":"Pasta al pesto di verdura e frutta secca",
   "Pasta al sugo di zucca (bianco)":"Pasta al sugo di lenticchie rosse e zucca (bianco)",
   "Risotto alle zucchine":"Risotto alle verdure",
   "Riso in passato di verdura":"Pastina in passato di verdura",
   "Riso in passato di legumi":"Pastina in passato di legumi misti",
   "Riso in minestra di fagioli":"Pastina in passato di fagioli",
   "Maltagliati in minestra di legumi":"Maltagliati in minestra di ceci",
-  "Pesce azzurro al forno":"Sardoncini al forno",
+  "Pesce azzurro al forno":"Pesce gratinato al forno",
   "Scaloppina di pollo o tacchino alla salvia":"Pollo/tacchino al limone",
   "Tagliatelle al ragù di lenticchie":"Tagliatelle al ragù di carne",
   "Patate lessate":"Patate prezzemolate",
-  "Patate sabbiate":"Patate gratinate al forno",
+  "Patate sabbiate":"Patate gratinate",
   "Fornarina":"Pane Comune",
   "Grissini e marmellata":"Pane e marmellata",
-  "Ciambella":"Ciambella e karkadè",
+  "Ciambella":"Torta marmorizzata e karkadè",
+  "Latte e biscotti":"Latte e biscotti con cornflakes",
+  "Verdure gratinate":"Verdura gratinata",
+  "Verdura gratinata al forno con parmigiano e pangrattato":"Verdura gratinata",
+  "Pollo a cotoletta":"Cotoletta di tacchino",
+  "Spaghetti alla pizzaiola":"Pasta al pomodoro",
+  "Polpette di carne al pomodoro":"Polpette di carne rossa al pomodoro",
+  "Frittata con spinaci":"Frittata di verdure",
+  "Bocconcini di pollo/tacchino gratinati alle erbe aromatiche":"Bocconcini di pollo/tacchino gratinati",
+  "Caserecce pasticciate con ragù di carne":"Tagliatelle al ragù di carne",
+  "Pesce con panatura rossa":"Pesce gratinato al forno",
+  "Pastina integrale in minestra di patate":"Pastina in passato di verdura",
 };
 Object.keys(FOTO_ALIAS).forEach(k=>FOTO.add(k));
 const fotoSrc=(n,thumb)=>FOTO.has(n)?"img/piatti/"+fotoSlug(FOTO_ALIAS[n]||n)+(thumb?"-t":"")+".webp":"";
