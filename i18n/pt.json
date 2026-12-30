@@ -109,7 +109,7 @@
   "attUntil": "Até {m}",
   "newAttTitle": "Novidades: atividades e eventos",
   "newAttIntro": "Além da ementa, aqui encontra também as atividades e os eventos da escola:",
-  "newAttCal": "<b>No calendário</b> – festas, saídas, fotos de Natal e compromissos, por ordem de data.",
+  "newAttCal": "<b>No calendário</b>: festas, saídas, passeios e compromissos, por ordem de data.",
   "newAttInfo": "<b>A saber</b> – o que levar, o que verificar e as recomendações das educadoras.",
   "newAttSwitch": "<b>Ementa ou Atividades</b> – alterne entre as duas com os separadores no topo.",
   "newAttNote": "Estas informações vêm das reuniões com as educadoras e podem mudar: vale sempre o que a escola comunica.",
@@ -215,11 +215,11 @@
   "infoOrario": "Horário",
   "infoOrarioV": "8:00 – 16:00, com refeitório",
   "infoUscite": "Saídas antecipadas",
-  "infoUsciteV": "Às 13:15, depois do almoço: em 23 de dezembro de 2026 (Natal) e 9 de fevereiro de 2027 (Terça-feira de Carnaval)",
+  "infoUsciteV": "Às 13:15, depois do almoço: em 9 de fevereiro de 2027 (Terça-feira de Carnaval)",
   "infoGiugno": "Fim de junho",
   "infoGiugnoV": "De 25 a 30 de junho de 2027 o horário é 8:00 – 14:00, com refeitório",
   "infoVacanze": "Férias",
-  "infoVacanzeV": "Natal de 24 de dezembro a 6 de janeiro, Páscoa de 25 a 30 de março",
+  "infoVacanzeV": "Férias da Páscoa de 25 a 30 de março de 2027",
   "infoAnno": "Ano letivo",
   "infoAnnoV": "De 15 de setembro de 2026 a 30 de junho de 2027",
   "infoOrariNote": "Horário da escola Don Milani. As outras escolas do Istituto Comprensivo Cervia 2 têm horários diferentes: estão no calendário completo.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Fotos de Natal",
-   "b": "Data provisória",
-   "it": [
-    [
-     "Turmas",
-     "Farfalle e Gattini"
-    ],
-    [
-     "Roupa",
-     "Vestir as crianças com cores neutras"
-    ],
-    [
-     "Ajuda dos pais",
-     "Procuramos pais disponíveis para dar uma mão, a começar pelo primeiro grupo"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Conselho Escolar",
    "b": "Vota-se",
@@ -930,96 +912,6 @@
     [
      "Como se vota",
      "Uma cruz sobre o número romano da lista, ou até duas preferências entre os candidatos dessa lista. Quem tem vários filhos vota uma só vez, na escola do filho mais novo"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Fotos de Natal",
-   "b": "Data provisória",
-   "it": [
-    [
-     "Turmas",
-     "Coccinelle e Fenicotteri"
-    ],
-    [
-     "Roupa",
-     "Vestir as crianças com cores neutras"
-    ],
-    [
-     "Ajuda dos pais",
-     "Procuramos pais disponíveis para dar uma mão"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Decoração da escola",
-   "it": [
-    [
-     "O que acontece",
-     "A escola vai ser decorada"
-    ],
-    [
-     "A levar",
-     "Uma casca de laranja seca para os enfeites de Natal"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Cenários do espetáculo",
-   "b": "17:00",
-   "it": [
-    [
-     "Encontro",
-     "Encontramo-nos para terminar os cenários do espetáculo de Natal"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Mercadinho de Natal",
-   "it": [
-    [
-     "Turnos",
-     "Na escola estão afixados os painéis com os turnos e os horários do fim de semana do mercadinho: marquem a vossa disponibilidade para dar uma mão"
-    ],
-    [
-     "O que preparar",
-     "Bolos ou bolachas para vender, sempre com a lista de ingredientes em anexo"
-    ],
-    [
-     "Objetos",
-     "Também são bem-vindos objetos em bom estado que já não se usem"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Cânticos na praceta",
-   "b": "16:30",
-   "it": [
-    [
-     "Encontro",
-     "Cânticos de Natal na praceta às 16:30"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Festa de Natal",
-   "b": "14:30",
-   "it": [
-    [
-     "Musical no ginásio",
-     "As educadoras começaram os ensaios do musical, mantendo os grupos. Em breve dirão as falas a decorar e como vestir as crianças"
-    ],
-    [
-     "Cenários",
-     "O tema será inspirado no Conto de Natal. São precisos pais para ajudar a construir e pintar os cenários: quem puder dar uma mão é bem-vindo!"
-    ],
-    [
-     "Limpeza do ginásio",
-     "Depois do espetáculo será precisa a ajuda de alguns pais para arrumar e limpar o ginásio"
-    ],
-    [
-     "Lotaria",
-     "O sorteio dos cestos de Natal é no dia da festa"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Presente do Pai Natal",
-   "it": [
-    [
-     "Quem chega",
-     "O Pai Natal virá visitar as crianças das secções"
-    ],
-    [
-     "Contributo",
-     "5 € por criança, para comprar o presente que vai trazer"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Cestos e lotaria de Natal",
-   "it": [
-    [
-     "O que levar",
-     "Produtos para compor os cestos: massa, garrafas de vinho, bolachas, chocolates, lentilhas, panetones. Cada um leva o que conseguir"
-    ],
-    [
-     "Vales",
-     "Também são bem-vindos vales para juntar aos prémios, por exemplo de supermercado, esteticista, piadinaria ou praia"
-    ],
-    [
-     "Bilhetes",
-     "2 € um número, 5 € três números. O sorteio é no dia da festa"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Calendários",
-   "it": [
-    [
-     "Como encomendar",
-     "Fora das secções há a lista onde marcar quantos calendários querem, para se avançar com a impressão"
-    ],
-    [
-     "Custo",
-     "5 € cada"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Como entregar as quotas",
-   "it": [
-    [
-     "Dois envelopes separados",
-     "Um com o dinheiro dos calendários e outro com o contributo para o presente do Pai Natal"
-    ],
-    [
-     "O que escrever",
-     "O nome da criança e a que se refere a quota"
-    ],
-    [
-     "Quem as recolhe",
-     "As educadoras, na escola"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Novidades",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Atraso",
      "Em caso de atraso, avisar a escola"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Almoço de Natal",
-   "it": [
-    [
-     "Onde",
-     "Na escola, como todos os anos, o tradicional almoço de Natal"
-    ],
-    [
-     "Roupa",
-     "À escolha das famílias"
-    ],
-    [
-     "Saída",
-     "Às 13:15, logo após o almoço"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Um presente para as crianças de Bolonha",
-   "it": [
-    [
-     "O que levaram",
-     "Um grande cartaz com uma árvore de Natal feita pelas crianças e alguns presentes"
-    ],
-    [
-     "Para quem",
-     "As crianças da ala de onco-hematologia pediátrica de Bolonha"
-    ],
-    [
-     "Porquê",
-     "Para levar um sorriso a quem passa as festas no hospital"
     ]
    ]
   },

@@ -109,7 +109,7 @@
   "attUntil": "Do {m}",
   "newAttTitle": "Nowość: zajęcia i wydarzenia",
   "newAttIntro": "Oprócz menu znajdziesz tu też zajęcia i wydarzenia przedszkola:",
-  "newAttCal": "<b>Nadchodzące</b> – święta, wycieczki, zdjęcia świąteczne i spotkania, po kolei według dat.",
+  "newAttCal": "<b>W kalendarzu</b> – święta, wyjścia, wycieczki i spotkania, według dat.",
   "newAttInfo": "<b>Warto wiedzieć</b> – co przynieść, co sprawdzić i o czym przypominają panie.",
   "newAttSwitch": "<b>Menu albo Zajęcia</b> – przełączasz się między nimi zakładkami u góry.",
   "newAttNote": "Te informacje pochodzą ze spotkań z paniami i mogą się zmienić: zawsze obowiązuje to, co ogłasza przedszkole.",
@@ -215,11 +215,11 @@
   "infoOrario": "Godziny",
   "infoOrarioV": "8:00 – 16:00, z obiadem w stołówce",
   "infoUscite": "Wcześniejsze wyjścia",
-  "infoUsciteV": "O 13:15, po obiedzie: 23 grudnia 2026 r. (Boże Narodzenie) i 9 lutego 2027 r. (ostatki)",
+  "infoUsciteV": "O 13:15, po obiedzie: 9 lutego 2027 r. (ostatki)",
   "infoGiugno": "Koniec czerwca",
   "infoGiugnoV": "Od 25 do 30 czerwca 2027 r. godziny to 8:00 – 14:00, ze stołówką",
   "infoVacanze": "Przerwy",
-  "infoVacanzeV": "Boże Narodzenie od 24 grudnia do 6 stycznia, Wielkanoc od 25 do 30 marca",
+  "infoVacanzeV": "Przerwa wielkanocna od 25 do 30 marca 2027 r.",
   "infoAnno": "Rok szkolny",
   "infoAnnoV": "Od 15 września 2026 r. do 30 czerwca 2027 r.",
   "infoOrariNote": "Godziny przedszkola Don Milani. Pozostałe placówki Istituto Comprensivo Cervia 2 mają inne godziny: znajdziesz je w pełnym kalendarzu.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Zdjęcia świąteczne",
-   "b": "Data tymczasowa",
-   "it": [
-    [
-     "Grupy",
-     "Farfalle i Gattini"
-    ],
-    [
-     "Ubranie",
-     "Ubierzcie dzieci w kolory neutralne"
-    ],
-    [
-     "Pomoc rodziców",
-     "Szukamy rodziców, którzy mogliby pomóc, zaczynając od pierwszej grupy"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Rada Szkoły",
    "b": "Głosowanie",
@@ -930,96 +912,6 @@
     [
      "Jak głosować",
      "Krzyżyk przy cyfrze rzymskiej listy albo do dwóch preferencji wśród kandydatów z tej listy. Rodzice z kilkorgiem dzieci głosują tylko raz, w szkole najmłodszego dziecka"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Zdjęcia świąteczne",
-   "b": "Data tymczasowa",
-   "it": [
-    [
-     "Grupy",
-     "Coccinelle i Fenicotteri"
-    ],
-    [
-     "Ubranie",
-     "Ubierzcie dzieci w kolory neutralne"
-    ],
-    [
-     "Pomoc rodziców",
-     "Szukamy rodziców, którzy mogliby pomóc"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Dekorowanie przedszkola",
-   "it": [
-    [
-     "Co się dzieje",
-     "Przedszkole zostanie udekorowane"
-    ],
-    [
-     "Co przynieść",
-     "Suszoną skórkę pomarańczy na ozdoby świąteczne"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Scenografia do przedstawienia",
-   "b": "17:00",
-   "it": [
-    [
-     "Spotkanie",
-     "Spotykamy się, żeby dokończyć scenografię do świątecznego przedstawienia"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Jarmark bożonarodzeniowy",
-   "it": [
-    [
-     "Dyżury",
-     "W szkole wiszą tablice z dyżurami i godzinami weekendu jarmarku: wpiszcie swoją dostępność, jeśli możecie pomóc"
-    ],
-    [
-     "Co przygotować",
-     "Ciasta albo ciastka na sprzedaż, zawsze z dołączoną listą składników"
-    ],
-    [
-     "Przedmioty",
-     "Mile widziane są też rzeczy w dobrym stanie, których już nie używacie"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Kolędy na placyku",
-   "b": "Godz. 16:30",
-   "it": [
-    [
-     "Spotkanie",
-     "Kolędy na placyku o 16:30"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Święto Bożego Narodzenia",
-   "b": "Godz. 14:30",
-   "it": [
-    [
-     "Musical w sali gimnastycznej",
-     "Panie zaczęły próby musicalu, zachowując grupy. Wkrótce przekażą kwestie do nauczenia na pamięć i wskazówki co do strojów"
-    ],
-    [
-     "Scenografia",
-     "Motywem przewodnim będzie Opowieść wigilijna. Potrzebni są rodzice chętni do pomocy przy budowie i malowaniu scenografii: każda para rąk mile widziana!"
-    ],
-    [
-     "Sprzątanie sali",
-     "Po przedstawieniu przyda się pomoc kilku rodziców przy uporządkowaniu i posprzątaniu sali"
-    ],
-    [
-     "Loteria",
-     "Losowanie koszy odbywa się w dniu przedstawienia"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Prezent od Świętego Mikołaja",
-   "it": [
-    [
-     "Kto przyjdzie",
-     "Święty Mikołaj odwiedzi dzieci we wszystkich grupach"
-    ],
-    [
-     "Składka",
-     "5 € na dziecko, na prezent, który przyniesie"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Kosze i loteria bożonarodzeniowa",
-   "it": [
-    [
-     "Co przynieść",
-     "Produkty do koszy: makaron, butelki wina, ciastka, czekoladki, soczewica, panettone. Każdy przynosi, co może"
-    ],
-    [
-     "Vouchery",
-     "Mile widziane są też bony do puli nagród, na przykład ze sklepu, od kosmetyczki, z piadinerii albo z kąpieliska"
-    ],
-    [
-     "Losy",
-     "2 € jeden numer, 5 € trzy numery. Losowanie odbywa się w dniu przedstawienia"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Kalendarze",
-   "it": [
-    [
-     "Jak zamówić",
-     "Przed salami jest lista, na której zapisujecie, ile kalendarzy chcecie, żeby można było je wydrukować"
-    ],
-    [
-     "Koszt",
-     "5 € za sztukę"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Jak przekazać pieniądze",
-   "it": [
-    [
-     "Dwie osobne koperty",
-     "Jedna z pieniędzmi na kalendarze i jedna ze składką na prezent od Świętego Mikołaja"
-    ],
-    [
-     "Co napisać na kopercie",
-     "Imię dziecka i czego dotyczy wpłata"
-    ],
-    [
-     "Kto je zbiera",
-     "Panie, w szkole"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Wiadomości",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Spóźnienie",
      "W razie spóźnienia uprzedzić przedszkole"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Obiad świąteczny",
-   "it": [
-    [
-     "Gdzie",
-     "W szkole, jak co roku, tradycyjny obiad świąteczny"
-    ],
-    [
-     "Ubranie",
-     "Według uznania rodzin"
-    ],
-    [
-     "Odbiór",
-     "O 13:15, zaraz po obiedzie"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Prezent dla dzieci w Bolonii",
-   "it": [
-    [
-     "Co zawiozły",
-     "Duży plakat z choinką wykonaną przez dzieci oraz prezenty"
-    ],
-    [
-     "Dla kogo",
-     "Dla dzieci z oddziału onkohematologii dziecięcej w Bolonii"
-    ],
-    [
-     "Dlaczego",
-     "Aby przynieść uśmiech tym, którzy spędzają święta w szpitalu"
     ]
    ]
   },

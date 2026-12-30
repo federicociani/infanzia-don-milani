@@ -109,7 +109,7 @@
   "attUntil": "Deri në {m}",
   "newAttTitle": "Risi: aktivitete dhe ngjarje",
   "newAttIntro": "Përveç menysë, këtu gjeni edhe aktivitetet dhe ngjarjet e shkollës:",
-  "newAttCal": "<b>Në kalendar</b> – festa, dalje, fotot e Krishtlindjeve dhe takime, sipas datës.",
+  "newAttCal": "<b>Në kalendar</b> – festa, dalje, ekskursione dhe takime, sipas datës.",
   "newAttInfo": "<b>Për t'u ditur</b> – çfarë të sillni, çfarë të kontrolloni dhe këshillat e mësueseve.",
   "newAttSwitch": "<b>Menyja ose Aktivitete</b> – kaloni nga njëra te tjetra me dy skedat lart.",
   "newAttNote": "Këto informacione vijnë nga takimet me mësueset dhe mund të ndryshojnë: vlen gjithmonë ajo që njofton shkolla.",
@@ -215,11 +215,11 @@
   "infoOrario": "Orari",
   "infoOrarioV": "8:00 – 16:00, me mensën në drekë",
   "infoUscite": "Dalje më herët",
-  "infoUsciteV": "Në orën 13:15, pas drekës: më 23 dhjetor 2026 (Krishtlindje) dhe më 9 shkurt 2027 (E marta e Karnavaleve)",
+  "infoUsciteV": "Në orën 13:15, pas drekës: më 9 shkurt 2027 (E marta e Karnavaleve)",
   "infoGiugno": "Fundi i qershorit",
   "infoGiugnoV": "Nga 25 deri më 30 qershor 2027 orari është 8:00 – 14:00, me mensë",
   "infoVacanze": "Pushimet",
-  "infoVacanzeV": "Krishtlindje nga 24 dhjetori deri më 6 janar, Pashkë nga 25 deri më 30 mars",
+  "infoVacanzeV": "Pushimet e Pashkëve nga 25 deri më 30 mars 2027",
   "infoAnno": "Viti shkollor",
   "infoAnnoV": "Nga 15 shtatori 2026 deri më 30 qershor 2027",
   "infoOrariNote": "Orari i shkollës Don Milani. Shkollat e tjera të Istituto Comprensivo Cervia 2 kanë orare të ndryshme: i gjeni në kalendarin e plotë.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Fotot e Krishtlindjeve",
-   "b": "Datë e përkohshme",
-   "it": [
-    [
-     "Grupet",
-     "Farfalle dhe Gattini"
-    ],
-    [
-     "Veshja",
-     "Vishini fëmijët me ngjyra neutrale"
-    ],
-    [
-     "Ndihma e prindërve",
-     "Kërkojmë prindër që mund të japin një dorë, duke filluar nga grupi i parë"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Këshilli i Institutit",
    "b": "Votohet",
@@ -930,96 +912,6 @@
     [
      "Si votohet",
      "Një kryq mbi numrin romak të listës, ose deri në dy preferenca mes kandidatëve të asaj liste. Kush ka disa fëmijë voton vetëm një herë, në shkollën e fëmijës më të vogël"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Fotot e Krishtlindjeve",
-   "b": "Datë e përkohshme",
-   "it": [
-    [
-     "Grupet",
-     "Coccinelle dhe Fenicotteri"
-    ],
-    [
-     "Veshja",
-     "Vishini fëmijët me ngjyra neutrale"
-    ],
-    [
-     "Ndihma e prindërve",
-     "Kërkojmë prindër që mund të japin një dorë"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Zbukurimi i shkollës",
-   "it": [
-    [
-     "Çfarë ndodh",
-     "Do të zbukurohet shkolla"
-    ],
-    [
-     "Çfarë të sillni",
-     "Një lëkurë portokalli e tharë për zbukurimet e Krishtlindjeve"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Skenografitë e shfaqjes",
-   "b": "Ora 17:00",
-   "it": [
-    [
-     "Takimi",
-     "Takohemi për të përfunduar skenografitë e shfaqjes së Krishtlindjeve"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Tregu i Krishtlindjeve",
-   "it": [
-    [
-     "Turnet",
-     "Në shkollë janë varur tabelat me turnet dhe oraret e fundjavës së tregut: shënoni disponueshmërinë tuaj për të ndihmuar"
-    ],
-    [
-     "Çfarë të përgatitet",
-     "Torta ose biskota për t'u shitur, gjithmonë me listën e përbërësve bashkangjitur"
-    ],
-    [
-     "Sende",
-     "Janë të mirëpritura edhe sende në gjendje të mirë që nuk përdoren më"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Këngë në sheshin e vogël",
-   "b": "Ora 16:30",
-   "it": [
-    [
-     "Takimi",
-     "Këngë të Krishtlindjeve në sheshin e vogël në orën 16:30"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Festa e Krishtlindjeve",
-   "b": "Ora 14:30",
-   "it": [
-    [
-     "Muzikali në palestër",
-     "Mësueset kanë filluar provat e muzikalit, duke mbajtur grupet. Së shpejti do të tregojnë pjesët që duhen mësuar përmendësh dhe si të vishen fëmijët"
-    ],
-    [
-     "Skenografia",
-     "Tema do të frymëzohet nga Kënga e Krishtlindjeve. Duhen prindër që të ndihmojnë në ndërtimin dhe lyerjen e skenografisë: kushdo që mund të japë një dorë është i mirëpritur!"
-    ],
-    [
-     "Pastrimi i palestrës",
-     "Pas shfaqjes do të duhet ndihma e disa prindërve për të rregulluar dhe pastruar palestrën"
-    ],
-    [
-     "Lotaria",
-     "Shportat e Krishtlindjeve hidhen në short ditën e shfaqjes"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Dhurata e Babagjyshit",
-   "it": [
-    [
-     "Kush vjen",
-     "Babagjyshi do të vijë t'i takojë fëmijët e të gjitha seksioneve"
-    ],
-    [
-     "Kontributi",
-     "5 € për fëmijë, për të blerë dhuratën që do të sjellë"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Shportat dhe lotaria e Krishtlindjeve",
-   "it": [
-    [
-     "Çfarë të sillni",
-     "Produkte për shportat: makarona, shishe vere, biskota, çokollata, thjerrëza, panetone. Secili sjell sa të mundet"
-    ],
-    [
-     "Kuponat",
-     "Mirëpriten edhe kuponat për t'u shtuar çmimeve, për shembull supermarket, estetiste, piadineri ose plazh"
-    ],
-    [
-     "Biletat",
-     "2 € një numër, 5 € tre numra. Shorti hidhet ditën e shfaqjes"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Kalendarët",
-   "it": [
-    [
-     "Si t'i porosisni",
-     "Para seksioneve është lista ku shënoni sa kalendarë doni, që të vazhdohet me shtypjen"
-    ],
-    [
-     "Kostoja",
-     "5 € secili"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Si të dorëzohen paratë",
-   "it": [
-    [
-     "Dy zarfe të ndarë",
-     "Një me paratë e kalendarëve dhe një me kontributin për dhuratën e Babagjyshit"
-    ],
-    [
-     "Çfarë të shkruhet sipër",
-     "Emri i fëmijës dhe se për çfarë janë paratë"
-    ],
-    [
-     "Kush i mbledh",
-     "Mësueset, në shkollë"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Lajme",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Vonesa",
      "Në rast vonese, njoftoni shkollën"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Dreka e Krishtlindjeve",
-   "it": [
-    [
-     "Ku",
-     "Në shkollë, si çdo vit, dreka tradicionale e Krishtlindjeve"
-    ],
-    [
-     "Veshja",
-     "Sipas dëshirës së familjeve"
-    ],
-    [
-     "Dalja",
-     "Në orën 13:15, menjëherë pas drekës"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Një dhuratë për fëmijët e Bolonjës",
-   "it": [
-    [
-     "Çfarë çuan",
-     "Një poster të madh me një pemë Krishtlindjesh të bërë nga fëmijët dhe disa dhurata"
-    ],
-    [
-     "Për kë",
-     "Fëmijët e repartit të onkohematologjisë pediatrike në Bolonjë"
-    ],
-    [
-     "Pse",
-     "Për të sjellë një buzëqeshje atyre që i kalojnë festat në spital"
     ]
    ]
   },

@@ -109,7 +109,7 @@
   "attUntil": "Jusqu’en {m}",
   "newAttTitle": "Nouveautés : activités et événements",
   "newAttIntro": "En plus du menu, vous trouverez ici les activités et les événements de l'école :",
-  "newAttCal": "<b>Au calendrier</b> – fêtes, sorties, photos de Noël et rendez-vous, par ordre de date.",
+  "newAttCal": "<b>Au calendrier</b> : fêtes, sorties, excursions et rendez-vous, par ordre de date.",
   "newAttInfo": "<b>À savoir</b> – quoi apporter, quoi vérifier et les recommandations des maîtresses.",
   "newAttSwitch": "<b>Menu ou Activités</b> – passez de l'un à l'autre avec les deux onglets en haut.",
   "newAttNote": "Ces informations viennent des réunions avec les maîtresses et peuvent changer : ce que communique l'école fait toujours foi.",
@@ -215,11 +215,11 @@
   "infoOrario": "Horaires",
   "infoOrarioV": "8h00 – 16h00, avec la cantine",
   "infoUscite": "Sorties anticipées",
-  "infoUsciteV": "À 13h15, après le repas : le 23 décembre 2026 (Noël) et le 9 février 2027 (Mardi gras)",
+  "infoUsciteV": "À 13h15, après le repas : le 9 février 2027 (Mardi gras)",
   "infoGiugno": "Fin juin",
   "infoGiugnoV": "Du 25 au 30 juin 2027 l'horaire est 8h00 – 14h00, avec la cantine",
   "infoVacanze": "Vacances",
-  "infoVacanzeV": "Noël du 24 décembre au 6 janvier, Pâques du 25 au 30 mars",
+  "infoVacanzeV": "Vacances de Pâques du 25 au 30 mars 2027",
   "infoAnno": "Année scolaire",
   "infoAnnoV": "Du 15 septembre 2026 au 30 juin 2027",
   "infoOrariNote": "Horaires de l'école Don Milani. Les autres écoles de l'Istituto Comprensivo Cervia 2 ont des horaires différents : ils figurent dans le calendrier complet.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Photos de Noël",
-   "b": "Date provisoire",
-   "it": [
-    [
-     "Groupes",
-     "Farfalle et Gattini"
-    ],
-    [
-     "Tenue",
-     "Habillez les enfants avec des couleurs neutres"
-    ],
-    [
-     "Aide des parents",
-     "Nous cherchons des parents disponibles pour donner un coup de main, à partir du premier groupe"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Conseil d'établissement",
    "b": "On vote",
@@ -930,96 +912,6 @@
     [
      "Comment voter",
      "Une croix sur le chiffre romain de la liste, ou jusqu'à deux préférences parmi les candidats de cette liste. Les parents de plusieurs enfants votent une seule fois, à l'école du plus jeune"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Photos de Noël",
-   "b": "Date provisoire",
-   "it": [
-    [
-     "Groupes",
-     "Coccinelle et Fenicotteri"
-    ],
-    [
-     "Tenue",
-     "Habillez les enfants avec des couleurs neutres"
-    ],
-    [
-     "Aide des parents",
-     "Nous cherchons des parents disponibles pour donner un coup de main"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Décoration de l'école",
-   "it": [
-    [
-     "Ce qui se passe",
-     "L'école sera décorée"
-    ],
-    [
-     "À apporter",
-     "Une écorce d'orange séchée pour les décorations de Noël"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Décors du spectacle",
-   "b": "17h00",
-   "it": [
-    [
-     "Rendez-vous",
-     "On se retrouve pour finir les décors du spectacle de Noël"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Marché de Noël",
-   "it": [
-    [
-     "Créneaux",
-     "À l'école sont affichés les tableaux avec les créneaux et les horaires du week-end du marché : inscrivez vos disponibilités pour donner un coup de main"
-    ],
-    [
-     "Quoi préparer",
-     "Des gâteaux ou des biscuits à vendre, toujours avec la liste des ingrédients jointe"
-    ],
-    [
-     "Objets",
-     "Les objets en bon état dont vous ne vous servez plus sont aussi les bienvenus"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Chants sur la place",
-   "b": "16h30",
-   "it": [
-    [
-     "Rendez-vous",
-     "Chants de Noël sur la petite place à 16h30"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Fête de Noël",
-   "b": "14h30",
-   "it": [
-    [
-     "Spectacle au gymnase",
-     "Les maîtresses ont commencé les répétitions de la comédie musicale, en gardant les groupes. Elles indiqueront bientôt les répliques à apprendre par cœur et la tenue à prévoir"
-    ],
-    [
-     "Décors",
-     "Le thème s'inspirera du Conte de Noël. Il faut des parents pour aider à fabriquer et peindre les décors : qui peut donner un coup de main est le bienvenu !"
-    ],
-    [
-     "Nettoyage du gymnase",
-     "Après le spectacle, l'aide de quelques parents sera nécessaire pour ranger et nettoyer le gymnase"
-    ],
-    [
-     "Tombola",
-     "Le tirage des paniers de Noël a lieu le jour du spectacle"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Cadeau du Père Noël",
-   "it": [
-    [
-     "Qui arrive",
-     "Le Père Noël viendra voir les enfants des sections"
-    ],
-    [
-     "Participation",
-     "5 € par enfant, pour acheter le cadeau qu'il apportera"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Paniers et tombola de Noël",
-   "it": [
-    [
-     "Quoi apporter",
-     "Des produits pour composer les paniers : pâtes, bouteilles de vin, biscuits, chocolats, lentilles, panettones. Chacun apporte ce qu'il peut"
-    ],
-    [
-     "Bons",
-     "Les bons à ajouter aux lots sont aussi les bienvenus, par exemple supermarché, esthéticienne, piadineria ou établissement de plage"
-    ],
-    [
-     "Billets",
-     "2 € un numéro, 5 € trois numéros. Le tirage a lieu le jour du spectacle"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Calendriers",
-   "it": [
-    [
-     "Comment les commander",
-     "Devant les sections, une liste permet d'indiquer combien de calendriers vous voulez, pour lancer l'impression"
-    ],
-    [
-     "Prix",
-     "5 € chacun"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Comment remettre l'argent",
-   "it": [
-    [
-     "Deux enveloppes séparées",
-     "Une avec l'argent des calendriers et une avec la participation pour le cadeau du Père Noël"
-    ],
-    [
-     "Quoi écrire dessus",
-     "Le prénom de l'enfant et à quoi correspond la somme"
-    ],
-    [
-     "Qui les récupère",
-     "Les maîtresses, à l'école"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Nouvelles",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Retard",
      "En cas de retard, prévenir l'école"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Repas de Noël",
-   "it": [
-    [
-     "Où",
-     "À l'école, comme chaque année, le traditionnel repas de Noël"
-    ],
-    [
-     "Tenue",
-     "Au choix des familles"
-    ],
-    [
-     "Sortie",
-     "À 13h15, juste après le repas"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Un cadeau pour les enfants de Bologne",
-   "it": [
-    [
-     "Ce qu'ils ont apporté",
-     "Une grande affiche avec un sapin de Noël réalisé par les enfants et des cadeaux"
-    ],
-    [
-     "Pour qui",
-     "Les enfants du service d'onco-hématologie pédiatrique de Bologne"
-    ],
-    [
-     "Pourquoi",
-     "Pour apporter un sourire à ceux qui passent les fêtes à l'hôpital"
     ]
    ]
   },

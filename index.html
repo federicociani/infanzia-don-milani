@@ -1220,7 +1220,7 @@ const IT={
   newOk:"Ho capito",
   newAttTitle:"Novità: attività ed eventi",
   newAttIntro:"Oltre al menu, qui trovi anche le attività e gli eventi della scuola:",
-  newAttCal:"<b>In calendario</b> – feste, uscite, foto di Natale e appuntamenti, in ordine di data.",
+  newAttCal:"<b>In calendario</b> – feste, uscite, gite e appuntamenti, in ordine di data.",
   newAttInfo:"<b>Da sapere</b> – cosa portare, cosa controllare e le raccomandazioni delle maestre.",
   newAttSwitch:"<b>Menu o Attività</b> – passa dall'uno all'altro con le due voci in alto.",
   newAttSez:"<b>Filtro per sezione</b> – scegli Farfalle, Gattini, Coccinelle o Fenicotteri e resti con le cose che ti riguardano. La scelta viene ricordata.",
@@ -1285,11 +1285,11 @@ const IT={
   infoOrario:"Orario",
   infoOrarioV:"8:00 – 16:00, con la mensa a pranzo",
   infoUscite:"Uscite anticipate",
-  infoUsciteV:"Alle 13:15, dopo il pranzo in mensa: il 23 dicembre 2026 (Natale) e il 9 febbraio 2027 (Martedì Grasso)",
+  infoUsciteV:"Alle 13:15, dopo il pranzo in mensa: il 9 febbraio 2027 (Martedì Grasso)",
   infoGiugno:"Fine giugno",
   infoGiugnoV:"Dal 25 al 30 giugno 2027 l'orario è 8:00 – 14:00, con la mensa",
   infoVacanze:"Vacanze",
-  infoVacanzeV:"Natale dal 24 dicembre al 6 gennaio, Pasqua dal 25 al 30 marzo",
+  infoVacanzeV:"Vacanze di Pasqua dal 25 al 30 marzo 2027",
   infoAnno:"Anno scolastico",
   infoAnnoV:"Dal 15 settembre 2026 al 30 giugno 2027",
   infoOrariNote:"Orari del plesso Don Milani. Gli altri plessi dell'Istituto Comprensivo Cervia 2 hanno orari diversi: li trovi nel calendario completo.",
@@ -1390,7 +1390,7 @@ async function setLang(code,store){
 }
 /* ===== DATI MENU — Menù Scuola dell'infanzia e primaria, Comune di Cervia, A.S. 2026-2027 (15/09 – 23/12/2026)
    Formato: [data, primo, secondo, contorno, pane, frutta, merenda]. Dove il PDF distingue primaria/infanzia è riportata la versione infanzia. */
-const SPECIALI={"2026-12-23":["🎄","specNatale"]};
+const SPECIALI={};
 const DAYS = [
   ["2027-01-07", "Pasta al sugo di zucca (bianco)", "Pollo a cotoletta", "Verdura cotta", "Pane Comune", "Frutta", "Frutta fresca e grissini"],
   ["2027-01-08", "Risotto allo zafferano", "Formaggio fresco", "Verdura cruda", "Pane Comune", "Frutta", "Focaccia"],
@@ -1981,25 +1981,12 @@ function renderSez(){
 const ATT_UPDATED="2026-12-23";
 const ATT=[
   {k:"chiusura-13-11",d:"2026-11-13",t:"Scuola chiusa",it:[["🚪","Promemoria","Venerdì 13 novembre la scuola resterà chiusa"]]},
-  {k:"foto-16-11",d:"2026-11-16",s:["farfalle","gattini"],t:"Foto di Natale",b:"Data provvisoria",it:[["📸","Gruppi","Farfalle e Gattini"],["👕","Abbigliamento","Vestire i bambini con colori neutri"],["🙋","Aiuto dei genitori","Si cercano genitori disponibili a dare una mano, a partire dal primo gruppo"]]},
   {k:"consiglio",d:"2026-11-22",e:"2026-11-23",t:"Consiglio di Istituto",b:"Si vota",pdf:{f:"doc/elezioni-consiglio-istituto-2026.pdf",t:"Invito dell'Istituto (PDF)"},it:[["🗳️","Votazioni","Elezioni per il rinnovo del Consiglio di Istituto dell'I.C. Cervia 2"],["🕗","Quando si vota","Domenica 22 novembre dalle 8:00 alle 12:00 e lunedì 23 novembre dalle 8:00 alle 13:30"],["📍","Dove si vota","I genitori della \"Don Milani\" votano al seggio n. 3, Scuola Primaria \"G. Mazzini\", Via J. Gora 2/r, Milano Marittima"],["✍️","Come si vota","Una croce sul numero romano della lista, oppure fino a due preferenze fra i candidati di quella lista. Chi ha più figli vota una volta sola, nella scuola del figlio minore"]]},
-  {k:"foto-23-11",d:"2026-11-23",s:["coccinelle","fenicotteri"],t:"Foto di Natale",b:"Data provvisoria",it:[["📸","Gruppi","Coccinelle e Fenicotteri"],["👕","Abbigliamento","Vestire i bambini con colori neutri"],["🙋","Aiuto dei genitori","Si cercano genitori disponibili a dare una mano"]]},
-  {k:"addobbi",d:"2026-11-26",t:"Addobbi a scuola",it:[["🎄","Cosa succede","Si addobberà la scuola"],["🍊","Da portare","Una buccia d’arancia essiccata per le decorazioni natalizie"]]},
-  {k:"scenografie",d:"2026-12-02",h:"17:00",dur:120,t:"Scenografie dello spettacolo",b:"Ore 17:00",map:{u:"https://maps.google.com/?q=Scuola+dell%27Infanzia+Don+Milani+Cervia",t:"Via delle Rose 34, Cervia"},it:[["🖌️","Appuntamento","Ci si trova per finire le scenografie dello spettacolo di Natale"]]},
-  {k:"bancarella",d:"2026-12-12",e:"2026-12-13",loc:"Piazzetta della Parrocchia Madonna della Neve, Cervia (RA)",geo:"44.261962;12.337269",map:{u:"https://maps.google.com/?q=44.261962,12.337269",t:"Parrocchia Madonna della Neve, Cervia"},t:"Mercatino di Natale",it:[["📋","Turni","A scuola sono appesi i tabelloni con i turni e gli orari del weekend: segnate la vostra disponibilità per dare una mano"],["🧁","Cosa preparare","Torte o biscotti da vendere, sempre con l'elenco degli ingredienti allegato"],["🎁","Oggetti","Sono graditi anche oggetti in buono stato che non si usano più"]]},
-  {k:"canti",d:"2026-12-15",h:"16:30",dur:60,loc:"Piazzetta della Parrocchia Madonna della Neve, Cervia (RA)",geo:"44.261962;12.337269",map:{u:"https://maps.google.com/?q=44.261962,12.337269",t:"Parrocchia Madonna della Neve, Cervia"},t:"Canti in piazzetta",b:"Ore 16:30",it:[["🎶","Appuntamento","Canti di Natale in piazzetta alle 16:30"]]},
-  {k:"festa",d:"2026-12-18",h:"14:30",dur:120,t:"Festa di Natale",b:"Ore 14:30",it:[["🎭","Musical in palestra","Le maestre hanno iniziato le prove del musical, mantenendo i gruppi. A breve comunicheranno le parti da imparare a memoria e le indicazioni sull’abbigliamento"],["🎨","Scenografie","Il tema sarà ispirato a Christmas Carol. Servono genitori disponibili ad aiutare a realizzare e dipingere le scenografie: chi può dare una mano è il benvenuto!"],["🧹","Pulizia palestra","Dopo la recita servirà la collaborazione di alcuni genitori per sistemare e pulire la palestra"],["🎟️","Lotteria","L'estrazione dei cesti natalizi si fa il giorno della recita"]]},
-  {k:"pranzo-natale",d:"2026-12-23",x:"🎄",t:"Pranzo di Natale",it:[["🍽️","Dove","A scuola, come ogni anno, il tradizionale pranzo di Natale"],["👕","Abbigliamento","A scelta delle famiglie"],["🕔","Uscita","Alle 13:15, subito dopo il pranzo"]]},
-  {k:"dono-bologna",d:"2026-12-23",x:"❤️",t:"Un dono per i bambini di Bologna",it:[["🎁","Cosa hanno portato","Un grande cartellone con l'albero di Natale fatto dai bambini e dei regali"],["🏥","A chi","Ai bambini del reparto di oncoematologia pediatrica di Bologna"],["💛","Perché","Per far arrivare un sorriso a chi passa le feste in ospedale"]]},
   {k:"protezione-civile",d:"2027-02-01",m:1,x:"🚒",t:"Progetto Protezione Civile",b:"Da febbraio",it:[["🤝","Incontri","Da febbraio inizieranno 4/5 incontri con i volontari"],["☀️","Con il caldo","Quando il tempo sarà più caldo verranno anche con i loro mezzi, per farli conoscere ai bambini"]]},
   {k:"martedi-grasso",d:"2027-02-09",x:"🎭",t:"Martedì Grasso",it:[["🕔","Uscita","Alle 13:15, dopo il pranzo in mensa"]]},
   {k:"progetti",d:"2027-02-01",e:"2027-06-30",m:1,x:"🐟",t:"Progetti Pingelap e Pesciolino Blu",b:"Febbraio – giugno",it:[["🧩","Attività","Proseguiranno le attività previste per i diversi gruppi, a partire da febbraio e fino a giugno"]]},
   {k:"gita",d:"2027-05-24",loc:"Azienda Agricola Clorofilla, via Barbotto 3172, Mercato Saraceno (FC)",t:"Gita di fine anno",web:{u:"https://aziendagricolaclorofilla.it/",t:"aziendagricolaclorofilla.it"},it:[["🌱","Dove","Azienda Agricola Clorofilla, via Barbotto 3172, Mercato Saraceno (FC)"],["🧪","Programma","Laboratorio al mattino, con rotazione dei gruppi, e poi pranzo con menù dedicato (non è previsto il pasto a sacco preparato dalla scuola)"],["💶","Costi","20 € a bambino per il pranzo in agriturismo. Per il trasporto sono stati richiesti alcuni preventivi, indicativamente tra 15 e 17 €"],["💪","Raccolta fondi","Siamo fiduciosi di riuscire a raccogliere i fondi necessari attraverso le varie iniziative!"]]},
   {k:"maestre",x:"❤️",t:"Dalle maestre",it:[["😊","Come stanno i bambini","Molto bene: sono sereni, felici e ben inseriti"],["👧","Piccoli gruppi","Il metodo di lavoro a piccoli gruppi (10/12 bambini) sta funzionando molto bene: le porte delle sezioni sono aperte e i bambini possono conoscere le diverse insegnanti, imparando anche ad autoregolarsi e ad autogestirsi"],["🌰","Esperienze","Sono tutti molto bravi e stanno facendo tante belle esperienze: la gita delle castagne è stata un successo"]]},
-  {k:"regalo",f:"2026-12-23",x:"🎅",t:"Regalo di Babbo Natale",it:[["🎁","Chi arriva","Babbo Natale verrà a trovare i bambini delle sezioni"],["💶","Contributo","5 € a bambino per comprare il regalo che porterà"]]},
-  {k:"lotteria",f:"2026-12-23",x:"🎟️",t:"Cesti e lotteria di Natale",it:[["🧺","Cosa portare","Prodotti per comporre i cesti: pasta, bottiglie di vino, biscotti, cioccolatini, lenticchie, panettoni. Ognuno porta ciò che riesce"],["🎫","Buoni","Sono graditi anche buoni da aggiungere ai premi, per esempio Conad, estetista, piadineria o bagni al mare"],["🎟️","Biglietti","2 € un numero, 5 € tre numeri. L'estrazione si fa il giorno della recita"]]},
-  {k:"calendari",f:"2026-12-23",x:"📅",t:"Calendari",it:[["✍️","Come ordinarli","Fuori dalle sezioni c'è l'elenco dove segnare quanti calendari si vogliono, così si procede con la stampa"],["💶","Costo","5 € ciascuno"]]},
-  {k:"quote",f:"2026-12-23",x:"✉️",t:"Come consegnare le quote",it:[["✉️","Due buste separate","Una con i soldi per i calendari e una con il contributo per il regalo di Babbo Natale"],["🖊️","Cosa scrivere sopra","Il nome del bambino e a cosa si riferisce la quota"],["🧑‍🏫","Chi le raccoglie","Le maestre, a scuola"]]},
   {k:"notizie",x:"📰",t:"Notizie",it:[["🏆","Premi Conad","Sono arrivati i premi della raccolta dello scorso anno: sono stati acquistati materiale didattico e costruzioni luminose. Le maestre ringraziano tutte le famiglie per la collaborazione"],["🎒","Materiale scolastico","A fine quadrimestre verrà dato il materiale di ogni bambino, invece di consegnarlo tutto a fine anno"]]},
   {k:"cose-da-portare",x:"👕",t:"Cose da controllare e portare",it:[["🍂","Cambio stagione","Fare il cambio stagione nei sacchettini dei bambini, verificando che ci siano vestiti adatti"],["🧥","Felpe rimaste a scuola","Alcune felpe sono rimaste a scuola e non si capisce di chi siano: controllate se ne manca qualcuna ai vostri bimbi"],["👚","Ricambi in più","Le maestre chiedono se qualcuno ha vestiti di ricambio in più da poter lasciare a scuola"],["🥾","Stivaletti e mantellina","Controllare che ogni bambino li abbia per le uscite e le attività all’aperto"]]},
   {k:"raccomandazioni",x:"📌",t:"Piccole raccomandazioni",it:[["⏰","Orari","Rispettare gli orari di ingresso e uscita"],["✅","Pasto","Ricordarsi di mettere la crocetta per il pasto"],["📞","Uscita anticipata","Avvisare telefonicamente la scuola e concordare l’orario, evitando di presentarsi senza preavviso"],["🕘","Ritardo","In caso di ritardo, avvisare la scuola"]]}

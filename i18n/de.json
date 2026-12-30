@@ -109,7 +109,7 @@
   "attUntil": "Bis {m}",
   "newAttTitle": "Neu: Aktivitäten und Termine",
   "newAttIntro": "Neben dem Speiseplan finden Sie hier auch die Aktivitäten und Termine der Schule:",
-  "newAttCal": "<b>Im Kalender</b> – Feste, Ausflüge, Weihnachtsfotos und Termine, nach Datum geordnet.",
+  "newAttCal": "<b>Im Kalender</b> – Feste, Ausflüge, Fahrten und Termine, nach Datum geordnet.",
   "newAttInfo": "<b>Gut zu wissen</b> – was mitzubringen und zu prüfen ist, und die Hinweise der Erzieherinnen.",
   "newAttSwitch": "<b>Speiseplan oder Aktivitäten</b> – über die beiden Reiter oben wechseln.",
   "newAttNote": "Diese Angaben stammen aus den Treffen mit den Erzieherinnen und können sich ändern: Es gilt immer, was die Schule mitteilt.",
@@ -215,11 +215,11 @@
   "infoOrario": "Zeiten",
   "infoOrarioV": "8:00 – 16:00 Uhr, mit Mittagessen in der Mensa",
   "infoUscite": "Früheres Ende",
-  "infoUsciteV": "Um 13:15 Uhr, nach dem Mittagessen: am 23. Dezember 2026 (Weihnachten) und am 9. Februar 2027 (Faschingsdienstag)",
+  "infoUsciteV": "Um 13:15 Uhr, nach dem Mittagessen: am 9. Februar 2027 (Faschingsdienstag)",
   "infoGiugno": "Ende Juni",
   "infoGiugnoV": "Vom 25. bis 30. Juni 2027 gilt 8:00 – 14:00 Uhr, mit Mensa",
   "infoVacanze": "Ferien",
-  "infoVacanzeV": "Weihnachten vom 24. Dezember bis 6. Januar, Ostern vom 25. bis 30. März",
+  "infoVacanzeV": "Osterferien vom 25. bis 30. März 2027",
   "infoAnno": "Schuljahr",
   "infoAnnoV": "Vom 15. September 2026 bis 30. Juni 2027",
   "infoOrariNote": "Zeiten der Schule Don Milani. Die anderen Schulen des Istituto Comprensivo Cervia 2 haben andere Zeiten: Sie stehen im vollständigen Kalender.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Weihnachtsfotos",
-   "b": "Vorläufiger Termin",
-   "it": [
-    [
-     "Gruppen",
-     "Farfalle und Gattini"
-    ],
-    [
-     "Kleidung",
-     "Die Kinder bitte in neutralen Farben anziehen"
-    ],
-    [
-     "Hilfe der Eltern",
-     "Wir suchen Eltern, die mit anpacken können, beginnend mit der ersten Gruppe"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Schulrat",
    "b": "Wahltag",
@@ -930,96 +912,6 @@
     [
      "Wie gewählt wird",
      "Ein Kreuz auf der römischen Zahl der Liste oder bis zu zwei Stimmen für Kandidaten dieser Liste. Wer mehrere Kinder hat, wählt nur einmal, in der Schule des jüngsten Kindes"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Weihnachtsfotos",
-   "b": "Vorläufiger Termin",
-   "it": [
-    [
-     "Gruppen",
-     "Coccinelle und Fenicotteri"
-    ],
-    [
-     "Kleidung",
-     "Die Kinder bitte in neutralen Farben anziehen"
-    ],
-    [
-     "Hilfe der Eltern",
-     "Wir suchen Eltern, die mit anpacken können"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Schule schmücken",
-   "it": [
-    [
-     "Was passiert",
-     "Die Schule wird geschmückt"
-    ],
-    [
-     "Mitzubringen",
-     "Eine getrocknete Orangenschale für den Weihnachtsschmuck"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Bühnenbild für die Aufführung",
-   "b": "17:00 Uhr",
-   "it": [
-    [
-     "Treffpunkt",
-     "Wir treffen uns, um das Bühnenbild für die Weihnachtsaufführung fertigzustellen"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Weihnachtsmarkt",
-   "it": [
-    [
-     "Schichten",
-     "In der Schule hängen die Tafeln mit den Schichten und Zeiten für das Marktwochenende: tragt euch ein, wenn ihr helfen könnt"
-    ],
-    [
-     "Was backen",
-     "Kuchen oder Kekse zum Verkaufen, immer mit der Zutatenliste dabei"
-    ],
-    [
-     "Gegenstände",
-     "Auch gut erhaltene Dinge, die ihr nicht mehr braucht, sind willkommen"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Lieder auf dem Platz",
-   "b": "16:30 Uhr",
-   "it": [
-    [
-     "Treffpunkt",
-     "Weihnachtslieder auf dem kleinen Platz um 16:30 Uhr"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Weihnachtsfeier",
-   "b": "14:30 Uhr",
-   "it": [
-    [
-     "Musical in der Turnhalle",
-     "Die Erzieherinnen haben mit den Proben begonnen und behalten die Gruppen bei. Bald teilen sie mit, welche Texte auswendig zu lernen sind und wie die Kinder gekleidet sein sollen"
-    ],
-    [
-     "Bühnenbild",
-     "Das Thema ist an eine Weihnachtsgeschichte angelehnt. Wir brauchen Eltern, die beim Bauen und Bemalen helfen: Wer mit anpacken kann, ist willkommen!"
-    ],
-    [
-     "Turnhalle putzen",
-     "Nach der Aufführung brauchen wir einige Eltern, die beim Aufräumen und Putzen helfen"
-    ],
-    [
-     "Tombola",
-     "Die Weihnachtskörbe werden am Tag der Aufführung verlost"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Geschenk vom Weihnachtsmann",
-   "it": [
-    [
-     "Wer kommt",
-     "Der Weihnachtsmann besucht die Kinder aller Gruppen"
-    ],
-    [
-     "Beitrag",
-     "5 € pro Kind, für das Geschenk, das er mitbringt"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Weihnachtskörbe und Tombola",
-   "it": [
-    [
-     "Was mitbringen",
-     "Waren für die Körbe: Nudeln, Weinflaschen, Kekse, Pralinen, Linsen, Panettone. Jeder bringt mit, was er kann"
-    ],
-    [
-     "Gutscheine",
-     "Auch Gutscheine für die Preise sind willkommen, zum Beispiel vom Supermarkt, von der Kosmetikerin, von einer Piadineria oder vom Strandbad"
-    ],
-    [
-     "Lose",
-     "2 € für eine Nummer, 5 € für drei. Gezogen wird am Tag der Aufführung"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Kalender",
-   "it": [
-    [
-     "Wie bestellen",
-     "Vor den Gruppenräumen liegt eine Liste, auf der ihr eintragt, wie viele Kalender ihr möchtet, damit gedruckt werden kann"
-    ],
-    [
-     "Preis",
-     "5 € pro Stück"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Wie das Geld abgegeben wird",
-   "it": [
-    [
-     "Zwei getrennte Umschläge",
-     "Einer mit dem Geld für die Kalender, einer mit dem Beitrag für das Geschenk vom Weihnachtsmann"
-    ],
-    [
-     "Was draufschreiben",
-     "Den Namen des Kindes und wofür das Geld ist"
-    ],
-    [
-     "Wer es einsammelt",
-     "Die Erzieherinnen, in der Schule"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Neues",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Verspätung",
      "Bei Verspätung bitte in der Schule Bescheid geben"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Weihnachtsessen",
-   "it": [
-    [
-     "Wo",
-     "In der Schule, wie jedes Jahr, das traditionelle Weihnachtsessen"
-    ],
-    [
-     "Kleidung",
-     "Nach Wahl der Familien"
-    ],
-    [
-     "Abholung",
-     "Um 13:15 Uhr, direkt nach dem Mittagessen"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Ein Geschenk für die Kinder in Bologna",
-   "it": [
-    [
-     "Was sie gebracht haben",
-     "Ein großes Plakat mit einem von den Kindern gestalteten Weihnachtsbaum und Geschenke"
-    ],
-    [
-     "Für wen",
-     "Die Kinder der kinderonkologisch-hämatologischen Station in Bologna"
-    ],
-    [
-     "Warum",
-     "Um denen ein Lächeln zu bringen, die die Feiertage im Krankenhaus verbringen"
     ]
    ]
   },

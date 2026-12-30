@@ -109,7 +109,7 @@
   "attUntil": "Până în {m}",
   "newAttTitle": "Noutăți: activități și evenimente",
   "newAttIntro": "Pe lângă meniu, aici găsiți și activitățile și evenimentele școlii:",
-  "newAttCal": "<b>În calendar</b> – serbări, ieșiri, pozele de Crăciun și întâlniri, în ordinea datelor.",
+  "newAttCal": "<b>În calendar</b> – serbări, ieșiri, excursii și întâlniri, în ordinea datei.",
   "newAttInfo": "<b>De știut</b> – ce trebuie adus, ce trebuie verificat și recomandările educatoarelor.",
   "newAttSwitch": "<b>Meniu sau Activități</b> – treceți de la una la alta cu cele două file de sus.",
   "newAttNote": "Informațiile provin din întâlnirile cu educatoarele și se pot schimba: contează mereu ce comunică școala.",
@@ -215,11 +215,11 @@
   "infoOrario": "Program",
   "infoOrarioV": "8:00 – 16:00, cu masa la cantină",
   "infoUscite": "Ieșiri mai devreme",
-  "infoUsciteV": "La 13:15, după masa de prânz: pe 23 decembrie 2026 (Crăciun) și 9 februarie 2027 (Marțea Grasă)",
+  "infoUsciteV": "La 13:15, după masa de prânz: pe 9 februarie 2027 (Marțea Grasă)",
   "infoGiugno": "Sfârșitul lunii iunie",
   "infoGiugnoV": "Între 25 și 30 iunie 2027 programul este 8:00 – 14:00, cu cantină",
   "infoVacanze": "Vacanțe",
-  "infoVacanzeV": "Crăciun de la 24 decembrie la 6 ianuarie, Paște de la 25 la 30 martie",
+  "infoVacanzeV": "Vacanța de Paște de la 25 la 30 martie 2027",
   "infoAnno": "An școlar",
   "infoAnnoV": "De la 15 septembrie 2026 la 30 iunie 2027",
   "infoOrariNote": "Programul grădiniței Don Milani. Celelalte unități ale Istituto Comprensivo Cervia 2 au programe diferite: le găsiți în calendarul complet.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Pozele de Crăciun",
-   "b": "Dată provizorie",
-   "it": [
-    [
-     "Grupe",
-     "Farfalle și Gattini"
-    ],
-    [
-     "Îmbrăcăminte",
-     "Îmbrăcați copiii în culori neutre"
-    ],
-    [
-     "Ajutorul părinților",
-     "Căutăm părinți disponibili să dea o mână de ajutor, începând cu prima grupă"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "Consiliul de Administrație",
    "b": "Se votează",
@@ -930,96 +912,6 @@
     [
      "Cum se votează",
      "O cruce pe cifra romană a listei sau până la două preferințe dintre candidații acelei liste. Cine are mai mulți copii votează o singură dată, la școala copilului mai mic"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Pozele de Crăciun",
-   "b": "Dată provizorie",
-   "it": [
-    [
-     "Grupe",
-     "Coccinelle și Fenicotteri"
-    ],
-    [
-     "Îmbrăcăminte",
-     "Îmbrăcați copiii în culori neutre"
-    ],
-    [
-     "Ajutorul părinților",
-     "Căutăm părinți disponibili să dea o mână de ajutor"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Decorarea școlii",
-   "it": [
-    [
-     "Ce se întâmplă",
-     "Se va decora școala"
-    ],
-    [
-     "De adus",
-     "O coajă de portocală uscată pentru decorațiunile de Crăciun"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Decorurile spectacolului",
-   "b": "Ora 17:00",
-   "it": [
-    [
-     "Întâlnire",
-     "Ne întâlnim ca să terminăm decorurile spectacolului de Crăciun"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Târgul de Crăciun",
-   "it": [
-    [
-     "Ture",
-     "La școală sunt afișate panourile cu turele și orele din weekendul târgului: treceți-vă disponibilitatea ca să dați o mână de ajutor"
-    ],
-    [
-     "Ce de pregătit",
-     "Prăjituri sau biscuiți de vânzare, mereu cu lista ingredientelor atașată"
-    ],
-    [
-     "Obiecte",
-     "Sunt binevenite și obiectele în stare bună pe care nu le mai folosiți"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Colinde în piațetă",
-   "b": "Ora 16:30",
-   "it": [
-    [
-     "Întâlnirea",
-     "Colinde de Crăciun în piațetă la ora 16:30"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Serbarea de Crăciun",
-   "b": "Ora 14:30",
-   "it": [
-    [
-     "Musical în sala de sport",
-     "Educatoarele au început repetițiile, păstrând grupele. În curând vor spune ce replici trebuie învățate pe de rost și cum să fie îmbrăcați copiii"
-    ],
-    [
-     "Decoruri",
-     "Tema va fi inspirată din Colind de Crăciun. Avem nevoie de părinți care să ajute la realizarea și pictarea decorurilor: oricine poate da o mână de ajutor este binevenit!"
-    ],
-    [
-     "Curățenia sălii",
-     "După serbare va fi nevoie de ajutorul câtorva părinți pentru a aranja și curăța sala de sport"
-    ],
-    [
-     "Loterie",
-     "Coșurile de Crăciun se extrag în ziua serbării"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Cadoul lui Moș Crăciun",
-   "it": [
-    [
-     "Cine vine",
-     "Moș Crăciun va veni în vizită la copiii din toate grupele"
-    ],
-    [
-     "Contribuție",
-     "5 € de copil, pentru cadoul pe care îl va aduce"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Coșuri și loterie de Crăciun",
-   "it": [
-    [
-     "Ce de adus",
-     "Produse pentru coșuri: paste, sticle de vin, biscuiți, bomboane de ciocolată, linte, panettone. Fiecare aduce cât poate"
-    ],
-    [
-     "Bonuri",
-     "Sunt binevenite și bonurile de adăugat la premii, de exemplu de la supermarket, cosmeticiană, piadinerie sau plajă"
-    ],
-    [
-     "Bilete",
-     "2 € un număr, 5 € trei numere. Extragerea se face în ziua serbării"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Calendare",
-   "it": [
-    [
-     "Cum se comandă",
-     "În fața grupelor găsiți lista unde notați câte calendare doriți, ca să se poată tipări"
-    ],
-    [
-     "Cost",
-     "5 € bucata"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "Cum se predau banii",
-   "it": [
-    [
-     "Două plicuri separate",
-     "Unul cu banii pentru calendare și unul cu contribuția pentru cadoul lui Moș Crăciun"
-    ],
-    [
-     "Ce se scrie pe ele",
-     "Numele copilului și la ce se referă suma"
-    ],
-    [
-     "Cine îi strânge",
-     "Doamnele educatoare, la școală"
-    ]
-   ]
-  },
   "notizie": {
    "t": "Noutăți",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Întârziere",
      "În caz de întârziere, anunțați școala"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Prânz de Crăciun",
-   "it": [
-    [
-     "Unde",
-     "La școală, ca în fiecare an, tradiționalul prânz de Crăciun"
-    ],
-    [
-     "Îmbrăcăminte",
-     "La alegerea familiilor"
-    ],
-    [
-     "Ieșire",
-     "La 13:15, imediat după masă"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "Un dar pentru copiii din Bologna",
-   "it": [
-    [
-     "Ce au dus",
-     "Un afiș mare cu un brad de Crăciun făcut de copii și cadouri"
-    ],
-    [
-     "Pentru cine",
-     "Copiii din secția de onco-hematologie pediatrică din Bologna"
-    ],
-    [
-     "De ce",
-     "Ca să aducă un zâmbet celor care petrec sărbătorile în spital"
     ]
    ]
   },

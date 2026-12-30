@@ -109,7 +109,7 @@
   "attUntil": "Until {m}",
   "newAttTitle": "What's new: activities & events",
   "newAttIntro": "Besides the menu, you'll also find the school's activities and events here:",
-  "newAttCal": "<b>Coming up</b> – parties, outings, Christmas photos and appointments, in date order.",
+  "newAttCal": "<b>On the calendar</b> – parties, outings, trips and appointments, in date order.",
   "newAttInfo": "<b>Good to know</b> – what to bring, what to check and the teachers' reminders.",
   "newAttSwitch": "<b>Menu or Activities</b> – switch between the two using the tabs at the top.",
   "newAttNote": "This information comes from meetings with the teachers and may change: what the school announces always prevails.",
@@ -215,11 +215,11 @@
   "infoOrario": "Hours",
   "infoOrarioV": "8:00 – 16:00, with lunch in the canteen",
   "infoUscite": "Early finishes",
-  "infoUsciteV": "At 13:15, after lunch: on 23 December 2026 (Christmas) and 9 February 2027 (Shrove Tuesday)",
+  "infoUsciteV": "At 13:15, after lunch: on 9 February 2027 (Shrove Tuesday)",
   "infoGiugno": "End of June",
   "infoGiugnoV": "From 25 to 30 June 2027 the hours are 8:00 – 14:00, with the canteen",
   "infoVacanze": "Holidays",
-  "infoVacanzeV": "Christmas from 24 December to 6 January, Easter from 25 to 30 March",
+  "infoVacanzeV": "Easter holidays from 25 to 30 March 2027",
   "infoAnno": "School year",
   "infoAnnoV": "From 15 September 2026 to 30 June 2027",
   "infoOrariNote": "Hours for the Don Milani school. The other schools of the Istituto Comprensivo Cervia 2 have different hours: you can find them in the full calendar.",
@@ -892,24 +892,6 @@
     ]
    ]
   },
-  "foto-16-11": {
-   "t": "Christmas photos",
-   "b": "Provisional date",
-   "it": [
-    [
-     "Classes",
-     "Farfalle and Gattini"
-    ],
-    [
-     "Clothing",
-     "Dress the children in neutral colours"
-    ],
-    [
-     "Parents' help",
-     "We are looking for parents available to lend a hand, starting with the first group"
-    ]
-   ]
-  },
   "consiglio": {
    "t": "School Council",
    "b": "Voting",
@@ -930,96 +912,6 @@
     [
      "How to vote",
      "A cross on the Roman numeral of the list, or up to two preferences among the candidates on that list. Parents with several children vote once only, at the youngest child's school"
-    ]
-   ]
-  },
-  "foto-23-11": {
-   "t": "Christmas photos",
-   "b": "Provisional date",
-   "it": [
-    [
-     "Classes",
-     "Coccinelle and Fenicotteri"
-    ],
-    [
-     "Clothing",
-     "Dress the children in neutral colours"
-    ],
-    [
-     "Parents' help",
-     "We are looking for parents available to lend a hand"
-    ]
-   ]
-  },
-  "addobbi": {
-   "t": "Decorating the school",
-   "it": [
-    [
-     "What happens",
-     "The school will be decorated"
-    ],
-    [
-     "What to bring",
-     "A dried orange peel for the Christmas decorations"
-    ]
-   ]
-  },
-  "scenografie": {
-   "t": "Show scenery",
-   "b": "5:00 pm",
-   "it": [
-    [
-     "Meeting point",
-     "Getting together to finish the scenery for the Christmas show"
-    ]
-   ]
-  },
-  "bancarella": {
-   "t": "Christmas market",
-   "it": [
-    [
-     "Shifts",
-     "Boards are up at school with the shifts and times for the market weekend: put your name down if you can help"
-    ],
-    [
-     "What to bake",
-     "Cakes or biscuits to sell, always with the list of ingredients attached"
-    ],
-    [
-     "Objects",
-     "Items in good condition that you no longer use are welcome too"
-    ]
-   ]
-  },
-  "canti": {
-   "t": "Carols in the square",
-   "b": "4:30 pm",
-   "it": [
-    [
-     "Meeting point",
-     "Christmas carols in the little square at 4:30 pm"
-    ]
-   ]
-  },
-  "festa": {
-   "t": "Christmas party",
-   "b": "2:30 pm",
-   "it": [
-    [
-     "Musical in the gym",
-     "The teachers have started rehearsing the musical, keeping the usual groups. They will soon share the lines to learn by heart and what the children should wear"
-    ],
-    [
-     "Sets",
-     "The theme will be inspired by A Christmas Carol. We need parents willing to help build and paint the sets: anyone who can lend a hand is welcome!"
-    ],
-    [
-     "Cleaning the gym",
-     "After the show we will need some parents to help tidy and clean the gym"
-    ],
-    [
-     "Raffle",
-     "The Christmas hampers are drawn on the day of the show"
     ]
    ]
   },
@@ -1085,66 +977,6 @@
     ]
    ]
   },
-  "regalo": {
-   "t": "Father Christmas's present",
-   "it": [
-    [
-     "Who's coming",
-     "Father Christmas will come and visit the children in every section"
-    ],
-    [
-     "Contribution",
-     "5 € per child, to buy the present he will bring"
-    ]
-   ]
-  },
-  "lotteria": {
-   "t": "Christmas hampers and raffle",
-   "it": [
-    [
-     "What to bring",
-     "Food for the hampers: pasta, bottles of wine, biscuits, chocolates, lentils, panettoni. Everyone brings what they can"
-    ],
-    [
-     "Vouchers",
-     "Vouchers to add to the prizes are welcome too, for example from a supermarket, a beautician, a piadina place or a beach club"
-    ],
-    [
-     "Tickets",
-     "2 € for one number, 5 € for three. The draw takes place on the day of the show"
-    ]
-   ]
-  },
-  "calendari": {
-   "t": "Calendars",
-   "it": [
-    [
-     "How to order",
-     "Outside each section there is a list where you can write down how many calendars you want, so they can be printed"
-    ],
-    [
-     "Price",
-     "5 € each"
-    ]
-   ]
-  },
-  "quote": {
-   "t": "How to hand in the money",
-   "it": [
-    [
-     "Two separate envelopes",
-     "One with the money for the calendars and one with the contribution for Father Christmas's present"
-    ],
-    [
-     "What to write on them",
-     "The child's name and what the money is for"
-    ],
-    [
-     "Who collects them",
-     "The teachers, at school"
-    ]
-   ]
-  },
   "notizie": {
    "t": "News",
    "it": [
@@ -1197,40 +1029,6 @@
     [
      "Running late",
      "If you are running late, let the school know"
-    ]
-   ]
-  },
-  "pranzo-natale": {
-   "t": "Christmas lunch",
-   "it": [
-    [
-     "Where",
-     "At school, as every year, the traditional Christmas lunch"
-    ],
-    [
-     "Clothes",
-     "Up to each family"
-    ],
-    [
-     "Pick-up",
-     "At 13:15, right after lunch"
-    ]
-   ]
-  },
-  "dono-bologna": {
-   "t": "A gift for the children in Bologna",
-   "it": [
-    [
-     "What they brought",
-     "A big poster with a Christmas tree made by the children, and presents"
-    ],
-    [
-     "For whom",
-     "The children of the paediatric onco-haematology ward in Bologna"
-    ],
-    [
-     "Why",
-     "To bring a smile to those spending the holidays in hospital"
     ]
    ]
   },
